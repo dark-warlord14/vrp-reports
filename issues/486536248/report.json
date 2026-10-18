@@ -1,0 +1,163 @@
+{
+  "id": "486536248",
+  "url": "https://issues.chromium.org/issues/486536248",
+  "title": "page crash after breakpoint and resume, and in other cases",
+  "status": "Assigned",
+  "severity": "S4-Minimal",
+  "priority": "P2",
+  "component": "Platform>DevTools",
+  "os_platforms": [
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
+  ],
+  "chrome_version": "135.0.0.0",
+  "cve_ids": [
+    "CVE-2025-4050"
+  ],
+  "reporter": "st...@gmail.com",
+  "assignee": "is...@chromium.org",
+  "created_date": "2026-02-22T13:36:45+00:00",
+  "modified_date": "2026-10-14T06:10:01+00:00",
+  "public_issue": true,
+  "bounty_confirmed": true,
+  "bounty_amount": 2000.0,
+  "reward_amount_meta": 2000.0,
+  "inclusion_reason": "reward_amount_meta",
+  "award_text_found": false,
+  "award_text_source_update": null,
+  "bounty_rationale": null,
+  "attachments": [
+    {
+      "id": 73830354,
+      "filename": "Screenshot_20260227_101809.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 335869,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830354?download=true",
+      "local_path": "attachments/Screenshot_20260227_101809.jpg"
+    },
+    {
+      "id": 73815841,
+      "filename": "Screenshot_20260227_101605.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 303581,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73815841?download=true",
+      "local_path": "attachments/Screenshot_20260227_101605.jpg"
+    },
+    {
+      "id": 73839406,
+      "filename": "Screenshot_20260227_101535.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 423568,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73839406?download=true",
+      "local_path": "attachments/Screenshot_20260227_101535.jpg"
+    },
+    {
+      "id": 73830355,
+      "filename": "Screenshot_20260227_101431.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 312508,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830355?download=true",
+      "local_path": "attachments/Screenshot_20260227_101431.jpg"
+    },
+    {
+      "id": 73830356,
+      "filename": "Screenshot_20260227_075050.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 436039,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830356?download=true",
+      "local_path": "attachments/Screenshot_20260227_075050.jpg"
+    },
+    {
+      "id": 73826042,
+      "filename": "Screenshot_20260227_075136.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 561101,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73826042?download=true",
+      "local_path": "attachments/Screenshot_20260227_075136.jpg"
+    },
+    {
+      "id": 73830357,
+      "filename": "Screenshot_20260227_074642.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 453708,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830357?download=true",
+      "local_path": "attachments/Screenshot_20260227_074642.jpg"
+    },
+    {
+      "id": 73830358,
+      "filename": "Screenshot_20260227_074651.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 469722,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830358?download=true",
+      "local_path": "attachments/Screenshot_20260227_074651.jpg"
+    },
+    {
+      "id": 73839407,
+      "filename": "Screenshot_20260227_074601.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 291898,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73839407?download=true",
+      "local_path": "attachments/Screenshot_20260227_074601.jpg"
+    },
+    {
+      "id": 73839408,
+      "filename": "Screenshot_20260227_033419.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 549646,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73839408?download=true",
+      "local_path": "attachments/Screenshot_20260227_033419.jpg"
+    },
+    {
+      "id": 73830359,
+      "filename": "Screenshot_20260227_033442.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 587077,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830359?download=true",
+      "local_path": "attachments/Screenshot_20260227_033442.jpg"
+    },
+    {
+      "id": 73839409,
+      "filename": "Screenshot_20260227_012420.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 510952,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73839409?download=true",
+      "local_path": "attachments/Screenshot_20260227_012420.jpg"
+    },
+    {
+      "id": 73839410,
+      "filename": "Screenshot_20260227_012402.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 462691,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73839410?download=true",
+      "local_path": "attachments/Screenshot_20260227_012402.jpg"
+    },
+    {
+      "id": 73830360,
+      "filename": "Screenshot_20260227_012243.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 488880,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73830360?download=true",
+      "local_path": "attachments/Screenshot_20260227_012243.jpg"
+    },
+    {
+      "id": 73855047,
+      "filename": "Screenshot_20260228_060529.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 403862,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73855047?download=true",
+      "local_path": null
+    },
+    {
+      "id": 73853887,
+      "filename": "Screenshot_20260227_232800.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 402039,
+      "url": "https://issues.chromium.org/action/issues/486536248/attachments/73853887?download=true",
+      "local_path": null
+    }
+  ],
+  "update_count": 45,
+  "description_snippet": "Se ha identificado una vulnerabilidad crítica de Escalada de Privilegios y Exposición de Protocolos Financieros en la infraestructura de Google Cloud asociada al agente de servicio cloudaicompanion.serviceAgent. El hallazgo demuestra que es posible interceptar y manipular flujos de VRP (Variable Rec"
+}

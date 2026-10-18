@@ -1,7 +1,7 @@
 {
-  "total_reports": 4782,
-  "total_bounty": 28827671.7,
-  "avg_bounty": 6034.68,
+  "total_reports": 4784,
+  "total_bounty": 28831671.7,
+  "avg_bounty": 6032.99,
   "by_year": {
     "2009": {
       "count": 3,
@@ -72,20 +72,20 @@
       "total_bounty": 3429500.0
     },
     "2026": {
-      "count": 429,
-      "total_bounty": 5988500.0
+      "count": 431,
+      "total_bounty": 5992500.0
     }
   },
   "by_severity": {
     "S3-Low": 4159,
-    "S4-Minimal": 542,
+    "S4-Minimal": 544,
     "Unknown": 71,
     "S1-High": 8,
     "S0-Critical": 1,
     "S2-Medium": 1
   },
   "by_status": {
-    "Assigned": 3710,
+    "Assigned": 3712,
     "Accepted": 766,
     "New": 149,
     "Fixed": 99,
@@ -97,7 +97,7 @@
     "Internals": 1055,
     "UI": 637,
     "Unknown": 353,
-    "Platform": 273,
+    "Platform": 275,
     "Blink, Blink": 80,
     "Mobile": 58,
     "Dawn": 47,
@@ -125,7 +125,7 @@
     },
     {
       "range": "$1K-3K",
-      "count": 1563
+      "count": 1565
     },
     {
       "range": "$3K-5K",
