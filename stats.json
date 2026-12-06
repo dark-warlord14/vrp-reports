@@ -1,7 +1,7 @@
 {
-  "total_reports": 4785,
-  "total_bounty": 28833671.7,
-  "avg_bounty": 6032.15,
+  "total_reports": 4786,
+  "total_bounty": 28834671.7,
+  "avg_bounty": 6031.1,
   "by_year": {
     "2009": {
       "count": 3,
@@ -56,8 +56,8 @@
       "total_bounty": 3162500.0
     },
     "2022": {
-      "count": 471,
-      "total_bounty": 2910500.0
+      "count": 472,
+      "total_bounty": 2911500.0
     },
     "2023": {
       "count": 501,
@@ -80,12 +80,12 @@
     "S3-Low": 4159,
     "S4-Minimal": 545,
     "Unknown": 71,
-    "S1-High": 8,
+    "S1-High": 9,
     "S0-Critical": 1,
     "S2-Medium": 1
   },
   "by_status": {
-    "Assigned": 3713,
+    "Assigned": 3714,
     "Accepted": 766,
     "New": 149,
     "Fixed": 99,
@@ -109,8 +109,8 @@
     "PDFium": 8,
     "Speed": 7,
     "Services (Use Subcomponents)": 6,
+    "Privacy": 6,
     "Infra": 6,
-    "Privacy": 5,
     "UI, UI": 5,
     "IO": 4
   },
@@ -125,7 +125,7 @@
     },
     {
       "range": "$1K-3K",
-      "count": 1566
+      "count": 1567
     },
     {
       "range": "$3K-5K",

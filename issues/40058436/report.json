@@ -1,0 +1,42 @@
+{
+  "id": "40058436",
+  "url": "https://issues.chromium.org/issues/40058436",
+  "title": "Side-channel attack can deanonymize users (potential risk to journalists and activists) \"Targeted Deanonymization via the Cache Side Channel: Attacks and Defenses\"",
+  "status": "Assigned",
+  "severity": "S1-High",
+  "priority": "P3",
+  "component": "Privacy>Fingerprinting",
+  "os_platforms": [
+    "Android",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
+  ],
+  "chrome_version": null,
+  "cve_ids": [],
+  "reporter": "is...@oy.ne.ro",
+  "assignee": "cl...@chromium.org",
+  "created_date": "2022-01-08T16:24:26+00:00",
+  "modified_date": "2026-11-29T23:58:19+00:00",
+  "public_issue": true,
+  "bounty_confirmed": true,
+  "bounty_amount": 1000.0,
+  "reward_amount_meta": 1000.0,
+  "inclusion_reason": "reward_amount_meta",
+  "award_text_found": false,
+  "award_text_source_update": null,
+  "bounty_rationale": null,
+  "attachments": [
+    {
+      "id": 53051988,
+      "filename": "paper_main.pdf",
+      "mime_type": "application/pdf",
+      "size_bytes": 630918,
+      "url": "https://issues.chromium.org/action/issues/40058436/attachments/53051988?download=true",
+      "local_path": "attachments/paper_main.pdf"
+    }
+  ],
+  "update_count": 130,
+  "description_snippet": "UserAgent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.2 Safari/605.1.15\r\n\r\nSteps to reproduce the problem:\r\nDear Google,\r\n\r\nMy co-authors and I are security researchers from the New Jersey Institute of Technology. On 1/Feb, we plan to submit a"
+}

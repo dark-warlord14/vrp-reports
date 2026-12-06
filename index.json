@@ -41502,6 +41502,26 @@
     "has_markdown": true
   },
   {
+    "id": "40058436",
+    "title": "Side-channel attack can deanonymize users (potential risk to journalists and activists) \"Targeted Deanonymization via the Cache Side Channel: Attacks and Defenses\"",
+    "url": "https://issues.chromium.org/issues/40058436",
+    "status": "Assigned",
+    "severity": "S1-High",
+    "component": "Privacy>Fingerprinting",
+    "reporter": "is...@oy.ne.ro",
+    "cve_ids": [],
+    "bounty_amount": 1000.0,
+    "reward_amount_meta": 1000.0,
+    "public_issue": true,
+    "inclusion_reason": "reward_amount_meta",
+    "award_text_found": false,
+    "created_date": "2022-01-08T16:24:26+00:00",
+    "year": 2022,
+    "attachment_count": 1,
+    "local_path": "issues/40058436",
+    "has_markdown": true
+  },
+  {
     "id": "40058435",
     "title": "Security: heap-use-after-use in DiscountURLLoader::NavigateToDiscountURL",
     "url": "https://issues.chromium.org/issues/40058435",
