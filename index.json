@@ -16698,6 +16698,26 @@
     "has_markdown": true
   },
   {
+    "id": "362545037",
+    "title": "Security: Android: URL spoofing in address bar if scheme is later in URL",
+    "url": "https://issues.chromium.org/issues/362545037",
+    "status": "Assigned",
+    "severity": "S3-Low",
+    "component": "UI>Browser>Omnibox",
+    "reporter": "al...@alesandroortiz.com",
+    "cve_ids": [],
+    "bounty_amount": 8500.0,
+    "reward_amount_meta": 8500.0,
+    "public_issue": true,
+    "inclusion_reason": "reward_amount_meta",
+    "award_text_found": false,
+    "created_date": "2024-08-27T23:51:43+00:00",
+    "year": 2024,
+    "attachment_count": 13,
+    "local_path": "issues/362545037",
+    "has_markdown": true
+  },
+  {
     "id": "361862752",
     "title": "V8 Sandbox Bypass: compiled JS-to-WASM wrappers don't guard against `trusted_function_data` overwrites",
     "url": "https://issues.chromium.org/issues/361862752",
