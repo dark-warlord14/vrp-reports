@@ -5292,6 +5292,26 @@
     "has_markdown": true
   },
   {
+    "id": "489116591",
+    "title": "OOB Read in ANGLE Metal Backend During Block-Compressed PBO Texture Upload Crashes GPU Process on Mac",
+    "url": "https://issues.chromium.org/issues/489116591",
+    "status": "Accepted",
+    "severity": "S3-Low",
+    "component": "Blink>WebGL",
+    "reporter": "je...@gmail.com",
+    "cve_ids": [],
+    "bounty_amount": 3000.0,
+    "reward_amount_meta": 3000.0,
+    "public_issue": true,
+    "inclusion_reason": "reward_amount_meta",
+    "award_text_found": false,
+    "created_date": "2026-03-02T18:54:30+00:00",
+    "year": 2026,
+    "attachment_count": 4,
+    "local_path": "issues/489116591",
+    "has_markdown": true
+  },
+  {
     "id": "489071023",
     "title": "Transform Feedback OOB Write via Multi-Draw Cumulative Overflow",
     "url": "https://issues.chromium.org/issues/489071023",
@@ -7841,6 +7861,28 @@
     "year": 2026,
     "attachment_count": 2,
     "local_path": "issues/481882038",
+    "has_markdown": true
+  },
+  {
+    "id": "481859624",
+    "title": "page crash after breakpoint and resume, and in other cases",
+    "url": "https://issues.chromium.org/issues/481859624",
+    "status": "Assigned",
+    "severity": "S4-Minimal",
+    "component": "Platform>DevTools",
+    "reporter": "st...@gmail.com",
+    "cve_ids": [
+      "CVE-2025-4050"
+    ],
+    "bounty_amount": 2000.0,
+    "reward_amount_meta": 2000.0,
+    "public_issue": true,
+    "inclusion_reason": "reward_amount_meta",
+    "award_text_found": false,
+    "created_date": "2026-02-05T04:45:01+00:00",
+    "year": 2026,
+    "attachment_count": 15,
+    "local_path": "issues/481859624",
     "has_markdown": true
   },
   {

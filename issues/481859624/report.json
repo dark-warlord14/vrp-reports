@@ -1,0 +1,155 @@
+{
+  "id": "481859624",
+  "url": "https://issues.chromium.org/issues/481859624",
+  "title": "page crash after breakpoint and resume, and in other cases",
+  "status": "Assigned",
+  "severity": "S4-Minimal",
+  "priority": "P2",
+  "component": "Platform>DevTools",
+  "os_platforms": [
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
+  ],
+  "chrome_version": "135.0.0.0",
+  "cve_ids": [
+    "CVE-2025-4050"
+  ],
+  "reporter": "st...@gmail.com",
+  "assignee": "is...@chromium.org",
+  "created_date": "2026-02-05T04:45:01+00:00",
+  "modified_date": "2026-11-23T06:20:23+00:00",
+  "public_issue": true,
+  "bounty_confirmed": true,
+  "bounty_amount": 2000.0,
+  "reward_amount_meta": 2000.0,
+  "inclusion_reason": "reward_amount_meta",
+  "award_text_found": false,
+  "award_text_source_update": null,
+  "bounty_rationale": null,
+  "attachments": [
+    {
+      "id": 73149486,
+      "filename": "agente 2.odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 16322,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73149486?download=true",
+      "local_path": "attachments/agente 2.odt"
+    },
+    {
+      "id": 73149487,
+      "filename": "Compilación Maestra_ Proyecto Génesis.odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 3119265,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73149487?download=true",
+      "local_path": "attachments/Compilación Maestra_ Proyecto Génesis.odt"
+    },
+    {
+      "id": 73149488,
+      "filename": "Compilación Maestra_ Proyecto Génesis.odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 3119265,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73149488?download=true",
+      "local_path": "attachments/Compilación Maestra_ Proyecto Génesis_73149488.odt"
+    },
+    {
+      "id": 73218715,
+      "filename": "agente 2 (1).odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 16322,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73218715?download=true",
+      "local_path": "attachments/agente 2 (1).odt"
+    },
+    {
+      "id": 73219107,
+      "filename": "Compilación Maestra_ Proyecto Génesis (2).odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 3119265,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73219107?download=true",
+      "local_path": "attachments/Compilación Maestra_ Proyecto Génesis (2).odt"
+    },
+    {
+      "id": 73219108,
+      "filename": "Compilación Maestra_ Proyecto Génesis (1).odt",
+      "mime_type": "application/vnd.oasis.opendocument.text",
+      "size_bytes": 3119265,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73219108?download=true",
+      "local_path": "attachments/Compilación Maestra_ Proyecto Génesis (1).odt"
+    },
+    {
+      "id": 73234025,
+      "filename": "Screenshot_20260203-033444_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 424138,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73234025?download=true",
+      "local_path": "attachments/Screenshot_20260203-033444_Brave.jpg"
+    },
+    {
+      "id": 73234892,
+      "filename": "Screenshot_20260203-023812_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 286156,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73234892?download=true",
+      "local_path": "attachments/Screenshot_20260203-023812_Brave.jpg"
+    },
+    {
+      "id": 73241317,
+      "filename": "Screenshot_20260203-031132_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 451929,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73241317?download=true",
+      "local_path": "attachments/Screenshot_20260203-031132_Brave.jpg"
+    },
+    {
+      "id": 73234893,
+      "filename": "Screenshot_20260203-023556_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 352528,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73234893?download=true",
+      "local_path": "attachments/Screenshot_20260203-023556_Brave.jpg"
+    },
+    {
+      "id": 73234894,
+      "filename": "Screenshot_20260203-023551_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 329664,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73234894?download=true",
+      "local_path": "attachments/Screenshot_20260203-023551_Brave.jpg"
+    },
+    {
+      "id": 73241318,
+      "filename": "Screenshot_20260203-024257_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 362554,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73241318?download=true",
+      "local_path": "attachments/Screenshot_20260203-024257_Brave.jpg"
+    },
+    {
+      "id": 73241319,
+      "filename": "Screenshot_20260203-023559_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 359345,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73241319?download=true",
+      "local_path": "attachments/Screenshot_20260203-023559_Brave.jpg"
+    },
+    {
+      "id": 73241320,
+      "filename": "Screenshot_20260203-024528_Brave.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 348448,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/73241320?download=true",
+      "local_path": "attachments/Screenshot_20260203-024528_Brave.jpg"
+    },
+    {
+      "id": 81834829,
+      "filename": "Screenshot_20260911_042216.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 160286,
+      "url": "https://issues.chromium.org/action/issues/481859624/attachments/81834829?download=true",
+      "local_path": "attachments/Screenshot_20260911_042216.jpg"
+    }
+  ],
+  "update_count": 41,
+  "description_snippet": "---\n\n### Report description\n\n\nTítulo sugerido: ESCALAMIENTO CRÍTICO: Re-sumisión por Eliminación de Registro VRP-CRITICAL-PEPPY-DSTN-477401-E5 ​Cuerpo del informe: ​\"Se reporta la persistencia de una falla de Acceso Crítico y Sepa\n\n\n---\n\n### Bug location\n\n\n#### Where do you want to report your vulne"
+}

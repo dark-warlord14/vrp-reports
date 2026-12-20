@@ -1,0 +1,67 @@
+{
+  "id": "489116591",
+  "url": "https://issues.chromium.org/issues/489116591",
+  "title": "OOB Read in ANGLE Metal Backend During Block-Compressed PBO Texture Upload Crashes GPU Process on Mac",
+  "status": "Accepted",
+  "severity": "S3-Low",
+  "priority": "P2",
+  "component": "Blink>WebGL",
+  "os_platforms": [
+    "Android",
+    "Fuchsia",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
+  ],
+  "chrome_version": null,
+  "cve_ids": [],
+  "reporter": "je...@gmail.com",
+  "assignee": "kb...@chromium.org",
+  "created_date": "2026-03-02T18:54:30+00:00",
+  "modified_date": "2026-07-09T08:10:56+00:00",
+  "public_issue": true,
+  "bounty_confirmed": true,
+  "bounty_amount": 3000.0,
+  "reward_amount_meta": 3000.0,
+  "inclusion_reason": "reward_amount_meta",
+  "award_text_found": false,
+  "award_text_source_update": null,
+  "bounty_rationale": null,
+  "attachments": [
+    {
+      "id": 73904245,
+      "filename": "poc1.png",
+      "mime_type": "image/png",
+      "size_bytes": 192967,
+      "url": "https://issues.chromium.org/action/issues/489116591/attachments/73904245?download=true",
+      "local_path": "attachments/poc1.png"
+    },
+    {
+      "id": 73904246,
+      "filename": "poc2.png",
+      "mime_type": "image/png",
+      "size_bytes": 136799,
+      "url": "https://issues.chromium.org/action/issues/489116591/attachments/73904246?download=true",
+      "local_path": "attachments/poc2.png"
+    },
+    {
+      "id": 73904247,
+      "filename": "poc.html",
+      "mime_type": "text/html",
+      "size_bytes": 6391,
+      "url": "https://issues.chromium.org/action/issues/489116591/attachments/73904247?download=true",
+      "local_path": "attachments/poc.html"
+    },
+    {
+      "id": 73904248,
+      "filename": "canvas.html",
+      "mime_type": "text/html",
+      "size_bytes": 3687,
+      "url": "https://issues.chromium.org/action/issues/489116591/attachments/73904248?download=true",
+      "local_path": "attachments/canvas.html"
+    }
+  ],
+  "update_count": 10,
+  "description_snippet": "---\n\n### Report description\n\n\nANGLE Metal: ETC2 Row Pitch Uses Texel Width Instead of Block Width lead to OOB Heap Read\n\n\n---\n\n### Bug location\n\n\n#### Where do you want to report your vulnerability?\n\nChrome VRP – Report security issues affecting the Chrome browser. [See program rules](https://bughun"
+}
