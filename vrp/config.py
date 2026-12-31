@@ -108,9 +108,9 @@ STATUS_MAP = {
     4: "Fixed",
     5: "Verified",
     6: "Not Reproducible",
-    7: "Infeasible",
-    8: "Intended Behavior",
-    9: "Obsolete",
+    7: "Intended Behavior",
+    8: "Obsolete",
+    9: "Infeasible",
     10: "Duplicate",
 }
 

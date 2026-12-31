@@ -10,7 +10,7 @@
     "url": {"type": "string", "format": "uri"},
     "title": {"type": "string"},
     "status": {"type": "string", "examples": ["Fixed", "Assigned", "Verified", "Duplicate", "WontFix"]},
-    "severity": {"type": "string", "enum": ["S0-Critical", "S1-High", "S2-Medium", "S3-Low", "Unknown"]},
+    "severity": {"type": "string", "enum": ["S0-Critical", "S1-High", "S2-Medium", "S3-Low", "S4-Minimal", "Unspecified", "Unknown"]},
     "priority": {"type": "string", "examples": ["P0", "P1", "P2", "P3", "P4"]},
     "component": {"type": "string", "description": "Slash-delimited Chromium component path, e.g. 'Blink>Network>Fetch'."},
     "os_platforms": {"type": "array", "items": {"type": "string"}},

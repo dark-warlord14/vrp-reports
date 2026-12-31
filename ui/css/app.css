@@ -26,49 +26,41 @@
 }
 
 /* Dark (default) — Vercel's signature */
-html[data-theme="dark"] {
-    --bg:          #0a0a0a;
-    --bg-subtle:   #0f0f0f;
-    --bg-elevated: #141414;
-    --bg-hover:    #1a1a1a;
-    --bg-active:   #202020;
+/* Colors and fonts come from the shared design in /design/tokens.css
+   (github.com/dark-warlord14/site-design). These names map them to the ones this site uses. */
+:root {
+    --sans: var(--sd-font-sans);
+    --mono: var(--sd-font-mono);
+    --red: var(--sd-sev-critical);
+    --amber: var(--sd-sev-high);
+    --blue: var(--sd-sev-medium);
 
-    --border:        #1f1f1f;
-    --border-strong: #2a2a2a;
-    --border-hover:  #3a3a3a;
+    --bg:          var(--sd-bg);
+    --bg-subtle:   color-mix(in srgb, var(--sd-surface) 50%, var(--sd-bg));
+    --bg-elevated: var(--sd-surface);
+    --bg-hover:    color-mix(in srgb, var(--sd-text) 6%, var(--sd-bg));
+    --bg-active:   color-mix(in srgb, var(--sd-text) 10%, var(--sd-bg));
 
-    --fg:        #ededed;
-    --fg-muted:  #a1a1a1;
-    --fg-subtle: #707070;
-    --fg-faint:  #4a4a4a;
+    --border:        var(--sd-border);
+    --border-strong: color-mix(in srgb, var(--sd-border-strong) 55%, var(--sd-border));
+    --border-hover:  var(--sd-border-strong);
 
-    --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
-    --shadow:    0 4px 12px rgba(0,0,0,.4);
+    --fg:        var(--sd-text);
+    --fg-muted:  var(--sd-muted);
+    --fg-subtle: var(--sd-muted);
+    --fg-faint:  var(--sd-border-strong);
 
-    color-scheme: dark;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.2);
+    --shadow:    0 4px 12px rgba(0,0,0,.25);
 }
 
-html[data-theme="light"] {
-    --bg:          #ffffff;
-    --bg-subtle:   #fafafa;
-    --bg-elevated: #ffffff;
-    --bg-hover:    #f5f5f5;
-    --bg-active:   #ededed;
+/* Shared look: display font for titles and numbers, accent for the current tab and links. */
+.tabs-title h1, .page > h1, .report-header h1, .stat-value { font-family: var(--sd-font-display); letter-spacing: -0.03em; }
+.nav-link.active { box-shadow: inset 0 -2px 0 var(--sd-accent); }
+.masthead { top: 0; }
+:focus-visible { outline: 2px solid var(--sd-accent); outline-offset: 2px; }
+::selection { background: var(--sd-accent); color: var(--sd-on-accent); }
 
-    --border:        #ebebeb;
-    --border-strong: #e0e0e0;
-    --border-hover:  #b8b8b8;
-
-    --fg:        #0a0a0a;
-    --fg-muted:  #525252;
-    --fg-subtle: #737373;
-    --fg-faint:  #a3a3a3;
-
-    --shadow-sm: 0 1px 2px rgba(0,0,0,.05);
-    --shadow:    0 4px 12px rgba(0,0,0,.08);
-
-    color-scheme: light;
-}
 
 /* ---------- Reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -199,8 +191,6 @@ code, pre { font-family: var(--mono); }
 .theme-toggle .icon { width: 16px; height: 16px; }
 /* Show the moon in dark mode, the sun in light mode. Toggling via CSS (not by
    injecting text into the <svg>, which would never render). */
-html[data-theme="dark"]  .theme-toggle .icon-sun  { display: none; }
-html[data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
 /* ---------- Page ---------- */
 .page {

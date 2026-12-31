@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chromium VRP Archive | SecurityJunky</title>
-    <meta name="description" content="Editorial Chromium Vulnerability Reward Program archive maintained by Shantanu Ghumade, Security Tech Lead - Security Assurance at Deriv.">
+    <meta name="description" content="Editorial Chromium Vulnerability Reward Program archive maintained by Shantanu Ghumade, Security Tech Lead at Deriv.">
     <link rel="canonical" href="https://vrp-reports.aivault.securityjunky.com/">
     <meta property="og:title" content="Chromium VRP Archive | SecurityJunky">
     <meta property="og:description" content="Search disclosed Chromium VRP reports, bounties, severities, writeups, and agent-readable data.">
@@ -13,10 +13,30 @@
     <link rel="icon" type="image/svg+xml" href="/assets/chromium-logo.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
+    <script>(function(){var c=document.cookie,r=document.documentElement,t=c.match(/(?:^|; )sd-theme=(iris|volt|ember)/),m=c.match(/(?:^|; )sd-mode=(dark|light)/);if(t)r.setAttribute('data-theme',t[1]);if(m)r.setAttribute('data-mode',m[1]);})();</script>
+    <link rel="stylesheet" href="/design/tokens.css">
+    <link rel="stylesheet" href="/design/components.css">
     <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+    <!-- Shared header, from github.com/dark-warlord14/site-design -->
+    <nav class="sd-nav" aria-label="Sites">
+        <a class="sd-brand" href="https://aivault.securityjunky.com/">shantanu<b>.</b>g</a>
+        <div class="sd-nav-links">
+            <a href="https://aivault.securityjunky.com/">Work</a>
+            <a href="https://securityjunky.com/">Blog</a>
+            <a href="/" aria-current="page">Chromium VRP</a>
+            <a href="https://zdi-dashboard.pages.dev/">ZDI</a>
+            <a href="https://resume.aivault.securityjunky.com/">Résumé</a>
+            <span class="sd-themes" role="group" aria-label="Color theme">
+                <button class="sd-dot" type="button" data-sd-theme="iris" style="--sd-dot:#8F7BFF" aria-label="Iris theme"></button>
+                <button class="sd-dot" type="button" data-sd-theme="volt" style="--sd-dot:#C8F03C" aria-label="Volt theme"></button>
+                <button class="sd-dot" type="button" data-sd-theme="ember" style="--sd-dot:#FF6A3D" aria-label="Ember theme"></button>
+                <button class="sd-mode" type="button" data-sd-mode-toggle>Light</button>
+            </span>
+        </div>
+    </nav>
     <header class="masthead">
         <div class="masthead-inner">
             <a href="#/" class="brand" aria-label="VRP Reports home">
@@ -30,17 +50,6 @@
                 <a href="#/" class="nav-link" data-nav="list">Reports</a>
                 <a href="#/stats" class="nav-link" data-nav="stats">Stats</a>
                 <a href="/skill.md" class="nav-link" target="_blank" rel="noopener">Agents<span class="nav-arrow" aria-hidden="true">↗</span></a>
-                <a href="https://resume.aivault.securityjunky.com/" class="nav-link" target="_blank" rel="noopener">About<span class="nav-arrow" aria-hidden="true">↗</span></a>
-                <span class="nav-sep" aria-hidden="true"></span>
-                <button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">
-                    <svg class="icon icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <path d="M8 1V3M8 13V15M3.5 3.5L4.9 4.9M11.1 11.1L12.5 12.5M1 8H3M13 8H15M3.5 12.5L4.9 11.1M11.1 4.9L12.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
-                        <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.4"/>
-                    </svg>
-                    <svg class="icon icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <path d="M13.8 9.3A5.5 5.5 0 0 1 6.7 2.2 5.5 5.5 0 1 0 13.8 9.3Z" fill="currentColor"/>
-                    </svg>
-                </button>
             </nav>
         </div>
     </header>
@@ -91,5 +100,6 @@
     <script src="js/vendor/chart.umd.min.js"></script>
     <script src="js/components.js"></script>
     <script src="js/app.js"></script>
+    <script src="/design/theme.js"></script>
 </body>
 </html>

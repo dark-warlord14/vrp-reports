@@ -178,7 +178,7 @@ const App = {
         app.innerHTML = `
             <div class="stats-bar">
                 ${Components.statCard('Total Reports', filtered.length)}
-                ${Components.statCard('Total Bounty', '$' + totalBounty.toLocaleString())}
+                ${Components.statCard('Total Bounty', '$' + Math.round(totalBounty).toLocaleString())}
                 ${Components.statCard('Avg Bounty',
                     '$' + (filtered.length
                         ? Math.round(totalBounty / (filtered.filter(r => r.bounty_amount).length || 1)).toLocaleString()
@@ -621,7 +621,7 @@ const App = {
             <h1>Statistics</h1>
             <div class="stats-bar">
                 ${Components.statCard('Total Reports', s.total_reports)}
-                ${Components.statCard('Total Bounty', '$' + (s.total_bounty || 0).toLocaleString())}
+                ${Components.statCard('Total Bounty', '$' + Math.round(s.total_bounty || 0).toLocaleString())}
                 ${Components.statCard('Avg Bounty', '$' + Math.round(s.avg_bounty || 0).toLocaleString())}
             </div>
 
@@ -689,7 +689,8 @@ const App = {
         Object.values(this.chartInstances).forEach(c => c.destroy());
         this.chartInstances = {};
 
-        const isDark = document.documentElement.dataset.theme === 'dark';
+        const root = document.documentElement;
+        const isDark = (root.dataset.mode || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')) === 'dark';
         const textColor = isDark ? '#a1a1a1' : '#525252';
         const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
 
@@ -832,22 +833,13 @@ const App = {
     },
 };
 
-// Theme toggle. The sun/moon icons are two inline SVGs shown/hidden purely via
-// CSS keyed off [data-theme] — so all this needs to do is flip the attribute.
-function toggleTheme() {
-    const html = document.documentElement;
-    const next = html.dataset.theme === 'dark' ? 'light' : 'dark';
-    html.dataset.theme = next;
-    localStorage.setItem('vrp-theme', next);
-    if (location.hash.startsWith('#/stats') && App.stats) {
-        App.renderCharts(App.stats);
-    }
-}
-
-// Load saved theme
-(function() {
-    const saved = localStorage.getItem('vrp-theme');
-    if (saved) document.documentElement.dataset.theme = saved;
-})();
+// The theme picker lives in the shared header (/design/theme.js). Redraw the charts
+// when the theme or mode changes, because Chart.js reads its colors once.
+document.addEventListener('click', (e) => {
+    if (!e.target.closest || !e.target.closest('[data-sd-theme], [data-sd-mode-toggle]')) return;
+    setTimeout(() => {
+        if (location.hash.startsWith('#/stats') && App.stats) App.renderCharts(App.stats);
+    }, 0);
+});
 
 document.addEventListener('DOMContentLoaded', () => App.init());

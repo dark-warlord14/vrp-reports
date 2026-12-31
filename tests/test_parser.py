@@ -183,6 +183,26 @@ class TestParseMetadata:
         raw = make_raw_metadata(bounty_amount=7500)
         assert parse_metadata(raw)["bounty_amount_meta"] == 7500.0
 
+    def test_field_order_matches_the_live_tracker(self):
+        # Issue 412578726 on 2026-12-31: fields[2:5] == [4, 2, 2] and the
+        # tracker page shows Fixed, P1, S1.
+        raw = make_raw_metadata(status=4, priority=2, severity=2)
+        fields = raw[0][1][22][2]
+        assert fields[2:5] == [4, 2, 2]
+        parsed = parse_metadata(raw)
+        assert (parsed["status"], parsed["priority"], parsed["severity"]) == ("Fixed", "P1", "S1-High")
+
+    def test_status_priority_severity_are_not_swapped(self):
+        raw = make_raw_metadata(status=5, priority=1, severity=4)
+        parsed = parse_metadata(raw)
+        assert parsed["status"] == "Verified"
+        assert parsed["priority"] == "P0"
+        assert parsed["severity"] == "S3-Low"
+
+    def test_wont_fix_status_labels(self):
+        labels = [parse_metadata(make_raw_metadata(status=n))["status"] for n in (6, 7, 8, 9, 10)]
+        assert labels == ["Not Reproducible", "Intended Behavior", "Obsolete", "Infeasible", "Duplicate"]
+
     def test_unknown_status_int(self):
         raw = make_raw_metadata(status=999)
         assert parse_metadata(raw)["status"] == "Unknown"

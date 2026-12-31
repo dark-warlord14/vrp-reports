@@ -44,7 +44,7 @@ Base URL: `https://vrp-reports.aivault.securityjunky.com`
 }
 ```
 
-Severity values: `S0-Critical`, `S1-High`, `S2-Medium`, `S3-Low`, `Unknown`.
+Severity values: `S0-Critical`, `S1-High`, `S2-Medium`, `S3-Low`, `S4-Minimal`, `Unspecified`, `Unknown`.
 
 ## Recipe: find matching reports
 

@@ -1,0 +1,60 @@
+/* Shared design tokens for the securityjunky.com sites.
+   Theme:  <html data-theme="iris|volt|ember">   (iris when not set)
+   Mode:   <html data-mode="dark|light">         (follows the system when not set)
+   Use the --sd-* names below. Do not use the --sdx-* names: they are internal. */
+
+:root,
+[data-theme="iris"] {
+  --sdx-d-bg: #0B0B12; --sdx-d-surface: #13131C; --sdx-d-border: #26263A; --sdx-d-strong: #42425E;
+  --sdx-d-text: #EEEEF6; --sdx-d-muted: #9C9CB4;
+  --sdx-d-accent: #8F7BFF; --sdx-d-on: #0B0B12; --sdx-d-atext: #A99BFF;
+  --sdx-l-accent: #5B45E0; --sdx-l-on: #FFFFFF; --sdx-l-atext: #5540D6;
+}
+[data-theme="volt"] {
+  --sdx-d-bg: #0B0C0E; --sdx-d-surface: #131417; --sdx-d-border: #24272D; --sdx-d-strong: #41464F;
+  --sdx-d-text: #F1F2EE; --sdx-d-muted: #9BA0A8;
+  --sdx-d-accent: #C8F03C; --sdx-d-on: #0B0C0E; --sdx-d-atext: #C8F03C;
+  --sdx-l-accent: #C8F03C; --sdx-l-on: #121316; --sdx-l-atext: #4A6600;
+}
+[data-theme="ember"] {
+  --sdx-d-bg: #0F0D0B; --sdx-d-surface: #181512; --sdx-d-border: #2B2520; --sdx-d-strong: #4A4138;
+  --sdx-d-text: #F4EFE8; --sdx-d-muted: #A89F94;
+  --sdx-d-accent: #FF6A3D; --sdx-d-on: #0F0D0B; --sdx-d-atext: #FF7F57;
+  --sdx-l-accent: #FF6A3D; --sdx-l-on: #121316; --sdx-l-atext: #B93A0B;
+}
+
+/* Dark is the default mode. */
+:root {
+  color-scheme: dark;
+  --sd-bg: var(--sdx-d-bg); --sd-surface: var(--sdx-d-surface);
+  --sd-border: var(--sdx-d-border); --sd-border-strong: var(--sdx-d-strong);
+  --sd-text: var(--sdx-d-text); --sd-muted: var(--sdx-d-muted);
+  --sd-accent: var(--sdx-d-accent); --sd-on-accent: var(--sdx-d-on); --sd-accent-text: var(--sdx-d-atext);
+
+  --sd-font-display: 'Bricolage Grotesque', 'Geist', system-ui, sans-serif;
+  --sd-font-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sd-font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --sd-radius: 14px; --sd-radius-sm: 8px; --sd-radius-pill: 999px;
+  --sd-maxw: 1160px; --sd-measure: 66ch;
+
+  /* Severity, for the data sites. Always pair with a shape and a word. */
+  --sd-sev-critical: #FF5C6C; --sd-sev-high: #FFB020; --sd-sev-medium: #5AA9FF; --sd-sev-low: var(--sd-border-strong);
+}
+
+[data-mode="light"] {
+  color-scheme: light;
+  --sd-bg: #FAFAF7; --sd-surface: #FFFFFF; --sd-border: #E3E3DD; --sd-border-strong: #B4B4AC;
+  --sd-text: #121316; --sd-muted: #55585F;
+  --sd-accent: var(--sdx-l-accent); --sd-on-accent: var(--sdx-l-on); --sd-accent-text: var(--sdx-l-atext);
+  --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-mode]) {
+    color-scheme: light;
+    --sd-bg: #FAFAF7; --sd-surface: #FFFFFF; --sd-border: #E3E3DD; --sd-border-strong: #B4B4AC;
+    --sd-text: #121316; --sd-muted: #55585F;
+    --sd-accent: var(--sdx-l-accent); --sd-on-accent: var(--sdx-l-on); --sd-accent-text: var(--sdx-l-atext);
+    --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4;
+  }
+}
