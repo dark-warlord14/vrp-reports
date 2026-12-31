@@ -56,8 +56,8 @@ async def test_metadata_only_reward_is_not_rejected_by_preparse_gate(tmp_path):
     raw_metadata = make_raw_metadata(bounty_amount=3000)
     page = _FakePage(
         [
-            _FakeResponse("https://issues.chromium.org/action/issues/123/updates", raw_updates),
-            _FakeResponse("https://issues.chromium.org/action/issues/123/getIssue", raw_metadata),
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates", raw_updates),
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/getIssue", raw_metadata),
         ]
     )
     context = _FakeContext(page)
@@ -96,8 +96,8 @@ async def test_in_flight_response_body_is_drained_before_capture_check(tmp_path)
     raw_metadata = make_raw_metadata(bounty_amount=3000)
     page = _FakePage(
         [
-            _SlowResponse("https://issues.chromium.org/action/issues/123/updates", raw_updates),
-            _SlowResponse("https://issues.chromium.org/action/issues/123/getIssue", raw_metadata),
+            _SlowResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates", raw_updates),
+            _SlowResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/getIssue", raw_metadata),
         ]
     )
     context = _FakeContext(page)
@@ -127,8 +127,8 @@ async def test_non_bounty_issue_returns_no_bounty_and_cleans_up(tmp_path):
     raw_metadata = make_raw_metadata(bounty_amount=None)
     page = _FakePage(
         [
-            _FakeResponse("https://issues.chromium.org/action/issues/123/updates", raw_updates),
-            _FakeResponse("https://issues.chromium.org/action/issues/123/getIssue", raw_metadata),
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates", raw_updates),
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/getIssue", raw_metadata),
         ]
     )
     context = _FakeContext(page)
@@ -265,8 +265,8 @@ async def test_permission_denied_returns_no_capture(tmp_path):
     denied = {"message": "com.google.apps.framework.auth.IamPermissionDeniedException: "
                          "Unsigned-in user does not have permission to view issue 123."}
     page = _FakePage([
-        _FakeResponse("https://issues.chromium.org/action/issues/123/updates", denied),
-        _FakeResponse("https://issues.chromium.org/action/issues/123/getIssue", denied),
+        _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates", denied),
+        _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/getIssue", denied),
     ])
     context = _FakeContext(page)
     with patch("vrp.extractor.ISSUES_DIR", issue_dir), \
@@ -327,7 +327,7 @@ async def test_missing_metadata_returns_no_capture_not_no_bounty(tmp_path):
     issue_dir.mkdir(parents=True)
     # Only the updates response is emitted; metadata never arrives.
     page = _FakePage([
-        _FakeResponse("https://issues.chromium.org/action/issues/123/updates",
+        _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates",
                       make_raw_updates(bounty_text="No public award text.")),
     ])
     context = _FakeContext(page)
@@ -341,3 +341,65 @@ async def test_missing_metadata_returns_no_capture_not_no_bounty(tmp_path):
         result = await scrape_issue(ISSUE_ID, context)
     assert result == "no_capture"
     assert not (issue_dir / ISSUE_ID).exists()
+
+
+# --- Responses for related issues must not replace this issue's data ---
+
+
+def test_response_kind_ignores_other_issue_ids():
+    from vrp.extractor import _response_kind
+
+    base = "https://issues.chromium.org/action/issues"
+    assert _response_kind(f"{base}/123/updates", "123") == "updates"
+    assert _response_kind(f"{base}/123/getIssue", "123") == "metadata"
+    assert _response_kind(f"{base}/123/getIssue?currentTrackerId=157", "123") == "metadata"
+    assert _response_kind(f"{base}/999/getIssue", "123") is None
+    assert _response_kind(f"{base}/999/updates", "123") is None
+    assert _response_kind(f"{base}/1234/getIssue", "123") is None
+    assert _response_kind(f"{base}/123/relationships", "123") is None
+
+
+def test_metadata_is_for_checks_the_payload_issue_id():
+    from vrp.extractor import _metadata_is_for
+
+    assert _metadata_is_for(make_raw_metadata(issue_id=123), "123")
+    assert not _metadata_is_for(make_raw_metadata(issue_id=999), "123")
+    # No id in the payload (old fixtures, permission-denied errors): let it through.
+    assert _metadata_is_for(make_raw_metadata(), "123")
+    assert _metadata_is_for({"message": "PermissionDenied"}, "123")
+
+
+@pytest.mark.asyncio
+async def test_related_issue_metadata_does_not_overwrite_this_issue(tmp_path):
+    """The page for an unrewarded issue also loads a rewarded related issue.
+
+    Before the fix the later response won, so the unrewarded issue was stored
+    with the related issue's title and bounty.
+    """
+    issue_dir = tmp_path / "issues"
+    issue_dir.mkdir(parents=True)
+
+    raw_updates = make_raw_updates(bounty_text="No public award text.")
+    own = make_raw_metadata(title="Unrewarded duplicate", issue_id=int(ISSUE_ID))
+    related = make_raw_metadata(title="Rewarded original", bounty_amount=250000, issue_id=999)
+    page = _FakePage(
+        [
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/updates", raw_updates),
+            _FakeResponse(f"https://issues.chromium.org/action/issues/{ISSUE_ID}/getIssue", own),
+            _FakeResponse("https://issues.chromium.org/action/issues/999/getIssue", related),
+        ]
+    )
+    context = _FakeContext(page)
+
+    with patch("vrp.extractor.ISSUES_DIR", issue_dir), \
+         patch("vrp.extractor.CORPUS_DIR", tmp_path / "corpus"), \
+         patch("vrp.extractor._extract_cookies", AsyncMock(return_value={})), \
+         patch("vrp.extractor.write_issue_corpus"), \
+         patch("vrp.extractor.aiohttp.ClientSession"), \
+         patch("vrp.extractor.asyncio.sleep", AsyncMock()):
+        from vrp.extractor import scrape_issue
+
+        result = await scrape_issue(ISSUE_ID, context)
+
+    assert result == "no_bounty"
+    assert not (issue_dir / ISSUE_ID / "report.json").exists()

@@ -178,7 +178,7 @@ const App = {
         app.innerHTML = `
             <div class="stats-bar">
                 ${Components.statCard('Total Reports', filtered.length)}
-                ${Components.statCard('Total Bounty', '$' + totalBounty.toLocaleString())}
+                ${Components.statCard('Total Bounty', '$' + Math.round(totalBounty).toLocaleString())}
                 ${Components.statCard('Avg Bounty',
                     '$' + (filtered.length
                         ? Math.round(totalBounty / (filtered.filter(r => r.bounty_amount).length || 1)).toLocaleString()
@@ -621,7 +621,7 @@ const App = {
             <h1>Statistics</h1>
             <div class="stats-bar">
                 ${Components.statCard('Total Reports', s.total_reports)}
-                ${Components.statCard('Total Bounty', '$' + (s.total_bounty || 0).toLocaleString())}
+                ${Components.statCard('Total Bounty', '$' + Math.round(s.total_bounty || 0).toLocaleString())}
                 ${Components.statCard('Avg Bounty', '$' + Math.round(s.avg_bounty || 0).toLocaleString())}
             </div>
 

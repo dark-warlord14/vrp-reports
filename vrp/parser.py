@@ -160,8 +160,12 @@ def parse_metadata(raw: Any) -> dict:
 
     Structure: [["b.IssueFetchResponse", [nulls..., data_at_index_22]]]
       data_at_index_22 = [null, issue_id, fields_array]
-      fields_array[2] = severity (int), [3] = status (int), [4] = priority (int)
+      fields_array[0] = component id, [1] = issue type
+      fields_array[2] = status (int), [3] = priority (int), [4] = severity (int)
       fields_array[5] = title, [6][1] = reporter, [7][1] = assignee
+
+    Checked against the live tracker on 2026-12-31: issue 412578726 returns
+    [.., .., 4, 2, 2, title], and the tracker page shows Fixed, P1, S1.
       fields_array[14] = custom fields list
     """
     fields = safe_get(raw, 0, 1, 22, 2, default=None)
@@ -170,9 +174,9 @@ def parse_metadata(raw: Any) -> dict:
 
     result = {
         "title": safe_get(fields, 5, default="Untitled"),
-        "status": STATUS_MAP.get(safe_get(fields, 3, default=0), "Unknown"),
-        "severity": SEVERITY_MAP.get(safe_get(fields, 2, default=0), "Unknown"),
-        "priority": PRIORITY_MAP.get(safe_get(fields, 4, default=0), "Unknown"),
+        "status": STATUS_MAP.get(safe_get(fields, 2, default=0), "Unknown"),
+        "priority": PRIORITY_MAP.get(safe_get(fields, 3, default=0), "Unknown"),
+        "severity": SEVERITY_MAP.get(safe_get(fields, 4, default=0), "Unknown"),
         "reporter": safe_get(fields, 6, 1, default="Unknown"),
         "assignee": safe_get(fields, 7, 1, default=None),
     }

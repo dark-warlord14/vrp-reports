@@ -64,12 +64,14 @@ def make_raw_metadata(
     os_platforms="Linux, Windows",
     chrome_version="120.0.6099.62",
     bounty_amount=None,
+    issue_id=None,
 ):
     """Build a minimal raw_metadata.json structure.
 
     Shape mirrors real API:
-      raw[0][1][22][2] = fields_array
-      fields[2]=severity, [3]=status, [4]=priority, [5]=title
+      raw[0][1][22] = [None, issue_id, fields_array]
+      fields[0]=component id, [1]=issue type
+      fields[2]=status, [3]=priority, [4]=severity, [5]=title
       fields[6][1]=reporter, [7][1]=assignee
       fields[14] = custom_fields list
     """
@@ -91,11 +93,11 @@ def make_raw_metadata(
         custom_fields.append(row)
 
     fields = [
-        None,           # [0]
-        None,           # [1]
-        severity,       # [2]
-        status,         # [3]
-        priority,       # [4]
+        None,           # [0] component id
+        None,           # [1] issue type
+        status,         # [2]
+        priority,       # [3]
+        severity,       # [4]
         title,          # [5]
         [None, reporter],   # [6]
         [None, assignee],   # [7]
@@ -104,5 +106,5 @@ def make_raw_metadata(
     ]
 
     # Pad raw[0][1] to index 22
-    data = [None] * 22 + [[None, None, fields]]
+    data = [None] * 22 + [[None, issue_id, fields]]
     return [["b.IssueFetchResponse", data]]

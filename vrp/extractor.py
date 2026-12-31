@@ -6,6 +6,7 @@ of existing raw JSON files.
 
 import asyncio
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -25,7 +26,7 @@ from vrp.config import (
     USER_AGENT,
 )
 from vrp.corpus import write_issue_corpus
-from vrp.parser import build_issue, parse_updates
+from vrp.parser import build_issue, parse_updates, safe_get
 from vrp.utils import (
     create_progress,
     download_file,
@@ -48,6 +49,43 @@ def _has_raw_data(issue_id: str) -> bool:
 
 def _has_report(issue_id: str) -> bool:
     return (_issue_dir(issue_id) / "report.json").exists()
+
+
+_ISSUE_XHR_RE = re.compile(r"/issues/(\d+)/(updates|getIssue)\b")
+
+
+def _response_kind(url: str, issue_id: str) -> str | None:
+    """Classify a tracker XHR as this issue's "updates" or "metadata".
+
+    An issue page also loads data for related issues (duplicates, blockers),
+    for example /action/issues/<other id>/getIssue. Those must be ignored:
+    taking them gave a report the title, bounty, status and severity of a
+    different issue.
+    """
+    match = _ISSUE_XHR_RE.search(url)
+    if match:
+        if match.group(1) != str(issue_id):
+            return None
+        return "updates" if match.group(2) == "updates" else "metadata"
+    # Unknown URL shape: keep the old substring behaviour. Metadata is still
+    # checked against the issue id inside the payload.
+    if "updates" in url:
+        return "updates"
+    if "getIssue" in url:
+        return "metadata"
+    return None
+
+
+def _metadata_is_for(data, issue_id: str) -> bool:
+    """False only when the payload names a different issue.
+
+    Payloads without an id (such as a permission-denied error) pass, so the
+    caller can still see them.
+    """
+    payload_id = safe_get(data, 0, 1, 22, 1, default=None)
+    if payload_id is None:
+        return True
+    return str(payload_id) == str(issue_id)
 
 
 def _is_permission_denied(data) -> bool:
@@ -118,16 +156,20 @@ async def scrape_issue(
             if body.startswith(")]}'"):
                 body = body[4:].strip()
             data = json.loads(body)
-            if "updates" in response.url:
+            kind = _response_kind(response.url, issue_id)
+            if kind == "updates":
                 captured["updates"] = data
-            else:
-                captured["metadata"] = data
+            elif kind == "metadata":
+                if _metadata_is_for(data, issue_id):
+                    captured["metadata"] = data
+                else:
+                    logger.debug(f"{issue_id}: ignored metadata for another issue ({response.url})")
         except Exception as e:
             logger.warning(f"Response handler error for {issue_id}: {e}")
 
     def on_response(response):
         ct = response.headers.get("content-type", "")
-        if "json" in ct and ("updates" in response.url or "getIssue" in response.url):
+        if "json" in ct and _response_kind(response.url, issue_id):
             task = asyncio.create_task(_capture(response))
             pending.add(task)
             task.add_done_callback(pending.discard)
