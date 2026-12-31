@@ -2,9 +2,9 @@
   "id": "40061894",
   "url": "https://issues.chromium.org/issues/40061894",
   "title": "Security: dcheck failed in object.InSharedHeap ",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux",

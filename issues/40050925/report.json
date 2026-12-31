@@ -2,8 +2,8 @@
   "id": "40050925",
   "url": "https://issues.chromium.org/issues/40050925",
   "title": "SIGTRAP hit in JIT code (Builtins_InterpreterEntryTrampoline)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485115554](https://issues.chromium.org/issues/485115554) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Media |
 | **Platforms** | Linux, ChromeOS |
 | **Chrome Version** | Latest |

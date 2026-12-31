@@ -1,14 +1,15 @@
-# Security: [webkit] heap-use-after-free in WebCore::DOMWrapperWorld::~DOMWrapperWorld()+0x25b
+# Use-After-Free in WebCore::InspectorStyleSheet::setRuleStyleText
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [374241707](https://issues.chromium.org/issues/374241707) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P2 |
 | **Component** | Mobile>iOSWeb |
-| **Platforms** | iOS |
-| **Reporter** | m....@gmail.com |
+| **Platforms** | Mac |
+| **Chrome Version** | 129.0.0.0 |
+| **Reporter** | j6...@gmail.com |
 | **Assignee** | aj...@google.com |
 | **Created** | 2024-10-18 |
 | **Bounty** | $7,000.00 |

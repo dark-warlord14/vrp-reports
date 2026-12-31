@@ -2,9 +2,9 @@
   "id": "40061545",
   "url": "https://issues.chromium.org/issues/40061545",
   "title": "Security: Google Chrome for Android: Current-tab cross-application scripting (UXSS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals",
   "os_platforms": [
     "Android"

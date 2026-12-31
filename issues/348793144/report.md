@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [348793144](https://issues.chromium.org/issues/348793144) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly |
 | **Platforms** | Linux, ChromeOS |

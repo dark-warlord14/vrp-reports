@@ -2,9 +2,9 @@
   "id": "40068394",
   "url": "https://issues.chromium.org/issues/40068394",
   "title": "Uaf in OmniboxPopupPresenter::WaitForHandler",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

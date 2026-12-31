@@ -2,9 +2,9 @@
   "id": "468027781",
   "url": "https://issues.chromium.org/issues/468027781",
   "title": "Path traversal using \\.. causes sourceMappingURL to still load UNC paths on Windows",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools>Sources",
   "os_platforms": [
     "Windows"

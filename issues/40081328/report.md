@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081328](https://issues.chromium.org/issues/40081328) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Network>WebSockets, Internals>Network>SSL |
 | **Reporter** | [Deleted User] |
 | **Assignee** | ri...@chromium.org |

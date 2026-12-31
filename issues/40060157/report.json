@@ -2,8 +2,8 @@
   "id": "40060157",
   "url": "https://issues.chromium.org/issues/40060157",
   "title": "Typeconfuse in blink::LayoutTableRow::AddChild layout_table_row.cc:193",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [

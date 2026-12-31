@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [336012573](https://issues.chromium.org/issues/336012573) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Scheduling |
 | **Platforms** | Windows |

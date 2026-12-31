@@ -2,8 +2,8 @@
   "id": "40093356",
   "url": "https://issues.chromium.org/issues/40093356",
   "title": "WebRTC: Potential Use-after-free in VP8 Block Decoding (MFQE feature)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

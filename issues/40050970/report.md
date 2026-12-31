@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050970](https://issues.chromium.org/issues/40050970) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Compositing, Blink>Paint |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -1,14 +1,14 @@
-# XNNPACK resizes output tensor
+# OOB read in TFLite TransposeConvV2
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492668885](https://issues.chromium.org/issues/492668885) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P1 |
 | **Component** | Blink>WebML |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | re...@chromium.org |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Reporter** | he...@gmail.com |
 | **Assignee** | ju...@intel.com |
 | **Created** | 2026-03-14 |
 | **Bounty** | $3,000.00 |

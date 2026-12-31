@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064432](https://issues.chromium.org/issues/40064432) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |

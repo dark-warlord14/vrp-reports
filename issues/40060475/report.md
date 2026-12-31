@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060475](https://issues.chromium.org/issues/40060475) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy, Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ma...@gmail.com |

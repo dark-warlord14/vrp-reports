@@ -1,14 +1,15 @@
-# Refactor _unfencedTop MPArch code path
+# Fenced frame `_unfencedTop` navigation leaks `initiator_origin` to destination via `Sec-Fetch-Site`
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [487564032](https://issues.chromium.org/issues/487564032) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P4 |
-| **Component** | Blink>FencedFrames, UI>Browser>Navigation |
-| **Reporter** | gt...@chromium.org |
-| **Assignee** | sh...@chromium.org |
+| **Status** | Fixed |
+| **Severity** | S3-Low |
+| **Priority** | P3 |
+| **Component** | Blink>FencedFrames |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | os...@gmail.com |
+| **Assignee** | aj...@google.com |
 | **Created** | 2026-02-25 |
 | **Bounty** | $3,000.00 |
 

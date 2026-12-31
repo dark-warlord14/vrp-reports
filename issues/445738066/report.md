@@ -1,11 +1,11 @@
-# Google Chrome on iOS sad tabs with the following testcase.
+# (Switch statement) Google Chrome on iPadOS 26.0 sad tabs
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [445738066](https://issues.chromium.org/issues/445738066) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P2 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |
 | **Chrome Version** | 128.0.6613.34 |

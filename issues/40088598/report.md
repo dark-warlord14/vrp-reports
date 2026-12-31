@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088598](https://issues.chromium.org/issues/40088598) |
-| **Status** | Assigned |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P1 |
 | **Component** | Blink>Network>StreamsAPI |
 | **Reporter** | sk...@chromium.org |
 | **Assignee** | ri...@chromium.org |

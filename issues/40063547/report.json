@@ -2,9 +2,9 @@
   "id": "40063547",
   "url": "https://issues.chromium.org/issues/40063547",
   "title": "Security: heap-use-after-free in extensions::NativeExtensionBindingsSystem::HandleResponse",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>ServiceWorker, Platform>Extensions",
   "os_platforms": [
     "Linux",

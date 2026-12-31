@@ -2,9 +2,9 @@
   "id": "40090013",
   "url": "https://issues.chromium.org/issues/40090013",
   "title": "heap-buffer-overflow in SkAAClip::quickContains",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Linux"

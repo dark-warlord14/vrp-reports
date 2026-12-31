@@ -2,9 +2,9 @@
   "id": "375123371",
   "url": "https://issues.chromium.org/issues/375123371",
   "title": "WebGPU: Out-of-bounds GPU buffer access caused by @align",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [
     "Android",

@@ -1,11 +1,11 @@
-# Browser Process Heap-Use-After-Free in Digital Credentials API (Renderer → Browser Memory Corruption)
+# incomplete fix of 488617440
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503763493](https://issues.chromium.org/issues/503763493) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>Identity>DigitalCredentials |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wo...@gmail.com |

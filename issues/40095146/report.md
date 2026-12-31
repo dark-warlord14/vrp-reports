@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095146](https://issues.chromium.org/issues/40095146) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Autofill |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | li...@gmail.com |

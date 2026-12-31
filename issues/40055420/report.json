@@ -2,8 +2,8 @@
   "id": "40055420",
   "url": "https://issues.chromium.org/issues/40055420",
   "title": "Security: Integer Overflow leads to heap buffer overflow in the function ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo>Core",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "446124893",
   "url": "https://issues.chromium.org/issues/446124893",
   "title": "Wasm type confusion due to custom descriptors spec ambiguity in `ref.get_desc` exactness typing",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060350](https://issues.chromium.org/issues/40060350) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Platform>Apps, Platform>Apps>BrowserTag |
+| **Component** | Platform>GuestView |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | jt...@gmail.com |
 | **Assignee** | al...@chromium.org |

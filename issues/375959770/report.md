@@ -1,16 +1,16 @@
-# Arbitrary WASM type confusion due to module confusion in wasm-to-js tier-up
+# Debug check failed: IsSubtypeOf(value.type(), global.type, module_).
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [375959770](https://issues.chromium.org/issues/375959770) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Verified |
+| **Severity** | S4-Minimal |
 | **Priority** | P1 |
-| **Component** | Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Component** | Blink>JavaScript>WebAssembly |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2024-10230 |
-| **Reporter** | se...@gmail.com |
-| **Assignee** | ah...@chromium.org |
+| **Reporter** | ti...@gmail.com |
+| **Assignee** | ma...@chromium.org |
 | **Created** | 2024-10-28 |
 | **Bounty** | $11,000.00 |
 

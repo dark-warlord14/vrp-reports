@@ -2,8 +2,8 @@
   "id": "491555187",
   "url": "https://issues.chromium.org/issues/491555187",
   "title": "Chromium / Chrome DevTools Protocol: WebSocket Endpoint Missing Host Header Validation (DNS Rebinding Bypass)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [

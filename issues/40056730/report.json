@@ -2,8 +2,8 @@
   "id": "40056730",
   "url": "https://issues.chromium.org/issues/40056730",
   "title": "v8/Turbofan: Wrong optimization of bitfield checks",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [488803429](https://issues.chromium.org/issues/488803429) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Blink>WebRTC>RtpTransport |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | sh...@gmail.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064142](https://issues.chromium.org/issues/40064142) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Platform>DevTools, UI>Browser>WebUI |
 | **Platforms** | Linux |

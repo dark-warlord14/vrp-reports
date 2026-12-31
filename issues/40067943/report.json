@@ -2,8 +2,8 @@
   "id": "40067943",
   "url": "https://issues.chromium.org/issues/40067943",
   "title": "Security: V8: Debug check failed: result_type.IsSubtypeOf(output_graph_types_[index]).",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

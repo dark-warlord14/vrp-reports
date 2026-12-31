@@ -2,9 +2,9 @@
   "id": "474670215",
   "url": "https://issues.chromium.org/issues/474670215",
   "title": "Bypass for console.log %c formatter url filter",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>DevTools>Console",
   "os_platforms": [
     "Linux",

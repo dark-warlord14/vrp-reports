@@ -2,8 +2,8 @@
   "id": "40059921",
   "url": "https://issues.chromium.org/issues/40059921",
   "title": "chrome://image allows arbitrary images to be navigated to as a trusted chrome page",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Enterprise, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation, UI>Browser>WebUI",
   "os_platforms": [

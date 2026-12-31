@@ -2,8 +2,8 @@
   "id": "40055822",
   "url": "https://issues.chromium.org/issues/40055822",
   "title": "Security: Heap-use-after-free in media_router::WebContentsDisplayObserverView::OnBrowserSetLastActive",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Cast>UI",
   "os_platforms": [

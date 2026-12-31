@@ -1,15 +1,15 @@
-# Heap OOB write in XNNPACK Pool2D via integer overflow
+# Integer overflow in XNNPack tensor size computation leads to heap OOB write in the GPU process via WebNN pool2d
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493747582](https://issues.chromium.org/issues/493747582) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>WebML |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ki...@gmail.com |
-| **Assignee** | we...@intel.com |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | je...@gmail.com |
+| **Assignee** | ly...@google.com |
 | **Created** | 2026-03-18 |
 | **Bounty** | $43,000.00 |
 

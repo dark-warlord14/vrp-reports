@@ -2,8 +2,8 @@
   "id": "40058058",
   "url": "https://issues.chromium.org/issues/40058058",
   "title": "uaf in  chrome_pdf::PdfViewPluginBase::LoadAccessibility",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF>Accessibility",
   "os_platforms": [

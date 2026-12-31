@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059988](https://issues.chromium.org/issues/40059988) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebUI |
 | **Platforms** | ChromeOS |
 | **Reporter** | ya...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "428455319",
   "url": "https://issues.chromium.org/issues/428455319",
   "title": "Permission element inner div with style text-emphasis:꧁; and text-emphasis-position: over right; can be abused if no element in the parent chain has any text-emphasis:꧁; and text-emphasis-position: over right; are set.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Permissions>PermissionElement",
   "os_platforms": [
     "Android",

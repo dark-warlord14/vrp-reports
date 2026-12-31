@@ -2,9 +2,9 @@
   "id": "40055541",
   "url": "https://issues.chromium.org/issues/40055541",
   "title": "Security: Range miscalculation for nodes of type SpeculativeSafeIntegerAdd in v8's TurboFan",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Android",

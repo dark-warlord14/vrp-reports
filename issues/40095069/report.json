@@ -2,9 +2,9 @@
   "id": "40095069",
   "url": "https://issues.chromium.org/issues/40095069",
   "title": "Site Isolation breaking bug in filesystem",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

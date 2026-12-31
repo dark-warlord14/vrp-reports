@@ -2,9 +2,9 @@
   "id": "40091470",
   "url": "https://issues.chromium.org/issues/40091470",
   "title": "Heap-buffer-overflow in blink::NormalizeLineEndingsToCRLF",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>Forms",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40064543",
   "url": "https://issues.chromium.org/issues/40064543",
   "title": "Audio player's download functionality allows bypassing the \"allow-downloads\" flag of sandboxed iframes",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Media>Audio, Blink>SecurityFeature>IFrameSandbox, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

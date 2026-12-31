@@ -2,8 +2,8 @@
   "id": "40067380",
   "url": "https://issues.chromium.org/issues/40067380",
   "title": "Security: UAF in VisualSearchClassifierHost::StartClassificationWithModel",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser",
   "os_platforms": [

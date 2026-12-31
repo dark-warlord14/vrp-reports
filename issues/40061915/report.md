@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40061915](https://issues.chromium.org/issues/40061915) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Severity** | S0-Critical |
+| **Priority** | P3 |
 | **Component** | Blink>ViewTransitions |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

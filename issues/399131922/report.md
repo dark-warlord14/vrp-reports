@@ -1,15 +1,15 @@
-# Improper restriction in password saving form, while navigation from one site to another site
+# Security: Save Password bubble saves credentials to wrong site
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [399131922](https://issues.chromium.org/issues/399131922) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P3 |
-| **Component** | Privacy, UI>Browser>Passwords |
-| **Platforms** | Linux, Mac, Windows |
-| **Reporter** | ch...@gmail.com |
-| **Assignee** | va...@chromium.org |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
+| **Component** | UI>Browser>Passwords |
+| **Platforms** | Mac, Windows |
+| **Reporter** | al...@alesandroortiz.com |
+| **Assignee** | at...@google.com |
 | **Created** | 2025-02-26 |
 | **Bounty** | $500.00 |
 

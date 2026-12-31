@@ -2,8 +2,8 @@
   "id": "40061636",
   "url": "https://issues.chromium.org/issues/40061636",
   "title": "Security: heap-buffer-overflow  in network::ThrottlingNetworkInterceptor::UpdateThrottledRecords",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Services>Network, Platform>DevTools>Network",
   "os_platforms": [

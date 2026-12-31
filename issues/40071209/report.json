@@ -2,9 +2,9 @@
   "id": "40071209",
   "url": "https://issues.chromium.org/issues/40071209",
   "title": "Security: heap-buffer-overflow vrend_write_to_iovec",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

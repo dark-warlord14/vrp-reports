@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086990](https://issues.chromium.org/issues/40086990) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Bindings, Blink>JavaScript |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

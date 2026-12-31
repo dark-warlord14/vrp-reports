@@ -2,9 +2,9 @@
   "id": "501646327",
   "url": "https://issues.chromium.org/issues/501646327",
   "title": "CanvasRenderingContext2D::drawFocusIfNeeded dangling `Path` use-after-free",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Canvas",
   "os_platforms": [
     "Android",

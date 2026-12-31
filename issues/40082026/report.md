@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082026](https://issues.chromium.org/issues/40082026) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF, UI>Browser>Navigation |
 | **Reporter** | ch...@gmail.com |
 | **Assignee** | rd...@chromium.org |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082454](https://issues.chromium.org/issues/40082454) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Plugins>Flash |
 | **CVE IDs** | CVE-2015-5563 |

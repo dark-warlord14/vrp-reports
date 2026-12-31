@@ -2,9 +2,9 @@
   "id": "40059657",
   "url": "https://issues.chromium.org/issues/40059657",
   "title": "Security: heap-after-free on ash/wm/splitview/split_view_controller.cc (chromeOS)",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P4",
+  "status": "Duplicate",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Shell",
   "os_platforms": [
     "ChromeOS"

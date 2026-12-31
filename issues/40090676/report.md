@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090676](https://issues.chromium.org/issues/40090676) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>USB |
 | **Platforms** | Windows |
 | **Reporter** | ve...@gmail.com |

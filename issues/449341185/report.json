@@ -2,9 +2,9 @@
   "id": "449341185",
   "url": "https://issues.chromium.org/issues/449341185",
   "title": "SEGV_ACCERR in V8",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>JavaScript, Blink>JavaScript>Regexp",
   "os_platforms": [
     "Android",

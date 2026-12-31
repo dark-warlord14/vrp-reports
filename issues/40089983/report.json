@@ -2,9 +2,9 @@
   "id": "40089983",
   "url": "https://issues.chromium.org/issues/40089983",
   "title": "Referrer Policy bypass using Navigation Timing API",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>PerformanceAPIs>NavigationTiming",
   "os_platforms": [
     "Android",

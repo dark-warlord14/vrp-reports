@@ -2,9 +2,9 @@
   "id": "391114799",
   "url": "https://issues.chromium.org/issues/391114799",
   "title": "Extensions without file URL access can open UNC paths through chrome.debugger",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Windows"

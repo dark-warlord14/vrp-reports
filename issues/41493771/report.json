@@ -2,8 +2,8 @@
   "id": "41493771",
   "url": "https://issues.chromium.org/issues/41493771",
   "title": "Security: Capture Autofill Data using showPicker Spoofing",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Privacy, UI>Browser>Autofill",
   "os_platforms": [

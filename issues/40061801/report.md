@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061801](https://issues.chromium.org/issues/40061801) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
-| **Component** | Internals>Headless, Platform>DevTools |
+| **Priority** | P2 |
+| **Component** | Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | zs...@canva.com |
 | **Assignee** | al...@chromium.org |

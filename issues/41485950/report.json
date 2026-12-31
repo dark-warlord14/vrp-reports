@@ -2,8 +2,8 @@
   "id": "41485950",
   "url": "https://issues.chromium.org/issues/41485950",
   "title": "Security: CRX3 File Signature Verification Bypass via Embedded ZIP64 Payload",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Cast, Internals>Installer>Components, Internals>Updater, Platform>Extensions",
   "os_platforms": [

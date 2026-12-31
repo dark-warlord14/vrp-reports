@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067111](https://issues.chromium.org/issues/40067111) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Speed>Tracing |
 | **Platforms** | Linux, Windows |

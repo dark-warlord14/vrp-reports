@@ -2,9 +2,9 @@
   "id": "41496084",
   "url": "https://issues.chromium.org/issues/41496084",
   "title": "Security: Download & Execute File Silently Without Knowing User in Chrome",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>DataTransfer, Blink>Fullscreen, UI>Browser>Downloads, UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

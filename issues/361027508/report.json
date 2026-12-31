@@ -2,8 +2,8 @@
   "id": "361027508",
   "url": "https://issues.chromium.org/issues/361027508",
   "title": "GPU process crash via WebGPU shader - UAF in mesa gcm_schedule_early_instr at src/compiler/nir/nir_opt_gcm.c:477",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU",
   "os_platforms": [

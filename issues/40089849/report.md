@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089849](https://issues.chromium.org/issues/40089849) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Internals>Sandbox |
 | **Platforms** | Mac |
 | **Reporter** | ha...@gmail.com |

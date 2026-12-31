@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088758](https://issues.chromium.org/issues/40088758) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy, Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058243](https://issues.chromium.org/issues/40058243) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>HID, Blink>Serial, Blink>USB |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | bu...@gmail.com |
+| **Reporter** | ak...@gmail.com |
 | **Assignee** | re...@chromium.org |
 | **Created** | 2021-12-15 |
 | **Bounty** | $3,000.00 |

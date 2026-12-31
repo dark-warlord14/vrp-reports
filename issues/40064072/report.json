@@ -2,8 +2,8 @@
   "id": "40064072",
   "url": "https://issues.chromium.org/issues/40064072",
   "title": "Security: heap-use-after-free ui/ozone/platform/wayland/host/wayland_connection.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Ozone",
   "os_platforms": [

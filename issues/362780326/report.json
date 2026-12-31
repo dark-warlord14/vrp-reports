@@ -1,13 +1,14 @@
 {
   "id": "362780326",
   "url": "https://issues.chromium.org/issues/362780326",
-  "title": "WebAssembly OOB memory access due to cached memory index confusion",
-  "status": "Assigned",
+  "title": "WebAssembly OOB memory access on SmiTagging<8> platforms due to i31.get_s sign extension",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P1",
+  "priority": "P4",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",
+    "Fuchsia",
     "Linux",
     "Mac",
     "Windows",

@@ -2,9 +2,9 @@
   "id": "40058312",
   "url": "https://issues.chromium.org/issues/40058312",
   "title": "Heap-use-after-free in optimization_guide::OptimizationGuideStore::ClearFetchedHintsFromDatabase",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>OptimizationGuide",
   "os_platforms": [
     "Windows"

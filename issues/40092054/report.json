@@ -2,9 +2,9 @@
   "id": "40092054",
   "url": "https://issues.chromium.org/issues/40092054",
   "title": "Security: Kernel Level Memory Leak as a result of GDI object creations",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

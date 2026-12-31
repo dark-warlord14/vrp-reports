@@ -2,8 +2,8 @@
   "id": "379009132",
   "url": "https://issues.chromium.org/issues/379009132",
   "title": "Potential type confusion in wasm and js interaction",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40061001",
   "url": "https://issues.chromium.org/issues/40061001",
   "title": "Security: heap-use-after-free in GrClientMappedBufferManager::owningDirectContext",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU, Internals>Skia",
   "os_platforms": [

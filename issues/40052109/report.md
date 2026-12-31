@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052109](https://issues.chromium.org/issues/40052109) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>SecurityFeature |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

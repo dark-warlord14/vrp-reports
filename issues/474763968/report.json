@@ -2,9 +2,9 @@
   "id": "474763968",
   "url": "https://issues.chromium.org/issues/474763968",
   "title": "ClipboardHost custom format methods bypass IsClipboardPasteAllowed (Issue 40051481 incomplete)",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>DataTransfer",
   "os_platforms": [
     "Android",

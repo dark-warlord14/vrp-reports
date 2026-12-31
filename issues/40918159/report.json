@@ -2,9 +2,9 @@
   "id": "40918159",
   "url": "https://issues.chromium.org/issues/40918159",
   "title": "Security: (Android) file download with long name cannot show the extension file it lead to spoof",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android"

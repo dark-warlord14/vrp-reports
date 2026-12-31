@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086911](https://issues.chromium.org/issues/40086911) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WindowDialog, UI>Browser, UI>Browser>Omnibox>SecurityIndicators |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | xi...@gmail.com |

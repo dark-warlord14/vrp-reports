@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [326607001](https://issues.chromium.org/issues/326607001) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript, Infra>Client>V8 |
 | **Platforms** | Linux |
 | **Reporter** | wh...@gmail.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057791](https://issues.chromium.org/issues/40057791) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebRTC>Audio |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

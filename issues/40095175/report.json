@@ -2,9 +2,9 @@
   "id": "40095175",
   "url": "https://issues.chromium.org/issues/40095175",
   "title": "Security: dangling markup protection bypass with <portal> element",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Portals",
   "os_platforms": [
     "Android",

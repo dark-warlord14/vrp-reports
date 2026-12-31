@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059331](https://issues.chromium.org/issues/40059331) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>SegmentationPlatform |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

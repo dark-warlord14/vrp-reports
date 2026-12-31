@@ -2,9 +2,9 @@
   "id": "40062941",
   "url": "https://issues.chromium.org/issues/40062941",
   "title": "Security: Bug 1238631 regression (Share dialog on Windows can render over address bar, window controls)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>WebShare",
   "os_platforms": [
     "Windows"

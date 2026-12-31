@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077703](https://issues.chromium.org/issues/40077703) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Platforms** | Android, Linux, Mac, ChromeOS |
 | **Reporter** | jl...@chromium.org |

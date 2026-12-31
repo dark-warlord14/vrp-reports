@@ -2,8 +2,8 @@
   "id": "40082671",
   "url": "https://issues.chromium.org/issues/40082671",
   "title": "Security: Cross-site read access to PDF files",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Obsolete",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057665](https://issues.chromium.org/issues/40057665) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Profiles, UI>Browser>ReportAnIssue |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40067517",
   "url": "https://issues.chromium.org/issues/40067517",
   "title": "Initiator origin not propagated on cross-profile navigations",
-  "status": "Verified",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
   "priority": "P4",
   "component": "Internals>Permissions",
   "os_platforms": [

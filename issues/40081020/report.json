@@ -2,9 +2,9 @@
   "id": "40081020",
   "url": "https://issues.chromium.org/issues/40081020",
   "title": "It's possible to load chrome-extension:// URLs",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Fuchsia",

@@ -2,8 +2,8 @@
   "id": "40061367",
   "url": "https://issues.chromium.org/issues/40061367",
   "title": "Multiple checks fail, cross process crash, maybe race condition & use-after-free in video_encoder.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [

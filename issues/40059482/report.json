@@ -2,8 +2,8 @@
   "id": "40059482",
   "url": "https://issues.chromium.org/issues/40059482",
   "title": "Security: [ANGLE] Heap use-after-free when deleting TransformFeedback",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

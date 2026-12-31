@@ -2,9 +2,9 @@
   "id": "481882038",
   "url": "https://issues.chromium.org/issues/481882038",
   "title": "Cross-origin PDF placeholder download misclassified as browser-initiated request",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

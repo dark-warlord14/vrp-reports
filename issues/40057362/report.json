@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40057362",
   "title": "Security: UAF in IdentityDialogController::ShowIdProviderWindow",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "severity": "S0-Critical",
+  "priority": "P3",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Linux",

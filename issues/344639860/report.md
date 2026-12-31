@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [344639860](https://issues.chromium.org/issues/344639860) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Dawn>Tint, Internals>GPU>Dawn |
+| **Component** | Dawn>Tint |
 | **Platforms** | Windows |
 | **Reporter** | wg...@gmail.com |
 | **Assignee** | ch...@google.com |

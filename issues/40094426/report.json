@@ -2,9 +2,9 @@
   "id": "40094426",
   "url": "https://issues.chromium.org/issues/40094426",
   "title": "use-after-free happening in unittest LayerTreeHostImplTest.ScrollSnapOnY",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input, Blink>Scroll",
   "os_platforms": [
     "Android",

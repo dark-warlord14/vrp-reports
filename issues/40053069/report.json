@@ -2,9 +2,9 @@
   "id": "40053069",
   "url": "https://issues.chromium.org/issues/40053069",
   "title": "Security: SameSite policy bypassed with Service Worker FetchEvent",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>ServiceWorker, Internals>Network>Cookies",
   "os_platforms": [
     "Android",

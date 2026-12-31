@@ -2,9 +2,9 @@
   "id": "40057926",
   "url": "https://issues.chromium.org/issues/40057926",
   "title": "Security: Scrolls are detectable cross-site upon using the Scroll to text fragment feature. ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Scroll",
   "os_platforms": [
     "Android",

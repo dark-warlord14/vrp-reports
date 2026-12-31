@@ -1,10 +1,10 @@
 {
   "id": "506010945",
   "url": "https://issues.chromium.org/issues/506010945",
-  "title": "AddressSanitizer heap-buffer-overflow in skcms CLUT from a PNG iCCP chunk on the default Rust ICC path",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "title": "Heap-buffer-overflow in skcms clut() via a PNG iCCP mAB tag with output_channels=1 on the default Rust ICC path",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Android",

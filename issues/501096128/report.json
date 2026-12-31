@@ -2,8 +2,8 @@
   "id": "501096128",
   "url": "https://issues.chromium.org/issues/501096128",
   "title": "Dawn: heap-use-after-free in wire client ObjectStore via multithreaded WebGPU",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Dawn",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089384](https://issues.chromium.org/issues/40089384) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | s....@gmail.com |

@@ -2,9 +2,9 @@
   "id": "484082189",
   "url": "https://issues.chromium.org/issues/484082189",
   "title": "Security Regression: Trusted UI (Omnibox) fails to render/disappears due to CoordinatorLayout migration logic failure.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox>SecurityIndicators",
   "os_platforms": [
     "Android"

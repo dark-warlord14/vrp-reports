@@ -2,8 +2,8 @@
   "id": "40061151",
   "url": "https://issues.chromium.org/issues/40061151",
   "title": "Security: Report 2 Vulnerabilities in WebSQL",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>WebSQL",
   "os_platforms": [

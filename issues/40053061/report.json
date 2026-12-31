@@ -2,9 +2,9 @@
   "id": "40053061",
   "url": "https://issues.chromium.org/issues/40053061",
   "title": "CSP Bypass via Chrome Extension",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Platform>Extensions",
   "os_platforms": [
     "Linux",

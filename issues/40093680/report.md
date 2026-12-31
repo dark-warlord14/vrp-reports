@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093680](https://issues.chromium.org/issues/40093680) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |
 | **Reporter** | ch...@gmail.com |

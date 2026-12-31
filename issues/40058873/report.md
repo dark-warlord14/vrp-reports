@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058873](https://issues.chromium.org/issues/40058873) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

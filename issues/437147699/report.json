@@ -2,8 +2,8 @@
   "id": "437147699",
   "url": "https://issues.chromium.org/issues/437147699",
   "title": "Chrome on Android: Spoof issue triggered by bottom address bar",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [

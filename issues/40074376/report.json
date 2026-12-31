@@ -2,9 +2,9 @@
   "id": "40074376",
   "url": "https://issues.chromium.org/issues/40074376",
   "title": "Security: XSS in contenteditable elements via svg>use xlink:href ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>DataTransfer, Blink>Editing>Paste, Blink>SecurityFeature>SanitizerAPI",
   "os_platforms": [
     "Android",

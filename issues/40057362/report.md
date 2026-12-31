@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40057362](https://issues.chromium.org/issues/40057362) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Severity** | S0-Critical |
+| **Priority** | P3 |
 | **Component** | Blink>Identity>FedCM |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | jt...@gmail.com |

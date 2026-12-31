@@ -2,8 +2,8 @@
   "id": "40088841",
   "url": "https://issues.chromium.org/issues/40088841",
   "title": "MediaStreamTrack.applyConstraints will crash the tab if executed in quick succession",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ImageCapture",
   "os_platforms": [

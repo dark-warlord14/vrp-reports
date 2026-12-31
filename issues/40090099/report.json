@@ -2,9 +2,9 @@
   "id": "40090099",
   "url": "https://issues.chromium.org/issues/40090099",
   "title": "Cross-Origin image data leak via cache and canvas",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Image, Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Android",

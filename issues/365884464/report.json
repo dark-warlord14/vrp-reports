@@ -2,8 +2,8 @@
   "id": "365884464",
   "url": "https://issues.chromium.org/issues/365884464",
   "title": "out of bound write in skia  DrawAtlasOpImpl::DrawAtlasOpImpl",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40059289",
   "url": "https://issues.chromium.org/issues/40059289",
   "title": "Google Chrome WebGPU DoBufferDestroy kDirect allocation use-after-free vulnerability  - TALOS-2022-1508",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

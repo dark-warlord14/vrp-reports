@@ -2,8 +2,8 @@
   "id": "40096089",
   "url": "https://issues.chromium.org/issues/40096089",
   "title": "Security: Use-after-free in CXFA_FFDocView::SetFocus",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "346618785",
   "url": "https://issues.chromium.org/issues/346618785",
   "title": "GPU process crash via WebGPU shader - Stack use-after-return at HLMatrixLowerPass.cpp:63",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

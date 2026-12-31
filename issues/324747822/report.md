@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [324747822](https://issues.chromium.org/issues/324747822) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

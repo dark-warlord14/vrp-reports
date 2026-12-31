@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050340](https://issues.chromium.org/issues/40050340) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>Payments, Internals>Sandbox>SiteIsolation |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | we...@gmail.com |

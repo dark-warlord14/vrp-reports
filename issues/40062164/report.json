@@ -2,8 +2,8 @@
   "id": "40062164",
   "url": "https://issues.chromium.org/issues/40062164",
   "title": "Security: Debug check failed: Shared heap must not have clients at teardown, leading to SEGV_ACCERR",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

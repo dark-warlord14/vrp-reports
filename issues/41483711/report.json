@@ -2,8 +2,8 @@
   "id": "41483711",
   "url": "https://issues.chromium.org/issues/41483711",
   "title": "Security: Title : Debug check failed: Asm().current_block()->IsMerge() && inputs.size() == Asm().current_block()->Predecessors().size(). in v8, leading to SEGV",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

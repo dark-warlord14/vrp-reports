@@ -1,15 +1,15 @@
-# OOB Write in GraphBuilderTflite::SerializeConv2d
+# OOB Write in the ruy::KernelFloatNeon (GPU process)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492450478](https://issues.chromium.org/issues/492450478) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebML |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Mac, Windows |
 | **Reporter** | he...@gmail.com |
-| **Assignee** | ly...@google.com |
+| **Assignee** | ni...@intel.com |
 | **Created** | 2026-03-13 |
 | **Bounty** | $23,000.00 |
 

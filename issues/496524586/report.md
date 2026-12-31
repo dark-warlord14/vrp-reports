@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [496524586](https://issues.chromium.org/issues/496524586) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>SanitizerAPI |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

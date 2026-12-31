@@ -2,8 +2,8 @@
   "id": "40064170",
   "url": "https://issues.chromium.org/issues/40064170",
   "title": "Portals URL spoof after crash",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Portals",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40076366",
   "url": "https://issues.chromium.org/issues/40076366",
   "title": "Security: Screenshot theft using WebGL",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals, Internals>GPU",
   "os_platforms": [
     "Mac"

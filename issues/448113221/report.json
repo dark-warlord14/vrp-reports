@@ -2,8 +2,8 @@
   "id": "448113221",
   "url": "https://issues.chromium.org/issues/448113221",
   "title": "LPE - Arbitrary File Write in Google Chrome Enterprise (MacOS): The GoogleUpdater, which is executed by root, follows symlinks when writing the file settings.dat in the user folder",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Updater",
   "os_platforms": [

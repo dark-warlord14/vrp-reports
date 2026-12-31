@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [460599518](https://issues.chromium.org/issues/460599518) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Passwords |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 142.0.7444.59 |

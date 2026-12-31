@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055405](https://issues.chromium.org/issues/40055405) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Platform>DevTools, Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

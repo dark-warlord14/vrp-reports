@@ -2,8 +2,8 @@
   "id": "40054261",
   "url": "https://issues.chromium.org/issues/40054261",
   "title": "Security: UAF in LocationBar",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser, UI>Browser>Omnibox",
   "os_platforms": [

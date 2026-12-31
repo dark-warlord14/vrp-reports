@@ -1,15 +1,15 @@
-# Security: Debug check failed: !type.is_uninhabited()
+# Security: AddressSanitizer: TRAP src/wasm/baseline/arm64/liftoff-assembler-arm64-inl.h:296:5
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [343633071](https://issues.chromium.org/issues/343633071) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | rh...@gmail.com |
-| **Assignee** | ml...@chromium.org |
+| **Assignee** | jk...@chromium.org |
 | **Created** | 2024-05-30 |
 | **Bounty** | $7,000.00 |
 

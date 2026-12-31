@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [326765855](https://issues.chromium.org/issues/326765855) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux |
 | **Reporter** | em...@gmail.com |

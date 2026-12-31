@@ -2,14 +2,15 @@
   "id": "409342999",
   "url": "https://issues.chromium.org/issues/409342999",
   "title": "page crash after breakpoint and resume, and in other cases",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",
     "Mac",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": "135.0.0.0",
   "cve_ids": [],

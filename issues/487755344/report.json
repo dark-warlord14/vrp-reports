@@ -2,8 +2,8 @@
   "id": "487755344",
   "url": "https://issues.chromium.org/issues/487755344",
   "title": "OOB in GPU process: Missing negative length validation in Bucket::GetAsStrings.",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

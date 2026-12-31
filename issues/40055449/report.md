@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40055449](https://issues.chromium.org/issues/40055449) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Blink>PerformanceAPIs |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ra...@gmail.com |

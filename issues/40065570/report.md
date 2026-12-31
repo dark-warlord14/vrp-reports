@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065570](https://issues.chromium.org/issues/40065570) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Services>Viz |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

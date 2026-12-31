@@ -2,9 +2,9 @@
   "id": "40063014",
   "url": "https://issues.chromium.org/issues/40063014",
   "title": "LZ and ZST files which are another form of Archive file is missing into the gesture file types",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Windows"

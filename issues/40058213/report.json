@@ -2,9 +2,9 @@
   "id": "40058213",
   "url": "https://issues.chromium.org/issues/40058213",
   "title": "Security: Elevation of Privileges in chrome installer when removing scoped directory during updates",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

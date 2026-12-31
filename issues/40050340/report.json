@@ -2,9 +2,9 @@
   "id": "40050340",
   "url": "https://issues.chromium.org/issues/40050340",
   "title": "PaymentManager: attacker has some control over PaymentManager/PaymentInstruments of a cross-origin context",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Payments, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

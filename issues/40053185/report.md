@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053185](https://issues.chromium.org/issues/40053185) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>Network |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | vu...@gmail.com |

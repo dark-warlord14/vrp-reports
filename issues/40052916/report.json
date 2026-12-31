@@ -2,8 +2,8 @@
   "id": "40052916",
   "url": "https://issues.chromium.org/issues/40052916",
   "title": "Security: UAF in RemotePlayback due to iterator invalidation (Android only)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>RemotePlayback",
   "os_platforms": [

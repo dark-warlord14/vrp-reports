@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40058436](https://issues.chromium.org/issues/40058436) |
 | **Status** | Assigned |
-| **Severity** | S1-High |
-| **Priority** | P3 |
+| **Severity** | S3-Low |
+| **Priority** | P1 |
 | **Component** | Privacy>Fingerprinting |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | is...@oy.ne.ro |

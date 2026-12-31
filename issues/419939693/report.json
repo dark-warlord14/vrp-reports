@@ -2,8 +2,8 @@
   "id": "419939693",
   "url": "https://issues.chromium.org/issues/419939693",
   "title": "GPU process crash via WebGPU shader - heap-buffer-overflow in Mesa build_interference_graph",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

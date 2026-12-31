@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092771](https://issues.chromium.org/issues/40092771) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | cl...@gmail.com |

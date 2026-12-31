@@ -2,9 +2,9 @@
   "id": "40087657",
   "url": "https://issues.chromium.org/issues/40087657",
   "title": "IDN URL Spoofing with TIFINAGH LETTER YAN",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Omnibox, UI>Internationalization",
   "os_platforms": [
     "Mac",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [483853103](https://issues.chromium.org/issues/483853103) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Agentic Platform>WebMCP |
 | **Platforms** | Linux, ChromeOS |

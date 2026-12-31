@@ -1,15 +1,15 @@
-# Save As file dialog steal focus behind the PictureinPictureAPI save malicious file at arbitrary path
+# Mass File Deletion Without User Awareness in chrome
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [415979072](https://issues.chromium.org/issues/415979072) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
 | **Priority** | P2 |
 | **Component** | Blink>Media>PictureInPicture |
-| **Platforms** | Linux, Windows, ChromeOS |
-| **Chrome Version** | 132.0.6834.46  |
-| **Reporter** | pu...@gmail.com |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Chrome Version** | 136.0.0.0 |
+| **Reporter** | ki...@gmail.com |
 | **Assignee** | st...@chromium.org |
 | **Created** | 2025-05-06 |
 | **Bounty** | $1,000.00 |

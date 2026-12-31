@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081962](https://issues.chromium.org/issues/40081962) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Internals>Network>Auth, Internals>Plugins>PDF, Platform>Apps>BrowserTag |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Internals>Network>Auth, Internals>Plugins>PDF |
 | **Reporter** | ch...@gmail.com |
 | **Assignee** | wj...@chromium.org |
 | **Created** | 2015-04-29 |

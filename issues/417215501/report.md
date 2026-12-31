@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [417215501](https://issues.chromium.org/issues/417215501) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation>BFCache |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

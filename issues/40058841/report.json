@@ -2,8 +2,8 @@
   "id": "40058841",
   "url": "https://issues.chromium.org/issues/40058841",
   "title": "Security: libxml2 growBuffer integer overflow on 64-bit machines",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals",
   "os_platforms": [

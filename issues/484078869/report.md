@@ -1,15 +1,15 @@
-# Heap Buffer Overflow (READ) in TFLite + XNNPack via WebNN
+# webnn Heap-buffer-overflow (READ of 4 bytes) in TFLite's mirror_pad.cc:151
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484078869](https://issues.chromium.org/issues/484078869) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | to...@gmail.com |
-| **Assignee** | re...@chromium.org |
+| **Assignee** | ju...@intel.com |
 | **Created** | 2026-02-12 |
 | **Bounty** | $43,000.00 |
 

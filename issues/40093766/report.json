@@ -2,9 +2,9 @@
   "id": "40093766",
   "url": "https://issues.chromium.org/issues/40093766",
   "title": "crash_sender: invalid crash report names can trigger arbitrary file deletion as root",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40068607](https://issues.chromium.org/issues/40068607) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>FullScreen |
 | **Platforms** | Linux, Windows, ChromeOS |
 | **Reporter** | pu...@gmail.com |

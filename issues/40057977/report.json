@@ -2,8 +2,8 @@
   "id": "40057977",
   "url": "https://issues.chromium.org/issues/40057977",
   "title": "Security: heap-use-after-free in the media::AudioManagerBase in the browser process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia",
   "os_platforms": [

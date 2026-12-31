@@ -2,8 +2,8 @@
   "id": "425583995",
   "url": "https://issues.chromium.org/issues/425583995",
   "title": "Debug check failed: pc_offset() < unresolved_branches_first_limit()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

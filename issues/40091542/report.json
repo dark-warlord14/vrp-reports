@@ -2,9 +2,9 @@
   "id": "40091542",
   "url": "https://issues.chromium.org/issues/40091542",
   "title": "Cross-origin stylesheet content is readable using SW",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CSS, Blink>ServiceWorker",
   "os_platforms": [
     "Windows"

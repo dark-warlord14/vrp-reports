@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060426](https://issues.chromium.org/issues/40060426) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>TaskManager |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

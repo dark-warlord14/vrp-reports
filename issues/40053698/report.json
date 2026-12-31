@@ -2,9 +2,9 @@
   "id": "40053698",
   "url": "https://issues.chromium.org/issues/40053698",
   "title": "Security: Yet another universal XSS via copy&paste",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Editing, Blink>MathML",
   "os_platforms": [
     "Android",

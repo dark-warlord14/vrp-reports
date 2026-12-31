@@ -2,9 +2,9 @@
   "id": "40063023",
   "url": "https://issues.chromium.org/issues/40063023",
   "title": "Security: Document PIP origin spoof",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture, UI>Browser>Navigation",
   "os_platforms": [
     "Fuchsia",

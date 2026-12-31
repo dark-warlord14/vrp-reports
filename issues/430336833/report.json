@@ -2,8 +2,8 @@
   "id": "430336833",
   "url": "https://issues.chromium.org/issues/430336833",
   "title": "Cross-context string leakage via V8 string_table",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Bindings",
   "os_platforms": [

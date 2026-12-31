@@ -2,9 +2,9 @@
   "id": "40054254",
   "url": "https://issues.chromium.org/issues/40054254",
   "title": "Requests for script sent even when main document is text/plain",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>HTML>Parser",
   "os_platforms": [
     "Linux",

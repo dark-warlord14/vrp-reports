@@ -2,8 +2,8 @@
   "id": "40091367",
   "url": "https://issues.chromium.org/issues/40091367",
   "title": "Security: Uninitialized Memory Read in CXFA_LayoutPageMgr::GetAvailHeight",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

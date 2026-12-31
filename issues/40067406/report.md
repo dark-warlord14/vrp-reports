@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067406](https://issues.chromium.org/issues/40067406) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Cast>Streaming |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

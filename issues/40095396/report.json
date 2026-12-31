@@ -2,8 +2,8 @@
   "id": "40095396",
   "url": "https://issues.chromium.org/issues/40095396",
   "title": "Security: PDFium Font Parsing Heap Use After Free Vulnerability",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

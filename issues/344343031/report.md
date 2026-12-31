@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [344343031](https://issues.chromium.org/issues/344343031) |
-| **Status** | Verified |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Reporter** | ki...@sec.in.tum.de |
 | **Assignee** | sa...@chromium.org |

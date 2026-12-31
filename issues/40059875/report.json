@@ -2,9 +2,9 @@
   "id": "40059875",
   "url": "https://issues.chromium.org/issues/40059875",
   "title": "Safebrowsing does not trigger a malware warning for malware loaded through an embed",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Windows"

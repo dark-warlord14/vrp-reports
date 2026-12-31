@@ -2,8 +2,8 @@
   "id": "40050970",
   "url": "https://issues.chromium.org/issues/40050970",
   "title": "UAF in blink::PaintLayer::CommonAncestor",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Compositing, Blink>Paint",
   "os_platforms": [

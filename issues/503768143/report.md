@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503768143](https://issues.chromium.org/issues/503768143) |
-| **Status** | New |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Android, ChromeOS |

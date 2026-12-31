@@ -2,8 +2,8 @@
   "id": "490642836",
   "url": "https://issues.chromium.org/issues/490642836",
   "title": "Rewriter stack overflow can corrupt AST and can cause wrong-scope bytecode generation",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Parser",
   "os_platforms": [

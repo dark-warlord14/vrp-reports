@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486761172](https://issues.chromium.org/issues/486761172) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Windows |
 | **Chrome Version** | 145.0.7632.110 (Official Build) (64-bit) |

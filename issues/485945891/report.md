@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485945891](https://issues.chromium.org/issues/485945891) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>GPU>Internals |
 | **Platforms** | Android |

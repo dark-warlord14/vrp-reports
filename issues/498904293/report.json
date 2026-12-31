@@ -2,8 +2,8 @@
   "id": "498904293",
   "url": "https://issues.chromium.org/issues/498904293",
   "title": "Arbitrary Memory Read and Write in ANGLE GL Backend via PBO Desync",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

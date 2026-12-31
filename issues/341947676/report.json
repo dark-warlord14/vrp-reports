@@ -2,9 +2,9 @@
   "id": "341947676",
   "url": "https://issues.chromium.org/issues/341947676",
   "title": "Security: PEPC element max-(width|height) restrictions can be bypassed with larger min-(width|height) value",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Fuchsia",

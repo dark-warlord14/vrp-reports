@@ -2,8 +2,8 @@
   "id": "41491234",
   "url": "https://issues.chromium.org/issues/41491234",
   "title": "Security: use-after-free of wasm memory buffer due to mismatch of cached memory in ReloadInstanceCacheIntoSsa",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

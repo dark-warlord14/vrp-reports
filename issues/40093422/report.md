@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093422](https://issues.chromium.org/issues/40093422) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Network, Internals>Network>QUIC |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "41497180",
   "url": "https://issues.chromium.org/issues/41497180",
   "title": "UAF in webrtc::BitrateAllocator::OnNetworkEstimateChanged",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

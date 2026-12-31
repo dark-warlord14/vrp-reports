@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057584](https://issues.chromium.org/issues/40057584) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink, Blink>SVG |
 | **Reporter** | at...@gmail.com |
 | **Assignee** | mo...@google.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089624](https://issues.chromium.org/issues/40089624) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink, Internals, Internals>Plugins>PDF |
 | **Reporter** | [Deleted User] |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054745](https://issues.chromium.org/issues/40054745) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions, UI>Browser>Downloads |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

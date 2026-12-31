@@ -2,9 +2,9 @@
   "id": "40062426",
   "url": "https://issues.chromium.org/issues/40062426",
   "title": "[ChromeOS Security] Multiple Share Memory TOCTOU Vulnerabilities in Qualcomm Snapdragon 7c Gen 2 Camera Drivers Which can be triggered from Chome Browser Context",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "OS>Packages",
   "os_platforms": [
     "ChromeOS"

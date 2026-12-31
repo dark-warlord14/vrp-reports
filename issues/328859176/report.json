@@ -2,8 +2,8 @@
   "id": "328859176",
   "url": "https://issues.chromium.org/issues/328859176",
   "title": "Incomplete fix for CVE-2024-0223",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE, Internals>GPU>SwiftShader",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "492735383",
   "url": "https://issues.chromium.org/issues/492735383",
   "title": "Type confusion in CSSRepeatValue via IsValueList() range check leads to renderer crash",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>CSS",
   "os_platforms": [
     "Android",

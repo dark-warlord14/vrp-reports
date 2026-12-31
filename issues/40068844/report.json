@@ -2,8 +2,8 @@
   "id": "40068844",
   "url": "https://issues.chromium.org/issues/40068844",
   "title": "Security: stack-use-after-scope",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [

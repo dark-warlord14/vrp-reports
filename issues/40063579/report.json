@@ -2,9 +2,9 @@
   "id": "40063579",
   "url": "https://issues.chromium.org/issues/40063579",
   "title": "Security: Race Condition UAF in radeon_gem_set_domain_ioctl",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>GPU>VendorSpecific",
   "os_platforms": [
     "ChromeOS"

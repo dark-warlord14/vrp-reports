@@ -2,8 +2,8 @@
   "id": "40092538",
   "url": "https://issues.chromium.org/issues/40092538",
   "title": " heap-use-after-free on incontent::RenderFrameHostImpl::AudioContextPlaybackStarted(int)",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Media>Autoplay, Blink>WebAudio",
   "os_platforms": [

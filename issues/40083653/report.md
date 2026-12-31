@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083653](https://issues.chromium.org/issues/40083653) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Platform>Apps, Platform>Extensions |
+| **Component** | Platform>Extensions |
 | **CVE IDs** | CVE-2016-1635 |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | ro...@robwu.nl |

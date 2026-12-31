@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080867](https://issues.chromium.org/issues/40080867) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Editing, Blink>SVG, UI>Browser>FindInPage |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | js...@chromium.org |

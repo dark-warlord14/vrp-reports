@@ -2,9 +2,9 @@
   "id": "380677637",
   "url": "https://issues.chromium.org/issues/380677637",
   "title": "Type Confusion in AsyncIteratorPrototypeAsyncDispose() Leads to RCE",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

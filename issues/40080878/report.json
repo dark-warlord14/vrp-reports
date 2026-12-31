@@ -2,9 +2,9 @@
   "id": "40080878",
   "url": "https://issues.chromium.org/issues/40080878",
   "title": "Security: Heap-use-after-free in SupportsUserData::GetUserData",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Windows",

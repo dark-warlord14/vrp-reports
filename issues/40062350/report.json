@@ -2,8 +2,8 @@
   "id": "40062350",
   "url": "https://issues.chromium.org/issues/40062350",
   "title": "Security: Heap-use-after-free in ExtensionViewHost::OnDidStopFirstLoad",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [

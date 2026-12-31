@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050836](https://issues.chromium.org/issues/40050836) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions>API, UI>Browser>Downloads |
 | **Platforms** | Mac |
 | **Reporter** | vl...@gmail.com |

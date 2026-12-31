@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062107](https://issues.chromium.org/issues/40062107) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | ChromeOS |
 | **Reporter** | ro...@rorym.cnamara.com |

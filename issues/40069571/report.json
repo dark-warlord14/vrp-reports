@@ -2,9 +2,9 @@
   "id": "40069571",
   "url": "https://issues.chromium.org/issues/40069571",
   "title": "chrome.inspectedWindow.eval execution on Web Store with trailing URL dot",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Linux",

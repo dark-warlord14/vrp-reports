@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [442860473](https://issues.chromium.org/issues/442860473) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions, UI>Browser>Downloads |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 139.0.0.0 |

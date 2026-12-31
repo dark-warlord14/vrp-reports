@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40059102",
   "title": "Security: Sanitizer API bypass via prototype pollution",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P3",
   "component": "Blink>SecurityFeature>SanitizerAPI",
   "os_platforms": [
     "Android",

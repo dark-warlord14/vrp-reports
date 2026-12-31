@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [343014709](https://issues.chromium.org/issues/343014709) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>GetUserMedia, Internals>Media>CameraCapture |
 | **Platforms** | Windows |
 | **Chrome Version** | 127.0.6506.0 |

@@ -2,9 +2,9 @@
   "id": "491766258",
   "url": "https://issues.chromium.org/issues/491766258",
   "title": "Extensions without file URL access can use the `Page.navigate` CDP command to open `view-source:file:` URLs",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools, Platform>Extensions>API",
   "os_platforms": [
     "Linux",

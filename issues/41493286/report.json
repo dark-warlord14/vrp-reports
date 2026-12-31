@@ -2,8 +2,8 @@
   "id": "41493286",
   "url": "https://issues.chromium.org/issues/41493286",
   "title": "Security: Debug check failed: displacement == 0 in V8.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

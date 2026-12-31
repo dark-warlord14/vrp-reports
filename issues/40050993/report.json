@@ -2,8 +2,8 @@
   "id": "40050993",
   "url": "https://issues.chromium.org/issues/40050993",
   "title": "A null pointer dereference has been discovered in V8 compiler which affects the latest version.",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly",
   "os_platforms": [

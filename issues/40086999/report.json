@@ -2,9 +2,9 @@
   "id": "40086999",
   "url": "https://issues.chromium.org/issues/40086999",
   "title": "Security: HSTS Bypass via flooding of the HSTS policy file",
-  "status": "Accepted",
-  "severity": "S1-High",
-  "priority": "P3",
+  "status": "Assigned",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Internals>Network>DomainSecurityPolicy",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057655](https://issues.chromium.org/issues/40057655) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Sharing |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40053039",
   "url": "https://issues.chromium.org/issues/40053039",
   "title": "Security: UaF in views::View::UpdateTooltip",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Payments",
   "os_platforms": [

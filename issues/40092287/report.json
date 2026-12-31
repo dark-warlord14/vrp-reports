@@ -2,9 +2,9 @@
   "id": "40092287",
   "url": "https://issues.chromium.org/issues/40092287",
   "title": "Crash in gpu::gles2::Texture::ClearRenderableLevels",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [
     "Linux"

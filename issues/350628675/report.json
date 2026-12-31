@@ -2,9 +2,9 @@
   "id": "350628675",
   "url": "https://issues.chromium.org/issues/350628675",
   "title": "V8 Sandbox Bypass: AAR/W via WASM dispatch table index OOB from `WasmTableObject.uses`",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox, Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

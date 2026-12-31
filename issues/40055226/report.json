@@ -2,8 +2,8 @@
   "id": "40055226",
   "url": "https://issues.chromium.org/issues/40055226",
   "title": "Security: UAF in PageHandler::Navigate",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions>API, UI>Browser>Navigation",
   "os_platforms": [

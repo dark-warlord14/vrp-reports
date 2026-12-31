@@ -2,8 +2,8 @@
   "id": "477033835",
   "url": "https://issues.chromium.org/issues/477033835",
   "title": "PDFium  heap-buffer-overflow at opj_j2k_read_sod",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "PDFium",
   "os_platforms": [

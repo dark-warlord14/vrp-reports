@@ -2,9 +2,9 @@
   "id": "329271490",
   "url": "https://issues.chromium.org/issues/329271490",
   "title": "Stack buffer overflow in angle shader translation",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU, Internals>GPU>ANGLE",
   "os_platforms": [
     "Linux"

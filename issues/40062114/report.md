@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062114](https://issues.chromium.org/issues/40062114) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2022-0891, CVE-2022-1354, CVE-2022-1355, CVE-2022-2867, CVE-2022-2868, CVE-2022-2869, CVE-2022-2953, CVE-2022-3570, CVE-2022-3597, CVE-2022-3598, CVE-2022-3599, CVE-2022-3626, CVE-2022-3627 |

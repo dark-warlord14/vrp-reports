@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089279](https://issues.chromium.org/issues/40089279) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | lo...@gmail.com |

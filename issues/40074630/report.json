@@ -2,8 +2,8 @@
   "id": "40074630",
   "url": "https://issues.chromium.org/issues/40074630",
   "title": "Security: Google Chrome MetalCompiler OOB Access Vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU, Internals>GPU>ANGLE",
   "os_platforms": [

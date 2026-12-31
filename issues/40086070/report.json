@@ -2,9 +2,9 @@
   "id": "40086070",
   "url": "https://issues.chromium.org/issues/40086070",
   "title": "Crash in v8::internal::DoubleToRadixCString",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux"

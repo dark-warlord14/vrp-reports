@@ -2,8 +2,8 @@
   "id": "390889644",
   "url": "https://issues.chromium.org/issues/390889644",
   "title": "AddressSanitizer: heap-use-after-free sk_careful_memcpy ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Fonts",
   "os_platforms": [

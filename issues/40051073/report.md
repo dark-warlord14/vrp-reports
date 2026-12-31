@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051073](https://issues.chromium.org/issues/40051073) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>WebView |
 | **Platforms** | Android |
 | **Reporter** | sh...@gmail.com |

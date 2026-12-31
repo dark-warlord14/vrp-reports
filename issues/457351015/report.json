@@ -2,8 +2,8 @@
   "id": "457351015",
   "url": "https://issues.chromium.org/issues/457351015",
   "title": "DCHECK Fail when Maglev Generates Exception Handler Trampoline Instructions",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

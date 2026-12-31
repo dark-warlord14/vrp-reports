@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056857](https://issues.chromium.org/issues/40056857) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>TopChrome>TabStrip, UI>Browser>TopChrome>TabStrip>TabGroups |
 | **Platforms** | Linux, Windows, ChromeOS |

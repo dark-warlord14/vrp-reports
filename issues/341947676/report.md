@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [341947676](https://issues.chromium.org/issues/341947676) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

@@ -2,9 +2,9 @@
   "id": "489280531",
   "url": "https://issues.chromium.org/issues/489280531",
   "title": "Maglev phi untag incorrectly treats tagged pointer as SMI",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

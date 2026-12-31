@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [379337758](https://issues.chromium.org/issues/379337758) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 130.0.0.0 |

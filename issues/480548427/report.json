@@ -2,8 +2,8 @@
   "id": "480548427",
   "url": "https://issues.chromium.org/issues/480548427",
   "title": "D3D10Warp!JITCopyContext::ExecuteResourceCopy memory heap overflow based on Integer overflow in gpu",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

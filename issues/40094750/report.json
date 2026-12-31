@@ -2,9 +2,9 @@
   "id": "40094750",
   "url": "https://issues.chromium.org/issues/40094750",
   "title": "Security: Possible to include mixed content in an about:blank popup opened by a https page",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "Android",

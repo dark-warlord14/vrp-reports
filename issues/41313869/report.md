@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41313869](https://issues.chromium.org/issues/41313869) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | iOS |
 | **Reporter** | mg...@chromium.org |

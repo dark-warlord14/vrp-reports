@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40926043",
   "title": "Security: Overflow in compareUTF32Strings()",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Mobile>iOSWeb",
   "os_platforms": [
     "iOS"

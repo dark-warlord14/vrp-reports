@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [342456975](https://issues.chromium.org/issues/342456975) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Accessibility>ReadingMode, UI>Browser>Omnibox |
 | **Platforms** | Windows |
 | **Chrome Version** | 127.0.6493.0 |

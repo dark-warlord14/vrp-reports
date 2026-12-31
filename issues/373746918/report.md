@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [373746918](https://issues.chromium.org/issues/373746918) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Fullscreen |
 | **Platforms** | Android |
 | **Reporter** | fa...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "352446085",
   "url": "https://issues.chromium.org/issues/352446085",
   "title": "V8 Sandbox Bypass: AAR/W via WASM import race condition leading to broken runtime bounds check with memory64",
-  "status": "Verified",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P4",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

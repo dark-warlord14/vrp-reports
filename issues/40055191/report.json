@@ -2,9 +2,9 @@
   "id": "40055191",
   "url": "https://issues.chromium.org/issues/40055191",
   "title": "Google Linux package signing keys include 1024-bit DSA key",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Installer",
   "os_platforms": [
     "Linux"

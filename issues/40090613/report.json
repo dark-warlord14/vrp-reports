@@ -2,9 +2,9 @@
   "id": "40090613",
   "url": "https://issues.chromium.org/issues/40090613",
   "title": "Security DCHECK failure: i < length_ in StringImpl.h",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Layout",
   "os_platforms": [
     "Windows"

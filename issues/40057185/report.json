@@ -2,8 +2,8 @@
   "id": "40057185",
   "url": "https://issues.chromium.org/issues/40057185",
   "title": "SUMMARY: AddressSanitizer: use-after-poison timer.cc:217 in base::internal::TimerBase::OnScheduledTaskInvoked",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>Controls",
   "os_platforms": [

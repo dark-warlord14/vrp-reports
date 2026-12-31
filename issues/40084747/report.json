@@ -2,8 +2,8 @@
   "id": "40084747",
   "url": "https://issues.chromium.org/issues/40084747",
   "title": "Security: use-after-free in AttachFilteredEvent on event_bindings.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [

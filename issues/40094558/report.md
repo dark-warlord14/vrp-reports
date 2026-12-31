@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094558](https://issues.chromium.org/issues/40094558) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>Layout |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ue...@gmail.com |

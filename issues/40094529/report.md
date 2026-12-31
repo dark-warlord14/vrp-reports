@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094529](https://issues.chromium.org/issues/40094529) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Compiler |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

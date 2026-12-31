@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055392](https://issues.chromium.org/issues/40055392) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Linux, Windows |
 | **Reporter** | ch...@gmail.com |

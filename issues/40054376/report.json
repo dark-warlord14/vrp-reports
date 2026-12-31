@@ -2,8 +2,8 @@
   "id": "40054376",
   "url": "https://issues.chromium.org/issues/40054376",
   "title": "Security: heap-buffer-overflow in extension",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [

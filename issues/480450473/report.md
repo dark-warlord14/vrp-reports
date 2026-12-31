@@ -1,16 +1,16 @@
-# use-after-free at browser_user_education_service.cc:120
+# [Regression - CVE-2024-6998] Reliable Browser Process Crash via Asynchronous State Corruption in UI Subsystem
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [480450473](https://issues.chromium.org/issues/480450473) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Infeasible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Unknown |
 | **Platforms** | Mac, Windows |
 | **Chrome Version** | 126.0.6475.0 |
 | **CVE IDs** | CVE-2024-6998 |
-| **Reporter** | xp...@gmail.com |
+| **Reporter** | mo...@gmail.com |
 | **Assignee** | es...@google.com |
 | **Created** | 2026-01-31 |
 | **Bounty** | $2,000.00 |

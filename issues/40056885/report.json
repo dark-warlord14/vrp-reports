@@ -2,8 +2,8 @@
   "id": "40056885",
   "url": "https://issues.chromium.org/issues/40056885",
   "title": "Security: Web GPU - Out of bound object manupilation in WebGPUImplementation::OnGpuControlReturnData()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

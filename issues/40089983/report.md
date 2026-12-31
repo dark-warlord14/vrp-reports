@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089983](https://issues.chromium.org/issues/40089983) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>PerformanceAPIs>NavigationTiming |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | s....@gmail.com |

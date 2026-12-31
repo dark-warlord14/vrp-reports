@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [400584607](https://issues.chromium.org/issues/400584607) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>JavaScript>GarbageCollection |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

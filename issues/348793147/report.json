@@ -2,9 +2,9 @@
   "id": "348793147",
   "url": "https://issues.chromium.org/issues/348793147",
   "title": "V8 Sandbox Bypass: AAR/W via table import signature check bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

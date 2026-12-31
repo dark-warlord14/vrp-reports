@@ -2,9 +2,9 @@
   "id": "40056900",
   "url": "https://issues.chromium.org/issues/40056900",
   "title": "Security: Page can cause autofill prompt to render under cursor in order to bypass mouse movement/keyboard input requirements for autofill",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Privacy",
   "os_platforms": [
     "Linux",

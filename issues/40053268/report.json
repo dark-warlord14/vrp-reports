@@ -2,8 +2,8 @@
   "id": "40053268",
   "url": "https://issues.chromium.org/issues/40053268",
   "title": "Security: Possible for extension to escape sandbox via chrome.debugger API and error page",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [

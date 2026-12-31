@@ -2,8 +2,8 @@
   "id": "40059136",
   "url": "https://issues.chromium.org/issues/40059136",
   "title": "Type confuse in blink::To<blink::LayoutTableSection,blink::LayoutObject> layout_table.cc:175",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Layout",
   "os_platforms": [

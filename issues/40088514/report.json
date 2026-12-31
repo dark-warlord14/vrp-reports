@@ -2,8 +2,8 @@
   "id": "40088514",
   "url": "https://issues.chromium.org/issues/40088514",
   "title": "Page still eats the page until the next `'`",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Media, Blink>SecurityFeature",
   "os_platforms": [

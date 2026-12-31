@@ -2,8 +2,8 @@
   "id": "375314963",
   "url": "https://issues.chromium.org/issues/375314963",
   "title": "Debug check failed: kCanBeWeak || (!IsSmi() == HAS_STRONG_HEAP_OBJECT_TAG(ptr_)).",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Runtime",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40090886",
   "url": "https://issues.chromium.org/issues/40090886",
   "title": "Security: Bug in X509_VERIFY_PARAM_set1_host() with namelen 0",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>SSL",
   "os_platforms": [
     "Android",

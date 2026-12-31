@@ -2,8 +2,8 @@
   "id": "40057344",
   "url": "https://issues.chromium.org/issues/40057344",
   "title": "Security: Continued AddEventListener GC problems",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

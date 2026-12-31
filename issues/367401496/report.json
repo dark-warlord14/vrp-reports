@@ -2,9 +2,9 @@
   "id": "367401496",
   "url": "https://issues.chromium.org/issues/367401496",
   "title": "Unable to Uninstall PWA Due to Excessive Emoji in App Name Blocking UI",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P1",
   "component": "UI>Browser>WebAppInstalls>Desktop",
   "os_platforms": [
     "Linux"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [361611809](https://issues.chromium.org/issues/361611809) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Payments |
 | **Reporter** | sa...@gmail.com |
 | **Assignee** | ro...@google.com |

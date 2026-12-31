@@ -2,8 +2,8 @@
   "id": "495269751",
   "url": "https://issues.chromium.org/issues/495269751",
   "title": "Heap-use-after-free in TabHoverCardController::UpdateHoverCard",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip",
   "os_platforms": [

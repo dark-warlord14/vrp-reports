@@ -2,9 +2,9 @@
   "id": "40062919",
   "url": "https://issues.chromium.org/issues/40062919",
   "title": "Security: Race Condition UAF in hci_cmd_sync_work",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform",
   "os_platforms": [
     "ChromeOS"

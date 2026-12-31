@@ -2,8 +2,8 @@
   "id": "367764861",
   "url": "https://issues.chromium.org/issues/367764861",
   "title": "Security DCHECK failed at string_view.h: length <= impl.length() - offset",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Layout>Ruby",
   "os_platforms": [

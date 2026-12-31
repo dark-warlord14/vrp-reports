@@ -2,8 +2,8 @@
   "id": "40086360",
   "url": "https://issues.chromium.org/issues/40086360",
   "title": "Security: Chrome extension able to grant itself content setting permissions due to faulty pattern matching",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Permissions>Model, Platform>Extensions>API",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40095914",
   "url": "https://issues.chromium.org/issues/40095914",
   "title": "Security: PDFium (XFA) Use-after-free in CXFA_FFDocView::SetFocus",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

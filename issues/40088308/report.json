@@ -2,8 +2,8 @@
   "id": "40088308",
   "url": "https://issues.chromium.org/issues/40088308",
   "title": "Security: heap-buffer-overflow in gpu::gles2::GLES2Implementation::ReadPixels",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

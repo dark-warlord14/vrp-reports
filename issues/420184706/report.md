@@ -1,16 +1,16 @@
-# Security: Android WebView: iframe on different origin can execute arbitrary JavaScript in top document via window.open() or links with _blank target
+# Google Earth IOS are vulnerable to UXSS due to configuration WebContent sandbox escape user clicking a link in iOS, you are able to gain code execution outside the WebContent sandbox.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [420184706](https://issues.chromium.org/issues/420184706) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Infeasible |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Mobile>WebView |
-| **Platforms** | Android |
+| **Platforms** | iOS |
 | **CVE IDs** | CVE-2020-6506 |
-| **Reporter** | al...@alesandroortiz.com |
-| **Assignee** | ct...@chromium.org |
+| **Reporter** | gh...@gmail.com |
+| **Assignee** | dr...@chromium.org |
 | **Created** | 2025-05-26 |
 | **Bounty** | $15,000.00 |
 

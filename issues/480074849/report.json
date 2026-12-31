@@ -2,9 +2,9 @@
   "id": "480074849",
   "url": "https://issues.chromium.org/issues/480074849",
   "title": "Previous page executes JS after navigation, allowing history.back() tab hijack",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Navigation>BFCache",
   "os_platforms": [
     "Mac"

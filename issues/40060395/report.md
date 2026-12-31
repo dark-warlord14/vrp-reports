@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060395](https://issues.chromium.org/issues/40060395) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>HID |
 | **Platforms** | Android, Fuchsia, Linux, Mac, iOS, ChromeOS |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [467474391](https://issues.chromium.org/issues/467474391) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>MemoryCoordinator |
 | **Platforms** | Linux, ChromeOS |

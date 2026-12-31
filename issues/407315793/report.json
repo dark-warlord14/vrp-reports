@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/407315793",
   "title": "Security: heap-use-after-free in gpu::CommandBufferProxyImpl::OnDisconnect",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Internals>Services>GPU",
   "os_platforms": [
     "Mac"

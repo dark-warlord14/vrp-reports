@@ -2,8 +2,8 @@
   "id": "40057826",
   "url": "https://issues.chromium.org/issues/40057826",
   "title": "Chrome_ChromeOS: Crash Report - views::Widget::CloseWithReason via TabStripPageHandler::OnTabGroupChanged",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip>ThumbnailTabStrip",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40942069",
   "url": "https://issues.chromium.org/issues/40942069",
   "title": "Security: Content-Type x-mixed-replace can be abused to bypass CSP on iOS",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "iOS"

@@ -2,9 +2,9 @@
   "id": "40061217",
   "url": "https://issues.chromium.org/issues/40061217",
   "title": "Arbitrary URI Origin Spoof on Chrome Android Incognito mode",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android"

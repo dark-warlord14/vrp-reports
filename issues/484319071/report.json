@@ -2,9 +2,9 @@
   "id": "484319071",
   "url": "https://issues.chromium.org/issues/484319071",
   "title": "WebNN DirectML Constant Tensor Use-After-Free",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>WebML",
   "os_platforms": [
     "Windows"

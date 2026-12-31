@@ -2,9 +2,9 @@
   "id": "348084786",
   "url": "https://issues.chromium.org/issues/348084786",
   "title": "V8 Sandbox Bypass: with Shared Function Info",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

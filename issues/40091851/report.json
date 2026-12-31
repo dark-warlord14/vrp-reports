@@ -2,8 +2,8 @@
   "id": "40091851",
   "url": "https://issues.chromium.org/issues/40091851",
   "title": "Null-dereference READ in blink::AudioNode::Handler",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

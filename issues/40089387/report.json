@@ -2,9 +2,9 @@
   "id": "40089387",
   "url": "https://issues.chromium.org/issues/40089387",
   "title": "Security: URL spoof when navigating back if the first real load ends up hitting an error",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android",

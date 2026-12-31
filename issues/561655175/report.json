@@ -1,11 +1,11 @@
 {
   "id": "561655175",
   "url": "https://issues.chromium.org/issues/561655175",
-  "title": "page crash after breakpoint and resume, and in other cases",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "title": "[VRP-CRITICAL-477401-E5] Security: V8 Sandbox Break via Structural Blindness in debug-scopes.cc & BigQuery PCI DSS Impact",
+  "status": "Infeasible",
+  "severity": "S2-Medium",
   "priority": "P2",
-  "component": "Platform>DevTools",
+  "component": "Security (Use Subcomponents)",
   "os_platforms": [
     "Linux",
     "Mac",
@@ -16,7 +16,7 @@
   "cve_ids": [
     "CVE-2025-4050"
   ],
-  "reporter": "st...@gmail.com",
+  "reporter": "ry...@gmail.com",
   "assignee": "is...@chromium.org",
   "created_date": "2026-09-15T03:14:50+00:00",
   "modified_date": "2026-10-14T06:12:56+00:00",

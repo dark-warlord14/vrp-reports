@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490588145](https://issues.chromium.org/issues/490588145) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | UI>Browser>TopChrome>TabStrip |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 147.0.7725.0 |

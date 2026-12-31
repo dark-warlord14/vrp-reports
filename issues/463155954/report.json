@@ -2,8 +2,8 @@
   "id": "463155954",
   "url": "https://issues.chromium.org/issues/463155954",
   "title": "Extensions can hijack Gemini in the browser webview process to perform PE attacks by abusing DNR permissions, allowing stealing prompts, PII leakage, unrestricted access to camera-microphone and more",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [

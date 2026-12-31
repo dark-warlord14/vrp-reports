@@ -1,13 +1,13 @@
-# Security: Debug check failed: !type.is_uninhabited()
+# Security: Debug check failed: !from_type.is_uninhabited().
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [352720899](https://issues.chromium.org/issues/352720899) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows |
+| **Platforms** | Linux |
 | **Reporter** | rh...@gmail.com |
 | **Assignee** | ml...@chromium.org |
 | **Created** | 2024-07-12 |

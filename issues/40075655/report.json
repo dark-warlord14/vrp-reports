@@ -2,9 +2,9 @@
   "id": "40075655",
   "url": "https://issues.chromium.org/issues/40075655",
   "title": "UAF in GrDrawOpAtlas (with --headless mode)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Skia",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40057591",
   "url": "https://issues.chromium.org/issues/40057591",
   "title": "Security UI Spoofing on Chrome for Android due to the Contact permission dialog hiding the fullscreen alert message",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Contacts, Blink>Fullscreen, Blink>PermissionsAPI, UI>Browser>FullScreen",
   "os_platforms": [

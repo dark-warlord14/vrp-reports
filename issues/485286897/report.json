@@ -2,9 +2,9 @@
   "id": "485286897",
   "url": "https://issues.chromium.org/issues/485286897",
   "title": "Intl.Collator/PluralRules/DateTimeFormat still use Managed<>->raw() not ->get()",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

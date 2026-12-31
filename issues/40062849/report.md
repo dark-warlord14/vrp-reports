@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062849](https://issues.chromium.org/issues/40062849) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Linux, Windows |
 | **Reporter** | xp...@gmail.com |

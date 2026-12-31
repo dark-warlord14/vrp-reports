@@ -2,8 +2,8 @@
   "id": "41484271",
   "url": "https://issues.chromium.org/issues/41484271",
   "title": "Security: Use After Free in sqlite",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>WebSQL, Internals>Storage>SQLite",
   "os_platforms": [

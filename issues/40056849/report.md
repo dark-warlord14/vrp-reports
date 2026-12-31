@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056849](https://issues.chromium.org/issues/40056849) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Core |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | so...@gmail.com |

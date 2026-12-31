@@ -2,9 +2,9 @@
   "id": "40057777",
   "url": "https://issues.chromium.org/issues/40057777",
   "title": "XSS from chrome-untrusted://new-tab-page URL parsing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, Platform>Extensions, UI>Browser>WebUI",
   "os_platforms": [
     "Fuchsia",

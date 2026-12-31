@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [453094710](https://issues.chromium.org/issues/453094710) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Media>Session |
-| **Platforms** | Linux, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 143.0.7475.11 |
 | **Reporter** | bl...@gmail.com |
 | **Assignee** | st...@chromium.org |

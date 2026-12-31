@@ -2,9 +2,9 @@
   "id": "504820809",
   "url": "https://issues.chromium.org/issues/504820809",
   "title": "WebGL can disclose stale stencil contents because ANGLE robust framebuffer initialization honors attacker-controlled stencilMask(0)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Android",

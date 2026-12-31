@@ -2,8 +2,8 @@
   "id": "502636904",
   "url": "https://issues.chromium.org/issues/502636904",
   "title": "Renderer-to-GPU sandbox escape via Skia SPIR-V injection",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Skia",
   "os_platforms": [

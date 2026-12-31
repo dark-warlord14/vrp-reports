@@ -2,9 +2,9 @@
   "id": "40058326",
   "url": "https://issues.chromium.org/issues/40058326",
   "title": "Security: use-after-poison in blink::InspectorAccessibilityAgent::RefreshFrontendNodes ",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools>Accessibility",
   "os_platforms": [
     "Linux",

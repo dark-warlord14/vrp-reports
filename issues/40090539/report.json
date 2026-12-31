@@ -2,9 +2,9 @@
   "id": "40090539",
   "url": "https://issues.chromium.org/issues/40090539",
   "title": "Security: Web sites can open privileged pages via remote debugging server (CSRF)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",

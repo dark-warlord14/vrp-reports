@@ -2,9 +2,9 @@
   "id": "40059525",
   "url": "https://issues.chromium.org/issues/40059525",
   "title": "Security: bypass CSP navigate-to feature with serviceWorker navigate function",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

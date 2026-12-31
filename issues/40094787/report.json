@@ -2,9 +2,9 @@
   "id": "40094787",
   "url": "https://issues.chromium.org/issues/40094787",
   "title": "cros-machine-id-regen should quote file path when computing timestamp path",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "OS>Systems",
   "os_platforms": [
     "ChromeOS"

@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/377028617",
   "title": "Debug check failed: Handle<To> v8::internal::Cast(Handle<From>, const v8::SourceLocation &) [To = v8::internal::JSObject, From = v8::internal::Object]. in v8",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

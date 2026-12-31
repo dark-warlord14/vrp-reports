@@ -2,9 +2,9 @@
   "id": "40058730",
   "url": "https://issues.chromium.org/issues/40058730",
   "title": "Residual UAF in token fetcher code",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>WebLayer",
   "os_platforms": [
     "Android"

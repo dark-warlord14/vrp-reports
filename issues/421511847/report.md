@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [421511847](https://issues.chromium.org/issues/421511847) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Android |
 | **Chrome Version** | 136.0.7103.127 |

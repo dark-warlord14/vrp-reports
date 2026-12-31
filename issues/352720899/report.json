@@ -1,17 +1,13 @@
 {
   "id": "352720899",
   "url": "https://issues.chromium.org/issues/352720899",
-  "title": "Security: Debug check failed: !type.is_uninhabited()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "title": "Security: Debug check failed: !from_type.is_uninhabited().",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly",
   "os_platforms": [
-    "Android",
-    "Fuchsia",
-    "Linux",
-    "Mac",
-    "Windows"
+    "Linux"
   ],
   "chrome_version": null,
   "cve_ids": [],

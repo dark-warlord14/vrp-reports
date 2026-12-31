@@ -2,9 +2,9 @@
   "id": "410960670",
   "url": "https://issues.chromium.org/issues/410960670",
   "title": "File Download Origin Spoof Using Long Subdomain",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android"

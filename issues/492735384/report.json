@@ -2,8 +2,8 @@
   "id": "492735384",
   "url": "https://issues.chromium.org/issues/492735384",
   "title": "Heap-use-after-free in CSS attribute rule matching via lazy style synchronization",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [

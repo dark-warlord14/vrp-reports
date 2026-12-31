@@ -2,9 +2,9 @@
   "id": "40074795",
   "url": "https://issues.chromium.org/issues/40074795",
   "title": "Uaf in EmbeddedPermissionPrompt::~EmbeddedPermissionPrompt And defects in raw_ptr with ASAN",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux"

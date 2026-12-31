@@ -2,9 +2,9 @@
   "id": "40085952",
   "url": "https://issues.chromium.org/issues/40085952",
   "title": "Security: Crash in Adobe Flash Player (24.0.0.154)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>Flash",
   "os_platforms": [
     "Linux",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083106](https://issues.chromium.org/issues/40083106) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Obsolete |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature |
 | **Reporter** | he...@gmail.com |
 | **Created** | 2015-10-30 |

@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [450044213](https://issues.chromium.org/issues/450044213) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Windows |
-| **Reporter** | va...@gmail.com |
+| **Reporter** | kl...@gmail.com |
 | **Assignee** | al...@chromium.org |
 | **Created** | 2025-10-08 |
 | **Bounty** | $3,000.00 |

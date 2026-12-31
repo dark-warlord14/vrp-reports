@@ -2,9 +2,9 @@
   "id": "452209503",
   "url": "https://issues.chromium.org/issues/452209503",
   "title": "ANGLE HandleAllocator: Invalid iterator access on empty vector → UAF + OOB (double-free plausible)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Android",

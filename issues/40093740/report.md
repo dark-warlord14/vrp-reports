@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093740](https://issues.chromium.org/issues/40093740) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox, UI>Browser>Omnibox>SecurityIndicators |
 | **Platforms** | iOS |
 | **Reporter** | ch...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40094379",
   "url": "https://issues.chromium.org/issues/40094379",
   "title": "Security: Failed Debug Check in src/compiler/verifier.cc, line 121",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "494158331",
   "url": "https://issues.chromium.org/issues/494158331",
   "title": "Heap OOB write in XNNPACK Pool2D via integer overflow",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [

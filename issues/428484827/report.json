@@ -2,9 +2,9 @@
   "id": "428484827",
   "url": "https://issues.chromium.org/issues/428484827",
   "title": "Confusion on permission prompt lead to spoof (using split view)",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "UI>Browser>Permissions>Prompts, UI>Browser>TopChrome>TabStrip>SplitView",
   "os_platforms": [
     "Linux",

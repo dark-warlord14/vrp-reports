@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40068389](https://issues.chromium.org/issues/40068389) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Dawn>Tint |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | st...@gmail.com |

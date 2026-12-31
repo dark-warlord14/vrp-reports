@@ -2,9 +2,9 @@
   "id": "40065551",
   "url": "https://issues.chromium.org/issues/40065551",
   "title": "Security: URLBlocklist can be bypassed using chrome://download-internals",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise, UI>Browser>Downloads, UI>Browser>WebUI",
   "os_platforms": [
     "Android",

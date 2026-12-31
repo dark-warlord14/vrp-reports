@@ -2,8 +2,8 @@
   "id": "485683110",
   "url": "https://issues.chromium.org/issues/485683110",
   "title": "Heap Buffer Overflow in BackgroundReadback GPU Readback with Non-Zero visibleRect Offset Leads to Renderer Process Memory Corruption",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "339686368",
   "url": "https://issues.chromium.org/issues/339686368",
   "title": "HeapBufferOverflow in GridNode::ConstructGridItems",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Layout>Grid",
   "os_platforms": [

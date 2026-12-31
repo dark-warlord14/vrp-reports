@@ -2,9 +2,9 @@
   "id": "40066828",
   "url": "https://issues.chromium.org/issues/40066828",
   "title": "Incognito Mode Leaving Alert Dialog Box Tapjacking on DoubleClick",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Incognito",
   "os_platforms": [
     "Android"

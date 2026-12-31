@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081494](https://issues.chromium.org/issues/40081494) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>SSL |
 | **CVE IDs** | CVE-2015-0832 |
 | **Reporter** | [Deleted User] |

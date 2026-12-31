@@ -2,9 +2,9 @@
   "id": "40061373",
   "url": "https://issues.chromium.org/issues/40061373",
   "title": "Security: Android: Bluetooth and USB chooser dialogs do not use top-level origin with permission delegation",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bluetooth, Blink>USB, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Android"

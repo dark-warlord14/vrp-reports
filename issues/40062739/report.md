@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062739](https://issues.chromium.org/issues/40062739) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>CSS |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | m....@gmail.com |

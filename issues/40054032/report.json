@@ -2,9 +2,9 @@
   "id": "40054032",
   "url": "https://issues.chromium.org/issues/40054032",
   "title": "Security: determining size of CORB/CORP'd cross-origin responses",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS, Internals>Network, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

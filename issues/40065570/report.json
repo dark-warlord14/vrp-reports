@@ -2,9 +2,9 @@
   "id": "40065570",
   "url": "https://issues.chromium.org/issues/40065570",
   "title": "Security: UAF in gpu::ClientSharedImageInterface::DestroySharedImage(browser process)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Services>Viz",
   "os_platforms": [
     "Android",

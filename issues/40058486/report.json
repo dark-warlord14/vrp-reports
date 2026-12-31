@@ -2,8 +2,8 @@
   "id": "40058486",
   "url": "https://issues.chromium.org/issues/40058486",
   "title": "Security: heap-use-after-free in ProfileImpl::IsSameOrParent",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions>API, Webstore",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40092761",
   "url": "https://issues.chromium.org/issues/40092761",
   "title": "Security: use-after-poison in blink::AsyncMethodRunner<class blink::MediaRecorder>::RunAsync",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>MediaRecording",
   "os_platforms": [

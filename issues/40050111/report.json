@@ -2,9 +2,9 @@
   "id": "40050111",
   "url": "https://issues.chromium.org/issues/40050111",
   "title": "PDFium (XFA) Use-after-free in CXFA_FFCheckButton::OnProcessEvent",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

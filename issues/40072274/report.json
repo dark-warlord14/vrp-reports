@@ -2,9 +2,9 @@
   "id": "40072274",
   "url": "https://issues.chromium.org/issues/40072274",
   "title": "Bypass PaymentRequest.show() calls after the first.",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Payments",
   "os_platforms": [
     "Android",

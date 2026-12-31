@@ -2,9 +2,9 @@
   "id": "40089425",
   "url": "https://issues.chromium.org/issues/40089425",
   "title": "Security: content security policy bypass by writing to loading Frame's ContentDocument",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

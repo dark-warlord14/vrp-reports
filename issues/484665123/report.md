@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484665123](https://issues.chromium.org/issues/484665123) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Media |
 | **Platforms** | Linux, ChromeOS |
 | **CVE IDs** | CVE-2022-21813, CVE-2022-21814 |

@@ -2,9 +2,9 @@
   "id": "40059860",
   "url": "https://issues.chromium.org/issues/40059860",
   "title": "Security: XSS in Chrome UI (password settings) with malicious extension name",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Settings",
   "os_platforms": [
     "Linux",

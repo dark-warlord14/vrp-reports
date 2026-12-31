@@ -2,9 +2,9 @@
   "id": "40084807",
   "url": "https://issues.chromium.org/issues/40084807",
   "title": "Security: ChromeVox on ChromeOS uses HTTP without SSL for some requests:",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Accessibility",
   "os_platforms": [
     "ChromeOS"

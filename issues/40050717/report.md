@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050717](https://issues.chromium.org/issues/40050717) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Portals |
 | **Platforms** | ChromeOS |
 | **Reporter** | sm...@gmail.com |

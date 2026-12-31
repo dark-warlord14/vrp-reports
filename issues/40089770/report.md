@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089770](https://issues.chromium.org/issues/40089770) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Network>FetchAPI |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2018-4117 |

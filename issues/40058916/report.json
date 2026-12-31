@@ -2,9 +2,9 @@
   "id": "40058916",
   "url": "https://issues.chromium.org/issues/40058916",
   "title": "Security: Extension can move window off screen, user can interact with sensitive UI using keyboard without being aware",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Fuchsia",

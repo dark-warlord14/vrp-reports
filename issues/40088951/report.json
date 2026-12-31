@@ -2,9 +2,9 @@
   "id": "40088951",
   "url": "https://issues.chromium.org/issues/40088951",
   "title": "Referrer policy bypass with about:blank and document.write()",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>Referrer",
   "os_platforms": [
     "Android",

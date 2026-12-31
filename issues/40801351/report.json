@@ -2,9 +2,9 @@
   "id": "40801351",
   "url": "https://issues.chromium.org/issues/40801351",
   "title": "Security: Heap-use-after-free in lens::LensRegionSearchController::OnCaptureCompleted",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF, UI>Browser>Mobile",
   "os_platforms": [
     "Linux",

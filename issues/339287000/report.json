@@ -2,8 +2,8 @@
   "id": "339287000",
   "url": "https://issues.chromium.org/issues/339287000",
   "title": "Security: heap-use-after-free in blink::internal::IdleRequestCallbackWrapper::TimeoutFired",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DOM",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [428455319](https://issues.chromium.org/issues/428455319) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Permissions>PermissionElement |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sa...@gmail.com |

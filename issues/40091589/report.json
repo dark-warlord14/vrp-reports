@@ -2,8 +2,8 @@
   "id": "40091589",
   "url": "https://issues.chromium.org/issues/40091589",
   "title": "Security:  stack-buffer-overflow in Break",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

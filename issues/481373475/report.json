@@ -2,8 +2,8 @@
   "id": "481373475",
   "url": "https://issues.chromium.org/issues/481373475",
   "title": "Security DCHECK failure: i < length() in 201",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>SVG",
   "os_platforms": [

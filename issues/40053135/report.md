@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053135](https://issues.chromium.org/issues/40053135) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

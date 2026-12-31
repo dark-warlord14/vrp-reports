@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087643](https://issues.chromium.org/issues/40087643) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox, UI>Internationalization |
 | **Reporter** | ra...@gmail.com |
 | **Assignee** | js...@chromium.org |

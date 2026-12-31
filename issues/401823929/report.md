@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [401823929](https://issues.chromium.org/issues/401823929) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Web Authentication (Passkeys & Security Keys) |
 | **Platforms** | Android |
 | **Reporter** | Si...@rawet.se |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061847](https://issues.chromium.org/issues/40061847) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink |
 | **Reporter** | pa...@gmail.com |
 | **Assignee** | mo...@google.com |

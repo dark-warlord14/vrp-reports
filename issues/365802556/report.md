@@ -4,9 +4,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [365802556](https://issues.chromium.org/issues/365802556) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>CSS |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 128.0.0.0 |

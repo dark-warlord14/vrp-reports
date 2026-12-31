@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083112](https://issues.chromium.org/issues/40083112) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **CVE IDs** | CVE-2016-1640 |
 | **Reporter** | he...@gmail.com |

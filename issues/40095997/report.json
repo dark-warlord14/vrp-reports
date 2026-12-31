@@ -2,8 +2,8 @@
   "id": "40095997",
   "url": "https://issues.chromium.org/issues/40095997",
   "title": "Security: URL bar spoofing with using a file:/// URL",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [

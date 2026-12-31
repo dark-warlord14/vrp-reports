@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083937](https://issues.chromium.org/issues/40083937) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Skia |
 | **CVE IDs** | CVE-2016-1691 |
 | **Reporter** | at...@gmail.com |

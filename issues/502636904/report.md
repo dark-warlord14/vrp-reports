@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502636904](https://issues.chromium.org/issues/502636904) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Skia |
 | **Platforms** | Android, Fuchsia, Linux, ChromeOS |

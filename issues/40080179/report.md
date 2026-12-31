@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40080179](https://issues.chromium.org/issues/40080179) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>Layout>Grid |
 | **Reporter** | rh...@partner.samsung.com |
 | **Assignee** | jc...@chromium.org |

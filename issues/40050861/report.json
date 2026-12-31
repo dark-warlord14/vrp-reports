@@ -2,9 +2,9 @@
   "id": "40050861",
   "url": "https://issues.chromium.org/issues/40050861",
   "title": "Security: URL bar spoofing with prompt dialog on iOS",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Navigation, UI>Browser>Omnibox",
   "os_platforms": [
     "iOS"

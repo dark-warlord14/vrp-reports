@@ -2,9 +2,9 @@
   "id": "40079096",
   "url": "https://issues.chromium.org/issues/40079096",
   "title": "Security: Pwnium 4 GeoHot tracking bug",
-  "status": "New",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P0",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

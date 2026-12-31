@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065872](https://issues.chromium.org/issues/40065872) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Autofill |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | fa...@gmail.com |

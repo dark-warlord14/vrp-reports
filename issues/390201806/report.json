@@ -2,8 +2,8 @@
   "id": "390201806",
   "url": "https://issues.chromium.org/issues/390201806",
   "title": "V8 Sandbox Bypass: AAR/W due to length-tracking TypedArray length double fetch",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [

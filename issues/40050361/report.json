@@ -2,9 +2,9 @@
   "id": "40050361",
   "url": "https://issues.chromium.org/issues/40050361",
   "title": "Security: \"universal\" XSS via copy&paste",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Editing",
   "os_platforms": [
     "Android",

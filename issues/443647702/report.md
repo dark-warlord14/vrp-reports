@@ -1,16 +1,16 @@
-# page crash after breakpoint and resume, and in other cases
+# WebPImportRGB565() function Heap Buffer Overflow - libwebp Library
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [443647702](https://issues.chromium.org/issues/443647702) |
-| **Status** | Assigned |
+| **Status** | Infeasible |
 | **Severity** | S4-Minimal |
 | **Priority** | P2 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 135.0.0.0 |
 | **CVE IDs** | CVE-2025-4050 |
-| **Reporter** | st...@gmail.com |
+| **Reporter** | ss...@gmail.com |
 | **Assignee** | is...@chromium.org |
 | **Created** | 2025-09-08 |
 | **Bounty** | $2,000.00 |

@@ -2,8 +2,8 @@
   "id": "40062962",
   "url": "https://issues.chromium.org/issues/40062962",
   "title": "Security: Security DCHECK failed: IsA<Derived>(from) blink::LayoutMultiColumnFlowThread::ComputeSize layout_multi_column_flow_thread.cc:1666",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Layout",
   "os_platforms": [

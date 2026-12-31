@@ -2,9 +2,9 @@
   "id": "40055758",
   "url": "https://issues.chromium.org/issues/40055758",
   "title": "Visited links leak via CSS transitions and the transitionrun event (Windows 10, Linux)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Animation, Privacy>Fingerprinting",
   "os_platforms": [
     "Android",

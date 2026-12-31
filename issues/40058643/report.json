@@ -2,9 +2,9 @@
   "id": "40058643",
   "url": "https://issues.chromium.org/issues/40058643",
   "title": "Security: heap-use-after-free on third_party/abseil-cpp/absl/types/internal/optional.h:208:13 in optional_data (chromeOS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API, UI>Browser>TopChrome>TabStrip",
   "os_platforms": [
     "Mac",

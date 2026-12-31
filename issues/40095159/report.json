@@ -2,8 +2,8 @@
   "id": "40095159",
   "url": "https://issues.chromium.org/issues/40095159",
   "title": "Security: Possible to spoof the contents of the omnibox to display any http/https URL, some extension URLs and some internal URLs",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [

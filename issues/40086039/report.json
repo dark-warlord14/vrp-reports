@@ -2,8 +2,8 @@
   "id": "40086039",
   "url": "https://issues.chromium.org/issues/40086039",
   "title": "WebRTC UsingFlexibleMode OOB memory write from picture id",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>Video",
   "os_platforms": [

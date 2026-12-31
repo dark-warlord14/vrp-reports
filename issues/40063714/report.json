@@ -2,8 +2,8 @@
   "id": "40063714",
   "url": "https://issues.chromium.org/issues/40063714",
   "title": "Security: Heap-use-after-free in ExclusiveAccessBubbleViews::UpdateBounds",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser",
   "os_platforms": [

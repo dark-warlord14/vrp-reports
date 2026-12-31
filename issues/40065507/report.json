@@ -2,9 +2,9 @@
   "id": "40065507",
   "url": "https://issues.chromium.org/issues/40065507",
   "title": "Security: Heap-use-after-free in UploadToReportingServer",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise",
   "os_platforms": [
     "Linux",

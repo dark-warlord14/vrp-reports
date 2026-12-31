@@ -2,9 +2,9 @@
   "id": "40061150",
   "url": "https://issues.chromium.org/issues/40061150",
   "title": "Security: Type confusion in V8",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

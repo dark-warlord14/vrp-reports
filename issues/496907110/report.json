@@ -2,8 +2,8 @@
   "id": "496907110",
   "url": "https://issues.chromium.org/issues/496907110",
   "title": "OOB write in PDFium TIFF decoder via lossless JPEG data precision mismatch",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "PDFium",
   "os_platforms": [

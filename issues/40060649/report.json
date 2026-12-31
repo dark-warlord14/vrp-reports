@@ -2,8 +2,8 @@
   "id": "40060649",
   "url": "https://issues.chromium.org/issues/40060649",
   "title": "Security: PDFium OOB Access in CXFA_ViewLayoutProcessor::GetNextAvailContentHeight",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

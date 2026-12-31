@@ -2,9 +2,9 @@
   "id": "40061773",
   "url": "https://issues.chromium.org/issues/40061773",
   "title": "Security: Debug check failed: s->IsFlat().",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript, Blink>JavaScript>Internationalization, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [506653647](https://issues.chromium.org/issues/506653647) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

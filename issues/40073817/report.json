@@ -2,9 +2,9 @@
   "id": "40073817",
   "url": "https://issues.chromium.org/issues/40073817",
   "title": "Security: Download started notification can suppressed \"exit full screen\"  notification lead to spoof",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen, UI>Browser>Downloads, UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

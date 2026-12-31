@@ -2,9 +2,9 @@
   "id": "421403261",
   "url": "https://issues.chromium.org/issues/421403261",
   "title": "V8 Sandbox Bypass: AAW via clobbered i32 high word on return value in Liftoff",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

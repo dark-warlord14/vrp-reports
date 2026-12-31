@@ -2,9 +2,9 @@
   "id": "40059367",
   "url": "https://issues.chromium.org/issues/40059367",
   "title": "Security: Heap-use-after-free in WebRTCInternals::EnableLocalEventLogRecordings",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "ChromeOS"

@@ -2,9 +2,9 @@
   "id": "428189824",
   "url": "https://issues.chromium.org/issues/428189824",
   "title": "Security: PiP window obscures FSA API file picker dialog (env var leak)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture, Blink>Storage>FileSystem",
   "os_platforms": [
     "Linux",

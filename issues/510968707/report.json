@@ -1,10 +1,10 @@
 {
   "id": "510968707",
   "url": "https://issues.chromium.org/issues/510968707",
-  "title": "RenderFrameHostImpl::RunJavaScriptDialog() missing browser-side allow-modals sandbox flag check",
-  "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P3",
+  "title": "ScreenOrientationProvider::LockOrientation() missing browser-side sandbox flag check — compromised renderer bypasses kOrientationLock via Mojo IPC",
+  "status": "Obsolete",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Blink>HTML>Dialog, Blink>SecurityFeature>IFrameSandbox, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",
@@ -16,7 +16,7 @@
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "os...@gmail.com",
+  "reporter": "ar...@gmail.com",
   "assignee": "av...@chromium.org",
   "created_date": "2026-05-08T03:49:31+00:00",
   "modified_date": "2026-08-15T07:55:09+00:00",

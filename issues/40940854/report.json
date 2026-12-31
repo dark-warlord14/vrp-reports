@@ -2,9 +2,9 @@
   "id": "40940854",
   "url": "https://issues.chromium.org/issues/40940854",
   "title": "Security: Bypass the Protection of  PaymentRequest dialog saved chrome Data, Bypass of Issue 1403539",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture, Blink>Payments",
   "os_platforms": [
     "Linux",

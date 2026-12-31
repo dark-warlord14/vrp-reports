@@ -2,8 +2,8 @@
   "id": "40062970",
   "url": "https://issues.chromium.org/issues/40062970",
   "title": "Security: Heap-buffer-overflow in FrameSinkManagerImpl::UnregisterFrameSinkHierarchy",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Services>Viz",
   "os_platforms": [

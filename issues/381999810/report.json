@@ -2,9 +2,9 @@
   "id": "381999810",
   "url": "https://issues.chromium.org/issues/381999810",
   "title": "V8 Sandbox Bypass: Memory corruption outside the V8 sandbox",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox, Infra>Client>V8",
   "os_platforms": [
     "Android",

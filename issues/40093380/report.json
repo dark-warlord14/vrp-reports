@@ -2,8 +2,8 @@
   "id": "40093380",
   "url": "https://issues.chromium.org/issues/40093380",
   "title": "UAP in blink::UpdatePlaceHolderImage",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Canvas",
   "os_platforms": [

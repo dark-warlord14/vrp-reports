@@ -2,8 +2,8 @@
   "id": "40060179",
   "url": "https://issues.chromium.org/issues/40060179",
   "title": "Security: Use After Free of GPUExternalTexture object in renderer process.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

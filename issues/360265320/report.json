@@ -2,8 +2,8 @@
   "id": "360265320",
   "url": "https://issues.chromium.org/issues/360265320",
   "title": "[Skia] Integer overflow in MeshOp::onCombineIfPossible",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

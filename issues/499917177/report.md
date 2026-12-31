@@ -3,13 +3,13 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [499917177](https://issues.chromium.org/issues/499917177) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>FileSystem |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 147.0.0.0 |
-| **Reporter** | er...@paloaltonetworks.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | fe...@chromium.org |
 | **Created** | 2026-04-06 |
 | **Bounty** | $2,000.00 |

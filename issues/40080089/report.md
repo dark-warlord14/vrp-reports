@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080089](https://issues.chromium.org/issues/40080089) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Media>Audio, Privacy |
 | **Platforms** | Android |
 | **Reporter** | ba...@chromium.org |

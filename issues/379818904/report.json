@@ -2,9 +2,9 @@
   "id": "379818904",
   "url": "https://issues.chromium.org/issues/379818904",
   "title": "iOS QR code spoof: embedded backslashes",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Mobile",
   "os_platforms": [
     "iOS"

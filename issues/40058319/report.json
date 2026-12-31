@@ -2,8 +2,8 @@
   "id": "40058319",
   "url": "https://issues.chromium.org/issues/40058319",
   "title": "Security: UAF in BookmarkDragHelper::OnBookmarkIconLoaded",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Views, UI>Browser>Bookmarks",
   "os_platforms": [

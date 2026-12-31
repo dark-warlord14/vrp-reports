@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057694](https://issues.chromium.org/issues/40057694) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Accessibility |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

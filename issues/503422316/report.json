@@ -2,8 +2,8 @@
   "id": "503422316",
   "url": "https://issues.chromium.org/issues/503422316",
   "title": "Use-After-Free in AllocateSctpSids via DCEP OPEN Message Failure Leads to Renderer Crash",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

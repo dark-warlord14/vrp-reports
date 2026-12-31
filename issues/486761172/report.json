@@ -2,9 +2,9 @@
   "id": "486761172",
   "url": "https://issues.chromium.org/issues/486761172",
   "title": "Chrome on Windows can be tricked into saving a dangerous .url InternetShortcut without the .download",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

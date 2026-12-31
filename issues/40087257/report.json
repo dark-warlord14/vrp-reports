@@ -2,9 +2,9 @@
   "id": "40087257",
   "url": "https://issues.chromium.org/issues/40087257",
   "title": "Security: Print Preview allows spoofing on other tab",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>PrintPreview",
   "os_platforms": [
     "Windows"

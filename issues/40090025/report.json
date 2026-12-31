@@ -2,9 +2,9 @@
   "id": "40090025",
   "url": "https://issues.chromium.org/issues/40090025",
   "title": "Security: DevTools protocol can be abused to download and run external programs",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

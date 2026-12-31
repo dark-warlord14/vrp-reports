@@ -2,9 +2,9 @@
   "id": "40056100",
   "url": "https://issues.chromium.org/issues/40056100",
   "title": "Security: Chrome OS - Guest mode | critical commands via crosh which even persist guest by guest changes",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

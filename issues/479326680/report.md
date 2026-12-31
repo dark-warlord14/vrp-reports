@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [479326680](https://issues.chromium.org/issues/479326680) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |

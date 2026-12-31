@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40073052](https://issues.chromium.org/issues/40073052) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals, Internals>Input>Touch>Screen |
 | **Platforms** | Android, Windows, ChromeOS |
 | **Reporter** | ho...@gmail.com |

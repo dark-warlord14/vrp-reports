@@ -2,9 +2,9 @@
   "id": "40076716",
   "url": "https://issues.chromium.org/issues/40076716",
   "title": "[LangFuzz] Crash at v8::internal::HeapObject::SizeFromMap with invalid read",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Linux"

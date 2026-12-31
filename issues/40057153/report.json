@@ -2,8 +2,8 @@
   "id": "40057153",
   "url": "https://issues.chromium.org/issues/40057153",
   "title": "Security: heap-use-after-free C:\\b\\s\\w\\ir\\cache\\builder\\src\\chrome\\browser\\ui\\views\\media_router\\web_contents_display_observer_view.cc:56:22 in media_router::WebContentsDisplayObserverView::OnBrowserSetLastActive(class Browser *)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Cast>UI",
   "os_platforms": [

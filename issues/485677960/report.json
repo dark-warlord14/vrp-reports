@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/485677960",
   "title": "Use-After-Free in Canvas2D beginLayer Filter Parsing Leads to Renderer Crash and Potential RCE",
   "status": "Verified",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>Canvas",
   "os_platforms": [
     "Android",

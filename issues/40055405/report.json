@@ -2,8 +2,8 @@
   "id": "40055405",
   "url": "https://issues.chromium.org/issues/40055405",
   "title": "Security: UAF after moving tab associated with undocked devtools instance into another browser window",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [

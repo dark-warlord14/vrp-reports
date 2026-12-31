@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [411544197](https://issues.chromium.org/issues/411544197) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Storage>FileSystem |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 137.0.7115.0 |

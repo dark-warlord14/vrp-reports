@@ -2,8 +2,8 @@
   "id": "497202425",
   "url": "https://issues.chromium.org/issues/497202425",
   "title": "Integer overflow in ruy SumsBytes leads to heap OOB write in the GPU process via WebNN quantized Gemm",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40056556",
   "url": "https://issues.chromium.org/issues/40056556",
   "title": "TaskManager fails to keep Profile alive leading to UAF in CreateNativeWidget",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Profiles, UI>TaskManager",
   "os_platforms": [

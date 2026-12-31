@@ -2,8 +2,8 @@
   "id": "371565065",
   "url": "https://issues.chromium.org/issues/371565065",
   "title": "Arbitrary WASM type confusion due to module confusion in wasm-to-js tier-up",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
   "os_platforms": [

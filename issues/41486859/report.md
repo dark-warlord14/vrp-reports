@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41486859](https://issues.chromium.org/issues/41486859) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>FileSystem |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

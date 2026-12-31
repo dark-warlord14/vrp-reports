@@ -2,8 +2,8 @@
   "id": "355256380",
   "url": "https://issues.chromium.org/issues/355256380",
   "title": "Type Confusion between WasmObject and JSObject in V8 MaglevGraphBuilder::TryBuildFastOrdinaryHasInstance",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

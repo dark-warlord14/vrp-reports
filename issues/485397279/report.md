@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485397279](https://issues.chromium.org/issues/485397279) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Privacy |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 144.0.0.0 |

@@ -2,9 +2,9 @@
   "id": "40053917",
   "url": "https://issues.chromium.org/issues/40053917",
   "title": "Security: File System Access API - getFileHandle() allowing to save .lnk files",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem, UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091470](https://issues.chromium.org/issues/40091470) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>Forms |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | cl...@gmail.com |

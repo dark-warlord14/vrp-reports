@@ -1,14 +1,14 @@
-# V8 TryFastAddDataProperty descriptor-array OOB access
+# Missing dictionary-map guard in TryFastAddDataProperty after map normalization. It causes the use of a stale descriptor, leading to an invalid write in JSObject::WriteToField.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513753575](https://issues.chromium.org/issues/513753575) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>JavaScript>Runtime |
+| **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | hu...@gmail.com |
+| **Reporter** | ro...@gmail.com |
 | **Assignee** | le...@chromium.org |
 | **Created** | 2026-05-16 |
 | **Bounty** | $55,000.00 |

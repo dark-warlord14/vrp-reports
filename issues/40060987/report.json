@@ -2,8 +2,8 @@
   "id": "40060987",
   "url": "https://issues.chromium.org/issues/40060987",
   "title": "Security: UAF in device_is_authenticating",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "IO>Bluetooth",
   "os_platforms": [

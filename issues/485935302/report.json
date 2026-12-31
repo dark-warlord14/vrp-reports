@@ -2,9 +2,9 @@
   "id": "485935302",
   "url": "https://issues.chromium.org/issues/485935302",
   "title": "Use-After-Free in WebGPU Worker Multithreaded Dawn Wire Path Leading to Potential Remote Code Execution",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Dawn",
   "os_platforms": [
     "Linux",

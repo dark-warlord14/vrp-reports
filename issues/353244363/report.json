@@ -2,9 +2,9 @@
   "id": "353244363",
   "url": "https://issues.chromium.org/issues/353244363",
   "title": "File Might Be Harmful Warning Missing for HTTP-Only Sites on Android",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Services (Use Subcomponents)>Safebrowsing, UI>Browser>Downloads",
   "os_platforms": [
     "Android"

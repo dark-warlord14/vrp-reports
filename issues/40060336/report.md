@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060336](https://issues.chromium.org/issues/40060336) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>WebSQL, Internals>Storage |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "368628042",
   "url": "https://issues.chromium.org/issues/368628042",
   "title": "FencedFrame allows loading local file directories in http(s?) context",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>FencedFrames",
   "os_platforms": [
     "Fuchsia",

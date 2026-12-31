@@ -2,9 +2,9 @@
   "id": "40092387",
   "url": "https://issues.chromium.org/issues/40092387",
   "title": "Chrome v69 URL Spoof via FILE_SCHEME",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Network, UI>Browser>Downloads, UI>Browser>Navigation, UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

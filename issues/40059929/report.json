@@ -2,8 +2,8 @@
   "id": "40059929",
   "url": "https://issues.chromium.org/issues/40059929",
   "title": "WebGL glCompressedTexImage3D Heap-Based Buffer Overflow Vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

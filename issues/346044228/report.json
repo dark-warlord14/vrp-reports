@@ -2,8 +2,8 @@
   "id": "346044228",
   "url": "https://issues.chromium.org/issues/346044228",
   "title": "UAF in media::VideoCaptureDeviceFactoryLinux::OnGetDevicesInfo",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Core, Internals>Media>CameraCapture",
   "os_platforms": [

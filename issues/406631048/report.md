@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [406631048](https://issues.chromium.org/issues/406631048) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Network |
 | **Platforms** | Windows |
 | **Chrome Version** | 136.0.7092.0 (Official Build) canary (64-bit) |

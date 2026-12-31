@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [483445078](https://issues.chromium.org/issues/483445078) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P0 |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>WebML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | to...@gmail.com |

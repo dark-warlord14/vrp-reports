@@ -2,9 +2,9 @@
   "id": "40060322",
   "url": "https://issues.chromium.org/issues/40060322",
   "title": "Security: Symbolic Link Following + Upload Warning Bypass",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>File, Blink>Storage>FileSystem",
   "os_platforms": [
     "Linux",

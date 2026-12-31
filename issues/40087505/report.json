@@ -2,8 +2,8 @@
   "id": "40087505",
   "url": "https://issues.chromium.org/issues/40087505",
   "title": "Heap-use-after-free in blink::AudioBus::Zero",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>Audio",
   "os_platforms": [

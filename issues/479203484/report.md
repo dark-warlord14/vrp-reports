@@ -1,14 +1,14 @@
-# Intersection Observer v2 API fails to reliably determine target's visibility, which enables clickjacking against Google One Tap
+# Intersection Observer v2 API fails to correctly determine target's visibility when overlay uses CSS 3D transforms, enabling clickjacking against Google One Tap
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [479203484](https://issues.chromium.org/issues/479203484) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Geometry |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | lo...@icloud.com |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Reporter** | he...@gmail.com |
 | **Assignee** | sz...@chromium.org |
 | **Created** | 2026-01-27 |
 | **Bounty** | $5,000.00 |

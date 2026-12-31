@@ -2,9 +2,9 @@
   "id": "40093194",
   "url": "https://issues.chromium.org/issues/40093194",
   "title": "Security: chrome.wallpaper and chrome.wallpaperPrivate issues",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "ChromeOS"

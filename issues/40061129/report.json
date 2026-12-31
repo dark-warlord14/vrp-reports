@@ -2,9 +2,9 @@
   "id": "40061129",
   "url": "https://issues.chromium.org/issues/40061129",
   "title": "Security: Extension sanitization bypass by using %% ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

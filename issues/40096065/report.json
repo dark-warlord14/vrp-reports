@@ -2,8 +2,8 @@
   "id": "40096065",
   "url": "https://issues.chromium.org/issues/40096065",
   "title": "Security: [xfa] pdfium SEGV on RelocateTableRowCells",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [352610611](https://issues.chromium.org/issues/352610611) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Dawn, Dawn>Wire |
 | **Platforms** | Linux, ChromeOS |

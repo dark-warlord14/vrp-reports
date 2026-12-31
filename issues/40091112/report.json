@@ -2,9 +2,9 @@
   "id": "40091112",
   "url": "https://issues.chromium.org/issues/40091112",
   "title": "Consider blocking U+0307 after other i-like characters (e.g. U+1EC9)  ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android",

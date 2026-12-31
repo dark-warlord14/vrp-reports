@@ -1,21 +1,22 @@
 {
   "id": "339753685",
   "url": "https://issues.chromium.org/issues/339753685",
-  "title": "Type Confusion between WasmObject and JSObject in Array Concat",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "title": "Check failed: !v8::internal::v8_flags.enable_slow_asserts.value() || (IsJSObject_NonInline(*this)).",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
-  "component": "Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
+  "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",
     "Fuchsia",
     "Linux",
     "Mac",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "ki...@gmail.com",
+  "reporter": "jo...@gmail.com",
   "assignee": "ml...@chromium.org",
   "created_date": "2024-05-10T10:57:04+00:00",
   "modified_date": "2024-08-21T15:43:41+00:00",

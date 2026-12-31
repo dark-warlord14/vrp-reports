@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053716](https://issues.chromium.org/issues/40053716) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>WebOTP |
 | **Platforms** | Android |
 | **Reporter** | se...@oversecured.com |

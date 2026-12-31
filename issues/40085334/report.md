@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085334](https://issues.chromium.org/issues/40085334) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>ServiceWorker, Platform>DevTools, UI>Browser>Navigation |
 | **Reporter** | gr...@hotmail.com |
 | **Assignee** | dg...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "40060685",
   "url": "https://issues.chromium.org/issues/40060685",
   "title": "Security: External notifications from external apps (such as Telegram) can block Android fullscreen notification. (Testes on latest Chrome stable)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Fullscreen, UI>Browser>FullScreen",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40052935",
   "url": "https://issues.chromium.org/issues/40052935",
   "title": "pdfium(XFA) heap-use-after-free in CXFA_FFWidget::GetWidgetRect()",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

@@ -2,8 +2,8 @@
   "id": "40053930",
   "url": "https://issues.chromium.org/issues/40053930",
   "title": "Security: Use-After-Free in DeflateTransformer",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>StreamsAPI, Internals>Core",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064616](https://issues.chromium.org/issues/40064616) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Paint, Internals>GPU |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

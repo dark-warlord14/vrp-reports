@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [426480606](https://issues.chromium.org/issues/426480606) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | UI>Browser>TopChrome>TabStrip>SplitView |
 | **Platforms** | Windows |

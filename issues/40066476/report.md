@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40066476](https://issues.chromium.org/issues/40066476) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Enterprise>Connectors |
-| **Platforms** | Linux |
+| **Component** | Enterprise>Threat protection |
+| **Platforms** | Linux, ChromeOS |
 | **Reporter** | me...@gmail.com |
 | **Assignee** | se...@chromium.org |
 | **Created** | 2023-06-27 |

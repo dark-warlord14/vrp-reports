@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [357484640](https://issues.chromium.org/issues/357484640) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>WebGL, Blink>WebGPU |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | wg...@gmail.com |

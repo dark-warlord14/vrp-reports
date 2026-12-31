@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40071901](https://issues.chromium.org/issues/40071901) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

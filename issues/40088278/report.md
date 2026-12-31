@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088278](https://issues.chromium.org/issues/40088278) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | Mac |
 | **Reporter** | xi...@gmail.com |

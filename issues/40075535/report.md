@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40075535](https://issues.chromium.org/issues/40075535) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>GetUserMedia, Internals>Permissions>Model |
 | **Platforms** | iOS |
 | **Reporter** | pr...@gmail.com |

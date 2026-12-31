@@ -2,9 +2,9 @@
   "id": "40059000",
   "url": "https://issues.chromium.org/issues/40059000",
   "title": "Heap-use-after-free in blink::BoxPainterBase::PaintFillLayer",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Canvas, Blink>JavaScript",
   "os_platforms": [
     "Android",

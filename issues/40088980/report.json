@@ -2,9 +2,9 @@
   "id": "40088980",
   "url": "https://issues.chromium.org/issues/40088980",
   "title": "Security: WebRtc - Heap Buffer Overflow in cricket::Codec::Matches()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC>Audio",
   "os_platforms": [
     "Linux",

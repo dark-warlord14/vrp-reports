@@ -2,8 +2,8 @@
   "id": "40063051",
   "url": "https://issues.chromium.org/issues/40063051",
   "title": "Security: TALOS-2023-1724 - Google Chrome WebGL rx::Image11::disassociateStorage use-after-free vulnerability ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

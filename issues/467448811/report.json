@@ -2,9 +2,9 @@
   "id": "467448811",
   "url": "https://issues.chromium.org/issues/467448811",
   "title": "Mini bar not rendered when omnibox is hidden (similar to issue 461532432)",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Mobile>Toolbar",
   "os_platforms": [
     "Android"

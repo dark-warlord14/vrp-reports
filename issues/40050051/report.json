@@ -2,8 +2,8 @@
   "id": "40050051",
   "url": "https://issues.chromium.org/issues/40050051",
   "title": "Security: Use After Free in the function JavaScriptFrame::Summarize",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

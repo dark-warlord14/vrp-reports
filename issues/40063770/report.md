@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063770](https://issues.chromium.org/issues/40063770) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebGL, Internals>GPU>ANGLE |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

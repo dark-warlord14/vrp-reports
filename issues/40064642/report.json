@@ -2,9 +2,9 @@
   "id": "40064642",
   "url": "https://issues.chromium.org/issues/40064642",
   "title": "Security: Bypass Of 1342072",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>PresentationAPI, UI>Security (Use Subcomponent)>UrlFormatting",
   "os_platforms": [
     "Mac",

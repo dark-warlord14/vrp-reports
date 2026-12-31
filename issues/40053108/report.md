@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053108](https://issues.chromium.org/issues/40053108) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Storage |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

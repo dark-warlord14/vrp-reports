@@ -2,8 +2,8 @@
   "id": "40056951",
   "url": "https://issues.chromium.org/issues/40056951",
   "title": "SUMMARY: AddressSanitizer: heap-use-after-free Runtime.cpp:439 in v8_inspector::protocol::Runtime::Frontend::exceptionThrown",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

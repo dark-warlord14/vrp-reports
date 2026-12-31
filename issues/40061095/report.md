@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061095](https://issues.chromium.org/issues/40061095) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>Payments |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

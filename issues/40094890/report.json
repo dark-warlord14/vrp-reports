@@ -2,9 +2,9 @@
   "id": "40094890",
   "url": "https://issues.chromium.org/issues/40094890",
   "title": "Chrome CORS Causes Unauthorized File Download and Arbitrary File Execution on macOS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Mac"

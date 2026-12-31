@@ -2,9 +2,9 @@
   "id": "40095277",
   "url": "https://issues.chromium.org/issues/40095277",
   "title": "Security: DNS Rebinding on HTTPS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>SSL",
   "os_platforms": [
     "Android",

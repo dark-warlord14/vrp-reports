@@ -2,9 +2,9 @@
   "id": "40055040",
   "url": "https://issues.chromium.org/issues/40055040",
   "title": "Security: Incorrect Security UI in payment",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Payments",
   "os_platforms": [
     "Android"

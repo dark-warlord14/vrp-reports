@@ -2,9 +2,9 @@
   "id": "493534964",
   "url": "https://issues.chromium.org/issues/493534964",
   "title": "Heap buffer overflow in Blink animation timing",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Animation",
   "os_platforms": [
     "Android",

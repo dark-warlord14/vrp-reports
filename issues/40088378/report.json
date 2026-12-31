@@ -2,8 +2,8 @@
   "id": "40088378",
   "url": "https://issues.chromium.org/issues/40088378",
   "title": "Fatal error in ../../v8/src/compiler/representation-change.cc, line 1055",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

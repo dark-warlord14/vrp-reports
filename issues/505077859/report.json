@@ -2,8 +2,8 @@
   "id": "505077859",
   "url": "https://issues.chromium.org/issues/505077859",
   "title": "Validating Decoder Stale PACK_ALIGNMENT causes GPU Heap OOB Write",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU",
   "os_platforms": [

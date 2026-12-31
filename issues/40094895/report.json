@@ -2,9 +2,9 @@
   "id": "40094895",
   "url": "https://issues.chromium.org/issues/40094895",
   "title": "Chrome v74 JS dialog description Spoof vulnerability on IOS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

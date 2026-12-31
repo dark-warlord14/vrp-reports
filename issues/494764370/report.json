@@ -2,9 +2,9 @@
   "id": "494764370",
   "url": "https://issues.chromium.org/issues/494764370",
   "title": "Stale FedCM autofill suggestion triggers heap-use-after-free in the browser process via unchecked flat_map iterator dereference",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P0",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Android",

@@ -1,10 +1,10 @@
 {
   "id": "503393471",
   "url": "https://issues.chromium.org/issues/503393471",
-  "title": "Elevation of Privilege in GoogleUpdate with Windows",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "title": "Local Privilege Escalation / Arbitrary File Deletion via Directory Junction Traversal in base::DeletePathRecursively",
+  "status": "Infeasible",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Internals>Updater",
   "os_platforms": [
     "Windows"
@@ -13,7 +13,7 @@
   "cve_ids": [
     "CVE-2024-1694"
   ],
-  "reporter": "do...@pksecurity.io",
+  "reporter": "sa...@gmail.com",
   "assignee": "ga...@chromium.org",
   "created_date": "2026-04-16T18:54:33+00:00",
   "modified_date": "2026-07-24T07:59:25+00:00",

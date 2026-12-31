@@ -2,9 +2,9 @@
   "id": "40054891",
   "url": "https://issues.chromium.org/issues/40054891",
   "title": "[sparkplug]baseline optimize  function PrologueFillFrame   register_count can be 0 .which can lead to code execution",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Linux"

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091919](https://issues.chromium.org/issues/40091919) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

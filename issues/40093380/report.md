@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093380](https://issues.chromium.org/issues/40093380) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Canvas |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

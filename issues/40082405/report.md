@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082405](https://issues.chromium.org/issues/40082405) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Unknown |
 | **Platforms** | Windows |

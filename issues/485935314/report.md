@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485935314](https://issues.chromium.org/issues/485935314) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebMIDI |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |
 | **Assignee** | to...@chromium.org |
 | **Created** | 2026-02-20 |

@@ -2,8 +2,8 @@
   "id": "40087497",
   "url": "https://issues.chromium.org/issues/40087497",
   "title": "Container-overflow in SkSL::Compiler::addDefinitions",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

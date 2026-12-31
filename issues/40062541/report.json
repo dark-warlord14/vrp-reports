@@ -2,9 +2,9 @@
   "id": "40062541",
   "url": "https://issues.chromium.org/issues/40062541",
   "title": "Security: Race Condition Double Free in adreno_set_param",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P4",
+  "status": "Obsolete",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Internals>GPU>VendorSpecific",
   "os_platforms": [
     "ChromeOS"

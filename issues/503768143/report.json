@@ -2,8 +2,8 @@
   "id": "503768143",
   "url": "https://issues.chromium.org/issues/503768143",
   "title": "ANGLE: missing setPixelPackBuffer(nullptr) in norm16 readback workaround causes GPU process crash via WebGL PBO type confusion",
-  "status": "New",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

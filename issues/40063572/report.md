@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063572](https://issues.chromium.org/issues/40063572) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Core |
 | **Platforms** | ChromeOS |
 | **Reporter** | sz...@gmail.com |

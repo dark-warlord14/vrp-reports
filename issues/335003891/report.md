@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [335003891](https://issues.chromium.org/issues/335003891) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Media>PictureInPicture |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

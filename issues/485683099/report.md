@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [485683099](https://issues.chromium.org/issues/485683099) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>Core |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

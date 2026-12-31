@@ -2,8 +2,8 @@
   "id": "40069440",
   "url": "https://issues.chromium.org/issues/40069440",
   "title": "Use-After-Free in MediaStreamDeviceObserver::OnDeviceStopped",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [

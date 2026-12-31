@@ -2,8 +2,8 @@
   "id": "493747593",
   "url": "https://issues.chromium.org/issues/493747593",
   "title": "Qualcomm Wild exploited CVE-2025-27038 bypass",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebGL",
   "os_platforms": [

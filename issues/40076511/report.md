@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40076511](https://issues.chromium.org/issues/40076511) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Blink, Blink>Layout |
 | **Platforms** | Windows |
 | **Reporter** | sl...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "354748060",
   "url": "https://issues.chromium.org/issues/354748060",
   "title": "Security: Internal Compiler Error(OpTypeFunction may not take more than 255 arguments. OpTypeFunction <id> '267[%267]' has 256 arguments) in tint::spirv::writer::IRFuzzer",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [367401496](https://issues.chromium.org/issues/367401496) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls>Desktop |
 | **Platforms** | Linux |
 | **Reporter** | al...@gmail.com |

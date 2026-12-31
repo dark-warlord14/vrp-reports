@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492744328](https://issues.chromium.org/issues/492744328) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Skia |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

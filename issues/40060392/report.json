@@ -2,9 +2,9 @@
   "id": "40060392",
   "url": "https://issues.chromium.org/issues/40060392",
   "title": "Security: ResourceTiming entries are not generated for responses with 204, 205 status codes when loaded in a iframe",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>PerformanceAPIs>ResourceTiming",
   "os_platforms": [
     "Android",

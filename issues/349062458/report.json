@@ -2,8 +2,8 @@
   "id": "349062458",
   "url": "https://issues.chromium.org/issues/349062458",
   "title": "Picture Capture Camera Prompt On Different Origin - Chrome iOS.",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Mobile>iOSWeb",
   "os_platforms": [

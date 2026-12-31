@@ -2,8 +2,8 @@
   "id": "40054619",
   "url": "https://issues.chromium.org/issues/40054619",
   "title": "Security: UAF in Drag and Drop Download",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DataTransfer, UI>Browser>Downloads",
   "os_platforms": [

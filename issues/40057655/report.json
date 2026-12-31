@@ -2,9 +2,9 @@
   "id": "40057655",
   "url": "https://issues.chromium.org/issues/40057655",
   "title": "Security: UAF during sharesheet teardown with animation running",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Sharing",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054711](https://issues.chromium.org/issues/40054711) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>OriginPolicy, Blink>Workers |
 | **Platforms** | Linux |

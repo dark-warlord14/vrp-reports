@@ -2,8 +2,8 @@
   "id": "40094689",
   "url": "https://issues.chromium.org/issues/40094689",
   "title": "Security: Crosh privilege escalation / sandbox escape via command injection in set_arpgw ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "OS>Systems",
   "os_platforms": [

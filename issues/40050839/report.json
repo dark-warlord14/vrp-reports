@@ -2,8 +2,8 @@
   "id": "40050839",
   "url": "https://issues.chromium.org/issues/40050839",
   "title": "pdfium (XFA): oob read+write in CFDE_TextEditEngine::AdjustGap",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

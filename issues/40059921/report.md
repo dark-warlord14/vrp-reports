@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059921](https://issues.chromium.org/issues/40059921) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Enterprise, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation, UI>Browser>WebUI |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

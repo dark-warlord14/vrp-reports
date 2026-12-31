@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052870](https://issues.chromium.org/issues/40052870) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Platform>Apps, Platform>DevTools, Platform>Extensions |
+| **Component** | Platform>DevTools, Platform>Extensions |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | de...@gmail.com |
 | **Assignee** | ds...@chromium.org |

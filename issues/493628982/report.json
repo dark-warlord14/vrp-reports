@@ -2,8 +2,8 @@
   "id": "493628982",
   "url": "https://issues.chromium.org/issues/493628982",
   "title": "Heap UAF in HTTPS HTTP/2 proxy authentication flow",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>Proxy",
   "os_platforms": [

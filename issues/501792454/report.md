@@ -1,16 +1,16 @@
-# Heap-Use-After-Free via stale set iterator dereference in HostResolverDnsTask::OnTransactionSorted
+# Heap-use-after-free in net::HostResolverDnsTask::OnTransactionSorted via Invalidated std::set Iterator
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [501792454](https://issues.chromium.org/issues/501792454) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Internals>Network>DoH |
+| **Component** | Internals>Network>DNS |
 | **Platforms** | Windows |
 | **Chrome Version** | 148.0.7763.0 |
-| **Reporter** | pw...@gmail.com |
-| **Assignee** | er...@google.com |
+| **Reporter** | al...@gmail.com |
+| **Assignee** | er...@chromium.org |
 | **Created** | 2026-04-12 |
 | **Bounty** | $4,000.00 |
 

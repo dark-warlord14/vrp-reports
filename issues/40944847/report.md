@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40944847](https://issues.chromium.org/issues/40944847) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Forms>File, UI>Browser>Navigation |
 | **Platforms** | Windows |
 | **Reporter** | ch...@gmail.com |

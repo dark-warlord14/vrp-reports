@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [488188166](https://issues.chromium.org/issues/488188166) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>CSS |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |
 | **Assignee** | se...@chromium.org |
 | **Created** | 2026-02-27 |

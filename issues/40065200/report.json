@@ -2,9 +2,9 @@
   "id": "40065200",
   "url": "https://issues.chromium.org/issues/40065200",
   "title": "UAF in MarkingWorklists::Local::IsEmpty(v8)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [
     "Android",

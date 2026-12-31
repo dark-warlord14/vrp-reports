@@ -2,8 +2,8 @@
   "id": "40093474",
   "url": "https://issues.chromium.org/issues/40093474",
   "title": "Security:  Type Confusion in LayoutBlockFlow::CreateLineBoxes",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Layout, Blink>SVG",
   "os_platforms": [

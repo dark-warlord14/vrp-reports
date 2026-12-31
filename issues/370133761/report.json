@@ -2,14 +2,15 @@
   "id": "370133761",
   "url": "https://issues.chromium.org/issues/370133761",
   "title": "UAF in EnclaveWebSocketClient::OnConnectionEstablished",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
-  "component": "Blink>WebAuthentication",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
+  "component": "Blink>Web Authentication (Passkeys & Security Keys)",
   "os_platforms": [
     "Linux",
     "Mac",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

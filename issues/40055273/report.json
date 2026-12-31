@@ -2,8 +2,8 @@
   "id": "40055273",
   "url": "https://issues.chromium.org/issues/40055273",
   "title": "Security: UAF in InputHandler::InputInjector::InjectKeyboardEvent",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [

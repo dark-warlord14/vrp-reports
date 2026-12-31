@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059569](https://issues.chromium.org/issues/40059569) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>PerformanceManager |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

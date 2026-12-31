@@ -7,7 +7,7 @@
 | **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>Input>PointerLock, Blink>SecurityFeature>IFrameSandbox, Internals>Sandbox>SiteIsolation |
-| **Platforms** | Mac |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | mi...@bountyy.fi |
 | **Assignee** | mi...@bountyy.fi |
 | **Created** | 2026-03-12 |

@@ -1,15 +1,15 @@
-# Heap-buffer-overflow in Skia PathStencilCoverOp via AtlasPathRenderer integer overflow
+# Skia: StrokeTessellateOp missing integer overflow guard (variant of CVE-2026-3538)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490805106](https://issues.chromium.org/issues/490805106) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>Skia |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2026-3538 |
-| **Reporter** | si...@gmail.com |
+| **Reporter** | ri...@gmail.com |
 | **Assignee** | mi...@google.com |
 | **Created** | 2026-03-08 |
 | **Bounty** | $32,000.00 |

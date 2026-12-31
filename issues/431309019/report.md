@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [431309019](https://issues.chromium.org/issues/431309019) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Windows |
 | **Reporter** | to...@gmail.com |

@@ -1,15 +1,15 @@
-# Security: Private Network Access (PNA) Bypass Allows Access to localhost on macOS & Linux using 0.0.0.0
+# Browsers Localhost Bypass using 0.0.0.0 Leads to RCE 
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [332410234](https://issues.chromium.org/issues/332410234) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>SecurityFeature>CORS>PrivateNetworkAccess |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2023-48022 |
-| **Reporter** | sa...@gmail.com |
+| **Reporter** | av...@oligosecurity.io |
 | **Assignee** | es...@chromium.org |
 | **Created** | 2024-04-02 |
 | **Bounty** | $1,000.00 |

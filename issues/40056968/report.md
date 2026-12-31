@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056968](https://issues.chromium.org/issues/40056968) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Compositing |
-| **Platforms** | Linux |
+| **Platforms** | Linux, ChromeOS |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | sk...@chromium.org |
 | **Created** | 2021-08-23 |

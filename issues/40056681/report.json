@@ -2,9 +2,9 @@
   "id": "40056681",
   "url": "https://issues.chromium.org/issues/40056681",
   "title": "Referrer Spoof using <base href> and <style>",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>Referrer",
   "os_platforms": [
     "Linux"

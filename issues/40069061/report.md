@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40069061](https://issues.chromium.org/issues/40069061) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Platform>Extensions>API |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

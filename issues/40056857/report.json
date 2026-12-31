@@ -2,8 +2,8 @@
   "id": "40056857",
   "url": "https://issues.chromium.org/issues/40056857",
   "title": "Security: UaF in TabStripModel::MoveWebContentsAtImpl",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip, UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

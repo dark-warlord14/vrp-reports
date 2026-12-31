@@ -2,8 +2,8 @@
   "id": "361784548",
   "url": "https://issues.chromium.org/issues/361784548",
   "title": "heap-use-after-free on media_router::MediaRouterDialogControllerAndroid::CancelPresentationRequest",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>PresentationAPI",
   "os_platforms": [

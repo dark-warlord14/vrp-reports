@@ -2,8 +2,8 @@
   "id": "40060042",
   "url": "https://issues.chromium.org/issues/40060042",
   "title": "Security: Invalid function pointer in ~ExternalImageDXGI() in D3D backend",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

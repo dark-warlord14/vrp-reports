@@ -2,8 +2,8 @@
   "id": "40050643",
   "url": "https://issues.chromium.org/issues/40050643",
   "title": "Security: Missing HasPrototypeSlot() check in ConstructorBuiltinsbAssembler::EmitFastNewObject() results in out-of-bound read.",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

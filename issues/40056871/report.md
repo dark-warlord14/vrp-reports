@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056871](https://issues.chromium.org/issues/40056871) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Sharing |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wx...@gmail.com |

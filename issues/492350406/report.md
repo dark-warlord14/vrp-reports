@@ -1,14 +1,14 @@
-# CHECK failure: offset <= view.length() && length <= view.length() - offset in string_view.h
+# OOB read in ShapeResultView::ForEachGraphemeClusters via multi-glyph cluster skip logic
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492350406](https://issues.chromium.org/issues/492350406) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
-| **Component** | Platform |
-| **Platforms** | Linux |
-| **Reporter** | 24...@project.gserviceaccount.com |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
+| **Component** | Blink>Fonts |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | je...@gmail.com |
 | **Assignee** | ts...@google.com |
 | **Created** | 2026-03-13 |
 | **Bounty** | $3,000.00 |

@@ -2,8 +2,8 @@
   "id": "40093876",
   "url": "https://issues.chromium.org/issues/40093876",
   "title": "Security: PDFium Use After Free in CXFA_ItemLayoutProcessor::ExtractLayoutItem",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

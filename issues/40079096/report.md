@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40079096](https://issues.chromium.org/issues/40079096) |
-| **Status** | New |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **Platforms** | ChromeOS |
 | **Reporter** | jo...@chromium.org |

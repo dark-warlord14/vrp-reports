@@ -2,9 +2,9 @@
   "id": "40090610",
   "url": "https://issues.chromium.org/issues/40090610",
   "title": "Security: Extension popups can read local files if a Browser Action invoked on a file:/// URL",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

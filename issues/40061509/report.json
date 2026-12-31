@@ -2,9 +2,9 @@
   "id": "40061509",
   "url": "https://issues.chromium.org/issues/40061509",
   "title": "Incorrect handle of url scheme lead to rce+sbx escape",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Mac"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063542](https://issues.chromium.org/issues/40063542) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | ki...@gmail.com |

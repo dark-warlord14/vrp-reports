@@ -2,9 +2,9 @@
   "id": "385355879",
   "url": "https://issues.chromium.org/issues/385355879",
   "title": "Use after free in AddressSignInPromoView.",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "UI>Browser>Autofill>AddressesAndMore",
   "os_platforms": [
     "Linux",

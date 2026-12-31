@@ -2,9 +2,9 @@
   "id": "40094410",
   "url": "https://issues.chromium.org/issues/40094410",
   "title": "Security: Download dialog spoofing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads, UI>Browser>Navigation, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

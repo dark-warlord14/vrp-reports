@@ -2,9 +2,9 @@
   "id": "40056332",
   "url": "https://issues.chromium.org/issues/40056332",
   "title": "Security: Content-Security-Policy bypass via Console API CSS-formatted messages",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Platform>DevTools",
   "os_platforms": [
     "Fuchsia",

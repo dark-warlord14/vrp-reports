@@ -2,8 +2,8 @@
   "id": "40095156",
   "url": "https://issues.chromium.org/issues/40095156",
   "title": "UAF in content::IndexedDBOriginState::AbortAllTransactions",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40090595",
   "url": "https://issues.chromium.org/issues/40090595",
   "title": "Security: Permission request UI spoof ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Windows"

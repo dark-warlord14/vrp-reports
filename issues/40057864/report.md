@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057864](https://issues.chromium.org/issues/40057864) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Sharing |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "388400226",
   "url": "https://issues.chromium.org/issues/388400226",
   "title": "UAF in chrome::CloseAllBrowsers() with popin",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Storage",
   "os_platforms": [
     "Android",

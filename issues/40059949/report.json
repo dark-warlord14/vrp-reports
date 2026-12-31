@@ -2,9 +2,9 @@
   "id": "40059949",
   "url": "https://issues.chromium.org/issues/40059949",
   "title": "Security: chromeos  Root priv escalation to write file",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Shell",
   "os_platforms": [
     "ChromeOS"

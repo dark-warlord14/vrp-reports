@@ -2,9 +2,9 @@
   "id": "40094229",
   "url": "https://issues.chromium.org/issues/40094229",
   "title": "Isolate chrome.google.com from *.google.com",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, Webstore",
   "os_platforms": [
     "Linux",

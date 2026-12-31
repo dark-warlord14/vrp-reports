@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [432035817](https://issues.chromium.org/issues/432035817) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Internals>Media>Codecs |
+| **Component** | Internals>CrashReporting, Internals>Media>Codecs |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | jo...@gmail.com |
 | **Assignee** | ma...@google.com |

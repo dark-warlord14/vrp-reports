@@ -2,9 +2,9 @@
   "id": "41486636",
   "url": "https://issues.chromium.org/issues/41486636",
   "title": "Security: SEGV in v8_wasm_compile_fuzzer ",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux"

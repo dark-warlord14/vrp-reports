@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063128](https://issues.chromium.org/issues/40063128) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Sandbox>SiteIsolation, UI>Browser>Navigation |
 | **Reporter** | jt...@gmail.com |

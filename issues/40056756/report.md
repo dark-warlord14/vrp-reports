@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056756](https://issues.chromium.org/issues/40056756) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>GarbageCollection, Blink>Internals>WTF, Blink>Loader, UI>Browser>Navigation |
+| **Component** | Blink>GarbageCollection, Blink>Loader, UI>Browser>Navigation |
 | **Platforms** | Linux |
 | **Reporter** | em...@gmail.com |
 | **Assignee** | ke...@chromium.org |

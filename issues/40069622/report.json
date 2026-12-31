@@ -2,8 +2,8 @@
   "id": "40069622",
   "url": "https://issues.chromium.org/issues/40069622",
   "title": "Iframe sandbox allow-popups-to-escape-sandbox bypass",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [

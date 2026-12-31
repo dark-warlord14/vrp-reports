@@ -2,8 +2,8 @@
   "id": "467247247",
   "url": "https://issues.chromium.org/issues/467247247",
   "title": "Maglev's handling of target and new.target is incorrect",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

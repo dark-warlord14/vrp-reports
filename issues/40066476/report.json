@@ -2,12 +2,13 @@
   "id": "40066476",
   "url": "https://issues.chromium.org/issues/40066476",
   "title": "Security: Heap-use-after-free in KeyRotationLauncherImpl::SynchronizePublicKey",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
-  "component": "Enterprise>Connectors",
+  "component": "Enterprise>Threat protection",
   "os_platforms": [
-    "Linux"
+    "Linux",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

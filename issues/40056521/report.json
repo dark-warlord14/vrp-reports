@@ -2,8 +2,8 @@
   "id": "40056521",
   "url": "https://issues.chromium.org/issues/40056521",
   "title": "AddressSanitizer: use-after-poison connector.cc:546 in mojo::Connector::DispatchMessageW",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Messaging, Internals>Mojo>Bindings",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [356658477](https://issues.chromium.org/issues/356658477) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>Intents |
 | **Platforms** | Android |
 | **Chrome Version** | 127.0.6533.65 |

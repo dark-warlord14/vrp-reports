@@ -2,9 +2,9 @@
   "id": "40058237",
   "url": "https://issues.chromium.org/issues/40058237",
   "title": "Security DCHECK failed: IsA<Derived>(from) in ng_block_node.cc:1032 blink::NGBlockNode::FirstChild",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Layout",
   "os_platforms": [
     "Windows"

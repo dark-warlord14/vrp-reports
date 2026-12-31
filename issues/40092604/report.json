@@ -2,9 +2,9 @@
   "id": "40092604",
   "url": "https://issues.chromium.org/issues/40092604",
   "title": "Security: macOS: the option to \"Allow JavaScript From Apple Events\" can easily be activated by malicious apps.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>PlatformIntegration",
   "os_platforms": [
     "Mac"

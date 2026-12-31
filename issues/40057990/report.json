@@ -2,8 +2,8 @@
   "id": "40057990",
   "url": "https://issues.chromium.org/issues/40057990",
   "title": "Security: UAF in P2PSocketTcpServer::DoAccept",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>Network",
   "os_platforms": [

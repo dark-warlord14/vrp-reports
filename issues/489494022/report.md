@@ -1,13 +1,13 @@
-# Insufficient bounds check in ANGLE Metal UBO bool conversion leads to heap OOB read in GPU process on Mac
+# Heap buffer overflow in BufferMtl shadow copy sync during bufferData leads to GPU process memory corruption in macOS
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [489494022](https://issues.chromium.org/issues/489494022) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Mac |
 | **Reporter** | je...@gmail.com |
 | **Assignee** | ge...@chromium.org |
 | **Created** | 2026-03-04 |

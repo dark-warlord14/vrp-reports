@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055006](https://issues.chromium.org/issues/40055006) |
-| **Status** | Fixed |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P3 |
 | **Component** | Internals>Installer |
 | **Reporter** | ve...@gmail.com |
 | **Created** | 2021-02-28 |

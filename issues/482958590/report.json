@@ -2,9 +2,9 @@
   "id": "482958590",
   "url": "https://issues.chromium.org/issues/482958590",
   "title": "Use-After-Free in WMPI",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media",
   "os_platforms": [
     "Android",

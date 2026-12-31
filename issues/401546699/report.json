@@ -2,9 +2,9 @@
   "id": "401546699",
   "url": "https://issues.chromium.org/issues/401546699",
   "title": "Android Chrome: Out of bound in Vulkan Samsung driver",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [
     "Android"

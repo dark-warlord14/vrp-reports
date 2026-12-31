@@ -2,8 +2,8 @@
   "id": "40062345",
   "url": "https://issues.chromium.org/issues/40062345",
   "title": "Security: Fatal error in ../../src/heap/mark-compact.cc",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

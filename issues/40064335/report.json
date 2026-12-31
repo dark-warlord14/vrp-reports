@@ -2,9 +2,9 @@
   "id": "40064335",
   "url": "https://issues.chromium.org/issues/40064335",
   "title": "Security: PWA dialog selects an install button by default Bypassing Google Security Measures in Chrome UI ",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>WebAppInstalls",
   "os_platforms": [
     "Linux",

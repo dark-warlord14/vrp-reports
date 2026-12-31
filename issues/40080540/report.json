@@ -2,8 +2,8 @@
   "id": "40080540",
   "url": "https://issues.chromium.org/issues/40080540",
   "title": "Heap-buffer-overflow in void SkMatrixConvolutionImageFilter::filterPixels<ClampPixelFetcher, false>",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

@@ -1,15 +1,15 @@
-# Buffer overflow in vp9_get_token_cost via crafted VideoEncoder frame sequence
+# Signed integer overflow in VP9 encoder block_rd_txfm (libvpx)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502107756](https://issues.chromium.org/issues/502107756) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P3 |
 | **Component** | Internals>Media>Video |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | sh...@gmail.com |
-| **Assignee** | ma...@google.com |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | ma...@gmail.com |
+| **Assignee** | jz...@chromium.org |
 | **Created** | 2026-04-13 |
 | **Bounty** | $2,000.00 |
 

@@ -2,9 +2,9 @@
   "id": "40063071",
   "url": "https://issues.chromium.org/issues/40063071",
   "title": "Security: Document PiP window can be resized and moved by compromised renderer, user can interact with sensitive UI using keyboard without being aware",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Linux",

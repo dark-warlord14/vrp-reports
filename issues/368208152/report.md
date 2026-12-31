@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [368208152](https://issues.chromium.org/issues/368208152) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Mojo>Core |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

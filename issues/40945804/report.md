@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40945804](https://issues.chromium.org/issues/40945804) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | iOS |
-| **Reporter** | ho...@gmail.com |
+| **Reporter** | ju...@gmail.com |
 | **Assignee** | aj...@google.com |
 | **Created** | 2023-11-25 |
 | **Bounty** | $2,000.00 |

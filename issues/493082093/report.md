@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493082093](https://issues.chromium.org/issues/493082093) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>OptimizationGuide |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

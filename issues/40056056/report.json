@@ -2,8 +2,8 @@
   "id": "40056056",
   "url": "https://issues.chromium.org/issues/40056056",
   "title": "Security: GC freeing reachable objects in JSON parser",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

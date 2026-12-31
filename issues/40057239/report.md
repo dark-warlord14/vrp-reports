@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057239](https://issues.chromium.org/issues/40057239) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |
 | **Reporter** | pr...@gmail.com |

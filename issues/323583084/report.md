@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [323583084](https://issues.chromium.org/issues/323583084) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>CORS>PrivateNetworkAccess |
 | **Platforms** | Mac |
 | **Chrome Version** | 121.0.0.0 |

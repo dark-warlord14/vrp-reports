@@ -2,9 +2,9 @@
   "id": "40082933",
   "url": "https://issues.chromium.org/issues/40082933",
   "title": "Chrome mobile for iOS thinks JavaScript redirects are a form of certificate spoofing of trusted domains",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>SSL, UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

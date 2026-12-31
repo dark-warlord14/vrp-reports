@@ -2,8 +2,8 @@
   "id": "40062792",
   "url": "https://issues.chromium.org/issues/40062792",
   "title": "Crash in vk::ImageView::clear",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [

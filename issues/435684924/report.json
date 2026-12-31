@@ -2,9 +2,9 @@
   "id": "435684924",
   "url": "https://issues.chromium.org/issues/435684924",
   "title": "Security: Compromised renderer can read files through file picker dialog with kSave mode + prefilled filename",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileAPI",
   "os_platforms": [
     "Linux",

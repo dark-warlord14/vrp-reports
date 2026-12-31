@@ -2,9 +2,9 @@
   "id": "40092342",
   "url": "https://issues.chromium.org/issues/40092342",
   "title": "Canceling a browser-initiated navigation by using the history.back function",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android",

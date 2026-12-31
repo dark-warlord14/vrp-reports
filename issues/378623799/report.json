@@ -2,9 +2,9 @@
   "id": "378623799",
   "url": "https://issues.chromium.org/issues/378623799",
   "title": "TOCTOU in PersistentHistogramAllocator::GetHistogram",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Metrics",
   "os_platforms": [
     "Android",

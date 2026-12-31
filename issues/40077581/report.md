@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077581](https://issues.chromium.org/issues/40077581) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink, Blink>Network>WebSockets, Blink>Workers |
 | **Reporter** | me...@chromium.org |

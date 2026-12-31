@@ -2,9 +2,9 @@
   "id": "40064754",
   "url": "https://issues.chromium.org/issues/40064754",
   "title": "Security: Spoofing Permission Prompts UI behind PIP overlay-Bypass of 1394410 ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux"

@@ -2,9 +2,9 @@
   "id": "333313912",
   "url": "https://issues.chromium.org/issues/333313912",
   "title": "WebAuthn Attestation dialog can hide the full-screen notification.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Android"

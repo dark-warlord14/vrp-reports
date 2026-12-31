@@ -2,9 +2,9 @@
   "id": "40059101",
   "url": "https://issues.chromium.org/issues/40059101",
   "title": "getThumbnail() CHECK leaks number of available PDF pages",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

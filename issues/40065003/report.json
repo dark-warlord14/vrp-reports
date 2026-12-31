@@ -2,9 +2,9 @@
   "id": "40065003",
   "url": "https://issues.chromium.org/issues/40065003",
   "title": "Security: Bypass the Protection of input fields cache (Autofill)  due to inappropriate code design (Bypass 1108181)",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

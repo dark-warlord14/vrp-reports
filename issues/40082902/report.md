@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082902](https://issues.chromium.org/issues/40082902) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature |
 | **Reporter** | m....@shapesecurity.com |
 | **Assignee** | jw...@chromium.org |

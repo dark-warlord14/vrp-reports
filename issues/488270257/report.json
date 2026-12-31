@@ -2,8 +2,8 @@
   "id": "488270257",
   "url": "https://issues.chromium.org/issues/488270257",
   "title": "Out-of-Bounds Read in `GLTextureHolder::Initialize` via Zero-Size `CreateSharedImageWithData` IPC in GPU Process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

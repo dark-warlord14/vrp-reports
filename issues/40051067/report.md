@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051067](https://issues.chromium.org/issues/40051067) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | di...@gmail.com |

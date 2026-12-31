@@ -1,15 +1,15 @@
-# Security: SEGV in v8_wasm_compile_fuzzer 
+# v8_wasm_code_fuzzer SEGV read possibly in setup-isolate-deserialize.cc in Builtins_WasmStringViewWtf16GetCodeUnit
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [342197919](https://issues.chromium.org/issues/342197919) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Linux |
 | **Reporter** | al...@goodmanemail.com |
-| **Assignee** | ml...@chromium.org |
+| **Assignee** | jk...@chromium.org |
 | **Created** | 2024-05-23 |
 | **Bounty** | $7,000.00 |
 

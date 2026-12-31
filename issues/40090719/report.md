@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090719](https://issues.chromium.org/issues/40090719) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P3 |
+| **Status** | Assigned |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Windows |
 | **Reporter** | ta...@gmail.com |

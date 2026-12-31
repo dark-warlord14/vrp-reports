@@ -2,9 +2,9 @@
   "id": "489624550",
   "url": "https://issues.chromium.org/issues/489624550",
   "title": "SpeechSynthesis audio can appear to originate from another domain after fast redirect (UI/Audio Spoofing – may trick users / tricky victim)",
-  "status": "Accepted",
+  "status": "Duplicate",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Speech",
   "os_platforms": [
     "Android",

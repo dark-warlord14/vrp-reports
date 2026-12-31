@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40068602](https://issues.chromium.org/issues/40068602) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Loader, Platform>Extensions |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

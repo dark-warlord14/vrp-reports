@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [421471016](https://issues.chromium.org/issues/421471016) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Metrics>SamplingProfiler |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

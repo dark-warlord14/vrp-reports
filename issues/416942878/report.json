@@ -2,9 +2,9 @@
   "id": "416942878",
   "url": "https://issues.chromium.org/issues/416942878",
   "title": "SameSite Strict cookies are included when middle clicking a link to another site in a PDF document",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>Cookies, Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

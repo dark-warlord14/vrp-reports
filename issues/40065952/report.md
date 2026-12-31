@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065952](https://issues.chromium.org/issues/40065952) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Platforms** | ChromeOS |
 | **Reporter** | lr...@gmail.com |

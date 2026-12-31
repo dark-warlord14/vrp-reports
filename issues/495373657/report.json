@@ -2,8 +2,8 @@
   "id": "495373657",
   "url": "https://issues.chromium.org/issues/495373657",
   "title": "GPU process arbitrary address read via unvalidated client pointer in passthrough `CompressedTexImage3D` / `CompressedTexSubImage3D` handlers",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

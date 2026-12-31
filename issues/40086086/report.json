@@ -2,9 +2,9 @@
   "id": "40086086",
   "url": "https://issues.chromium.org/issues/40086086",
   "title": "Heap-buffer-overflow in table_r",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Linux"

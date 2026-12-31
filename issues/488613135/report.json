@@ -2,8 +2,8 @@
   "id": "488613135",
   "url": "https://issues.chromium.org/issues/488613135",
   "title": "Use-after-free in Dawn wire server buffer map callback due to spontaneous callback race condition",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

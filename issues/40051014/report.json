@@ -2,9 +2,9 @@
   "id": "40051014",
   "url": "https://issues.chromium.org/issues/40051014",
   "title": "iframe sandbox allow_top_navigation_by_user_activation can be bypassed with certain extensions",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox, Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

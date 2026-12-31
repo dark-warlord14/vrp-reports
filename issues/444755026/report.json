@@ -2,8 +2,8 @@
   "id": "444755026",
   "url": "https://issues.chromium.org/issues/444755026",
   "title": "Buffer Overflow in Y16 Video Capture",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>CameraCapture",
   "os_platforms": [

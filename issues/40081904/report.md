@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081904](https://issues.chromium.org/issues/40081904) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Language>Spellcheck |
 | **CVE IDs** | CVE-2015-1288 |
 | **Reporter** | [Deleted User] |

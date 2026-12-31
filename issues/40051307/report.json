@@ -2,8 +2,8 @@
   "id": "40051307",
   "url": "https://issues.chromium.org/issues/40051307",
   "title": "use-after-poison in mojo::MessageDispatcher",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo, Internals>SpeechSynthesis",
   "os_platforms": [

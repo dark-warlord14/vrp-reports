@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054999](https://issues.chromium.org/issues/40054999) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Windows |

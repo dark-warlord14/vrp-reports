@@ -2,10 +2,10 @@
   "id": "40073505",
   "url": "https://issues.chromium.org/issues/40073505",
   "title": "Security:  heap-use-after-free on RenderFrameHostImpl::Init",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
-  "component": "Internals>Sandbox>SiteIsolation, Platform>Apps>BrowserTag",
+  "component": "Internals>Sandbox>SiteIsolation, Platform>GuestView",
   "os_platforms": [
     "Android",
     "Linux",

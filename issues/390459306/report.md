@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [390459306](https://issues.chromium.org/issues/390459306) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>Printing |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

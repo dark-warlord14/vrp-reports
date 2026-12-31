@@ -2,8 +2,8 @@
   "id": "40054275",
   "url": "https://issues.chromium.org/issues/40054275",
   "title": "Security: Debug check failed: code == topmost_ implies safe_to_deopt_",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

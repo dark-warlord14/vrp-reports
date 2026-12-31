@@ -2,9 +2,9 @@
   "id": "40063029",
   "url": "https://issues.chromium.org/issues/40063029",
   "title": "Security: Possible UAF in PinManager::NotifyDelete",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Shell",
   "os_platforms": [
     "ChromeOS"

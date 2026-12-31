@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061670](https://issues.chromium.org/issues/40061670) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Core, Internals>Sandbox>SiteIsolation, UI>Browser>Profiles |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | em...@gmail.com |

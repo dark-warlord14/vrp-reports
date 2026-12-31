@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [384277487](https://issues.chromium.org/issues/384277487) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Mobile |
 | **Platforms** | iOS |
 | **Reporter** | el...@gmail.com |

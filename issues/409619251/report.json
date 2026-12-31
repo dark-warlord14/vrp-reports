@@ -2,8 +2,8 @@
   "id": "409619251",
   "url": "https://issues.chromium.org/issues/409619251",
   "title": "Buffer Overflow (GPU process) in Chrome Windows Media Foundation Encode Accelerator",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [

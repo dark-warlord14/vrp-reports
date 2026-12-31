@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40096155](https://issues.chromium.org/issues/40096155) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GetUserMedia, UI>Browser>Permissions>Prompts |
 | **Platforms** | Mac |

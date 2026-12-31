@@ -2,9 +2,9 @@
   "id": "40063542",
   "url": "https://issues.chromium.org/issues/40063542",
   "title": "Security: SEGV_ACCERR in v8",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "493310458",
   "url": "https://issues.chromium.org/issues/493310458",
   "title": "Heap buffer overflow in TFLite pooling via WebNN Pool2d windowDimensions uint32-to-int32 truncation",
-  "status": "New",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40091651",
   "url": "https://issues.chromium.org/issues/40091651",
   "title": "requestFullscreen should consume user activation to prevent UI/URL spoofing",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Fullscreen, Blink>Input",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "489071023",
   "url": "https://issues.chromium.org/issues/489071023",
   "title": "Transform Feedback OOB Write via Multi-Draw Cumulative Overflow",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

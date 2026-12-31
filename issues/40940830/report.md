@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40940830](https://issues.chromium.org/issues/40940830) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
-| **Priority** | P0 |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
+| **Priority** | P3 |
 | **Component** | UI>GFX |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ki...@gmail.com |

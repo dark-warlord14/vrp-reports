@@ -2,9 +2,9 @@
   "id": "40055392",
   "url": "https://issues.chromium.org/issues/40055392",
   "title": "Security: OOB in v8",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux",

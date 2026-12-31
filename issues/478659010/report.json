@@ -2,9 +2,9 @@
   "id": "478659010",
   "url": "https://issues.chromium.org/issues/478659010",
   "title": "RegExp.escape byteness mismatch OOB read ",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

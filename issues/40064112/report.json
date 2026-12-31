@@ -2,9 +2,9 @@
   "id": "40064112",
   "url": "https://issues.chromium.org/issues/40064112",
   "title": "Security: UAF in ReadAnythingAppController::OnAXTreeDistilled",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Accessibility",
   "os_platforms": [
     "Mac"

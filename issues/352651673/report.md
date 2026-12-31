@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [352651673](https://issues.chromium.org/issues/352651673) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Network |
 | **Platforms** | Windows |
 | **Reporter** | fa...@gmail.com |

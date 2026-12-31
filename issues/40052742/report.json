@@ -2,9 +2,9 @@
   "id": "40052742",
   "url": "https://issues.chromium.org/issues/40052742",
   "title": "Security: UAF in RawClipboardHostImpl",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>DataTransfer",
   "os_platforms": [
     "Android",

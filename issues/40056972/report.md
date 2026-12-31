@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056972](https://issues.chromium.org/issues/40056972) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>WebAppInstalls>Android |
 | **Platforms** | Android |
 | **Reporter** | te...@gmail.com |

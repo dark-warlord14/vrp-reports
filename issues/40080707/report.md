@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080707](https://issues.chromium.org/issues/40080707) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink, Blink>Fonts, Blink>Layout |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | fs...@opera.com |

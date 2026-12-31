@@ -2,9 +2,9 @@
   "id": "40059686",
   "url": "https://issues.chromium.org/issues/40059686",
   "title": "Security: Lackluster \"File System Access API\" block-list provides full disk read/write access",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

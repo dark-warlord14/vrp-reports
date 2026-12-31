@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093707](https://issues.chromium.org/issues/40093707) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>GetUserMedia, UI>Browser>Permissions>Prompts |
 | **Platforms** | Mac |
 | **Reporter** | wi...@gmail.com |

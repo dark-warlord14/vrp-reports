@@ -2,9 +2,9 @@
   "id": "40061335",
   "url": "https://issues.chromium.org/issues/40061335",
   "title": "Security: access-violation src\\v8\\src\\api\\api.cc:5809 in v8::String::WriteOneByte",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bindings, Blink>ImageCapture, Blink>JavaScript>API",
   "os_platforms": [
     "Linux",

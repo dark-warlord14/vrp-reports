@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [401846968](https://issues.chromium.org/issues/401846968) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | PDFium |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

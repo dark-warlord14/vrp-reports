@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40063810](https://issues.chromium.org/issues/40063810) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Unknown |
 | **Platforms** | iOS |
 | **Reporter** | jo...@gmail.com |

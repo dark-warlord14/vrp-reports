@@ -2,9 +2,9 @@
   "id": "387583503",
   "url": "https://issues.chromium.org/issues/387583503",
   "title": "devicechange event leaks for macbook's internal camera in sandboxed documents.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [
     "Linux",

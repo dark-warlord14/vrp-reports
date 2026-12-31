@@ -2,8 +2,8 @@
   "id": "40093994",
   "url": "https://issues.chromium.org/issues/40093994",
   "title": "Security: Stack out-of-bounds writes in WebmMuxer::AddAudioTrack",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>MediaRecording",
   "os_platforms": [

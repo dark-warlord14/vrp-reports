@@ -2,9 +2,9 @@
   "id": "448046109",
   "url": "https://issues.chromium.org/issues/448046109",
   "title": "Use-After-Free in WebMediaPlayerMS::OnFirstFrameReceived",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [
     "Android",

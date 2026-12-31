@@ -2,8 +2,8 @@
   "id": "40064747",
   "url": "https://issues.chromium.org/issues/40064747",
   "title": "Security: Heap Buffer Overflow and Security DCHECK failed: IsA<Derived>(from) in MediaStreamTrackImpl::stopTrack",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [

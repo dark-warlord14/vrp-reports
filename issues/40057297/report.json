@@ -2,8 +2,8 @@
   "id": "40057297",
   "url": "https://issues.chromium.org/issues/40057297",
   "title": "#Summary SUMMARY: AddressSanitizer: heap-use-after-free in gpu::CommandBufferProxyImpl::OnDisconnect",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40061881",
   "url": "https://issues.chromium.org/issues/40061881",
   "title": "Optimization bug in TurboShaft::MachineOptimizationReducer::ReduceSignedDiv",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Linux"

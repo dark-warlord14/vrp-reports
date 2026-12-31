@@ -2,9 +2,9 @@
   "id": "40060617",
   "url": "https://issues.chromium.org/issues/40060617",
   "title": "Security: .url files can be saved via getFileHandle and redirect showSaveFilePicker to arbitrary file",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

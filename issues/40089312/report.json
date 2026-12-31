@@ -2,9 +2,9 @@
   "id": "40089312",
   "url": "https://issues.chromium.org/issues/40089312",
   "title": "Security: Visually-perfect domain spoofing using dotless-i plus combining mark",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox, UI>Internationalization",
   "os_platforms": [
     "Mac",

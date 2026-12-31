@@ -2,8 +2,8 @@
   "id": "475396626",
   "url": "https://issues.chromium.org/issues/475396626",
   "title": "UAF in KEGLGetPoolBuffers cause chrome sandbox escape",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

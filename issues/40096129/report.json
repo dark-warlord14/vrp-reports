@@ -2,8 +2,8 @@
   "id": "40096129",
   "url": "https://issues.chromium.org/issues/40096129",
   "title": "Security: UaF in ImageCapture",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia",
   "os_platforms": [

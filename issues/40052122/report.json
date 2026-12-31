@@ -2,8 +2,8 @@
   "id": "40052122",
   "url": "https://issues.chromium.org/issues/40052122",
   "title": "uaf in TabSharingInfoBarDelegate",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

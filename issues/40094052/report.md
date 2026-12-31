@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094052](https://issues.chromium.org/issues/40094052) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Blink>SecurityFeature>ContentSecurityPolicy |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

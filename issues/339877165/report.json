@@ -2,8 +2,8 @@
   "id": "339877165",
   "url": "https://issues.chromium.org/issues/339877165",
   "title": "heap-buffer-overflow write in libaom",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

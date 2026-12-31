@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090285](https://issues.chromium.org/issues/40090285) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools, Platform>Extensions>API, UI>Browser>Downloads |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077264](https://issues.chromium.org/issues/40077264) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink, Blink>Speech, UI>Browser>Navigation |
 | **Reporter** | ch...@gmail.com |

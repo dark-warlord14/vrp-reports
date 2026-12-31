@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40058306](https://issues.chromium.org/issues/40058306) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |

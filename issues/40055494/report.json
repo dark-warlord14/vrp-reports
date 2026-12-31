@@ -2,12 +2,13 @@
   "id": "40055494",
   "url": "https://issues.chromium.org/issues/40055494",
   "title": "Security: heap-use-after-free in DesktopWindowTreeHostPlatform::SetFullscreen",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Aura",
   "os_platforms": [
-    "Linux"
+    "Linux",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

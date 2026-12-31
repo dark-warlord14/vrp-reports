@@ -2,9 +2,9 @@
   "id": "40053936",
   "url": "https://issues.chromium.org/issues/40053936",
   "title": "Security: Cross-origin iframe can navigate top window to different site via same-site open redirect or XSS redirect",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

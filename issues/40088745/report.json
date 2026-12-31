@@ -2,8 +2,8 @@
   "id": "40088745",
   "url": "https://issues.chromium.org/issues/40088745",
   "title": "Security: Out of bounds at FindSharedFunctionInfo in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

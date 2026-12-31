@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052323](https://issues.chromium.org/issues/40052323) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebRTC>Network, Internals>Network>DNS, Internals>Network>QUIC |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2008-1447, CVE-2020-6557 |

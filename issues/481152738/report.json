@@ -2,8 +2,8 @@
   "id": "481152738",
   "url": "https://issues.chromium.org/issues/481152738",
   "title": "Heap buffer overflow WRITE in FFmpeg mov_read_sample_encryption_info via crafted MP4 CENC/SENC atoms (renderer, no user interaction)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

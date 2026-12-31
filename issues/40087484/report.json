@@ -2,9 +2,9 @@
   "id": "40087484",
   "url": "https://issues.chromium.org/issues/40087484",
   "title": "Heap-buffer-overflow in SkSpecularLightingImageFilter::onFilterImage",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Android",

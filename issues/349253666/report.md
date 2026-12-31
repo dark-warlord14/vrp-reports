@@ -4,9 +4,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [349253666](https://issues.chromium.org/issues/349253666) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Autofill |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 126.0.6478.114 |

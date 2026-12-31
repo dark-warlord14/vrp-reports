@@ -2,9 +2,9 @@
   "id": "375550814",
   "url": "https://issues.chromium.org/issues/375550814",
   "title": "On Chrome 130.0.6723.73 on Android: there is a way website A can automatically opens chrome://chrome-urls well via Redirect blocked function",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40061772",
   "url": "https://issues.chromium.org/issues/40061772",
   "title": "Security: Extension with <all_urls> permission can read arbitrary local files although  (Allow access to file URLs) is disabled",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Fuchsia",

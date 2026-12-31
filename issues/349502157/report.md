@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [349502157](https://issues.chromium.org/issues/349502157) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | se...@gmail.com |

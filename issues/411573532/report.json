@@ -2,8 +2,8 @@
   "id": "411573532",
   "url": "https://issues.chromium.org/issues/411573532",
   "title": "heap-use-after-free in cc::LayerTreeHost::NotifyTransitionRequestsFinished",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Animation, Internals>Services>Viz",
   "os_platforms": [

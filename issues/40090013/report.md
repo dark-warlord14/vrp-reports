@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090013](https://issues.chromium.org/issues/40090013) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P1 |
 | **Component** | Internals>Skia |
 | **Platforms** | Linux |
 | **Reporter** | m....@gmail.com |

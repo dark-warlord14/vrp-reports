@@ -2,9 +2,9 @@
   "id": "343352552",
   "url": "https://issues.chromium.org/issues/343352552",
   "title": "WebGL Fullscreen Security UI Bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Fullscreen",
   "os_platforms": [
     "Windows"

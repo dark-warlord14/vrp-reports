@@ -2,8 +2,8 @@
   "id": "492218537",
   "url": "https://issues.chromium.org/issues/492218537",
   "title": "Use-after-free in AudioRendererMixerInput via setSinkId/createMediaElementSource race",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

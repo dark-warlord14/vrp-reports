@@ -2,9 +2,9 @@
   "id": "40090566",
   "url": "https://issues.chromium.org/issues/40090566",
   "title": "Security: Whole-script confusable domain label spoofing (Cyrillic)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Internationalization",
   "os_platforms": [
     "Android",

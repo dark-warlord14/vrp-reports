@@ -2,9 +2,9 @@
   "id": "40062478",
   "url": "https://issues.chromium.org/issues/40062478",
   "title": "V8 type confusion of object as v8::Function in CallMethodOnFrame",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Fuchsia",

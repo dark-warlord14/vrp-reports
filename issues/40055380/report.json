@@ -2,8 +2,8 @@
   "id": "40055380",
   "url": "https://issues.chromium.org/issues/40055380",
   "title": "Security: Site isolation break because of double fetch of shared buffer",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime, Internals>Network>Cache, Internals>Sandbox>SiteIsolation",
   "os_platforms": [

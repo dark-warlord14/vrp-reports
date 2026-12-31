@@ -2,8 +2,8 @@
   "id": "40093435",
   "url": "https://issues.chromium.org/issues/40093435",
   "title": "Security: The serialized data is corrupted because the return value is always true.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

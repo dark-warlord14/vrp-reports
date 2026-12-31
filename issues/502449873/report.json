@@ -2,9 +2,9 @@
   "id": "502449873",
   "url": "https://issues.chromium.org/issues/502449873",
   "title": "Integer truncation in `protectedAudience.decodeUtf8()` causes out-of-bounds read via `strlen` in auction worklet utility process",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>InterestGroups",
   "os_platforms": [
     "Android",

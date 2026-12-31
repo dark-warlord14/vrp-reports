@@ -2,9 +2,9 @@
   "id": "390453039",
   "url": "https://issues.chromium.org/issues/390453039",
   "title": "V8 Sandbox Bypass: UB in WebAssemblyMemoryGrow because AddressType is constructed from on-heap data",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40094236",
   "url": "https://issues.chromium.org/issues/40094236",
   "title": "Arbitrary Read in swiftshader",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41481374](https://issues.chromium.org/issues/41481374) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage, Internals>Mojo |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

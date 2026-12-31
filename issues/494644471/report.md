@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [494644471](https://issues.chromium.org/issues/494644471) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>Plugins>PDF>Ink Signatures |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

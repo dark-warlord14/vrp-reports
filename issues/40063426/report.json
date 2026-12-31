@@ -2,9 +2,9 @@
   "id": "40063426",
   "url": "https://issues.chromium.org/issues/40063426",
   "title": "Security DCHECK failed: IsA<Derived>(from) blink::TimelineOffset::Create timeline_offset.cc:82",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>Animation",
   "os_platforms": [
     "Android",

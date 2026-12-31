@@ -2,9 +2,9 @@
   "id": "40060009",
   "url": "https://issues.chromium.org/issues/40060009",
   "title": "Security: use after free in DiceWebSigninInterceptor::OnAccountLevelManagedAccountsSigninRestrictionReceived",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094352](https://issues.chromium.org/issues/40094352) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>WebSockets, Internals>Sandbox>SiteIsolation, Platform>DevTools>Network, Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

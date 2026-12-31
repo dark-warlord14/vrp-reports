@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053124](https://issues.chromium.org/issues/40053124) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Blink>Network>FetchAPI |
 | **Reporter** | ku...@googlemail.com |
 | **Created** | 2020-08-19 |

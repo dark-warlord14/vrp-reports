@@ -2,8 +2,8 @@
   "id": "365254285",
   "url": "https://issues.chromium.org/issues/365254285",
   "title": "GPU process crash via WebGPU shader - UAF in ScalarizePreciseVectorAlloca at DxilConditionalMem2Reg.cpp:275",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

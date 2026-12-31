@@ -2,8 +2,8 @@
   "id": "382786791",
   "url": "https://issues.chromium.org/issues/382786791",
   "title": "Security: Skia integer overflow (results in OOB) at AAHairlineOp::onPrepareDraws ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

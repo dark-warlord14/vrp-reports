@@ -2,9 +2,9 @@
   "id": "40094769",
   "url": "https://issues.chromium.org/issues/40094769",
   "title": "Security: Extension messages can indefinitely extend user activation expiry and repeatedly use of it",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input, Platform>Extensions",
   "os_platforms": [
     "Android",

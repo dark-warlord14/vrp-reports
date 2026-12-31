@@ -2,8 +2,8 @@
   "id": "40059717",
   "url": "https://issues.chromium.org/issues/40059717",
   "title": "AddressSanitizer: heap-use-after-free storage::QuotaDatabase::CreateBucketInternal quota_database.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>Quota",
   "os_platforms": [

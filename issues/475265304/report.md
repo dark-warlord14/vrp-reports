@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [475265304](https://issues.chromium.org/issues/475265304) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

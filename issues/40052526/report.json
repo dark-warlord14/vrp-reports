@@ -2,9 +2,9 @@
   "id": "40052526",
   "url": "https://issues.chromium.org/issues/40052526",
   "title": "Restrictions on navigation to the content scheme can be bypassed on Android",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>Intents",
   "os_platforms": [
     "Android"

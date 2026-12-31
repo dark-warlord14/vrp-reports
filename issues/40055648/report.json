@@ -2,8 +2,8 @@
   "id": "40055648",
   "url": "https://issues.chromium.org/issues/40055648",
   "title": "Stack-use-after-return in SkRect::x",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia, Platform",
   "os_platforms": [

@@ -7,7 +7,7 @@
 | **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>InterestGroups |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 145.0.7632.111 |
 | **Reporter** | gl...@apollographql.com |
 | **Assignee** | mm...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "490254128",
   "url": "https://issues.chromium.org/issues/490254128",
   "title": "Use-after-free in MidiManagerAndroid due to incorrect member destruction order on Android",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebMIDI",
   "os_platforms": [

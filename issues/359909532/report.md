@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [359909532](https://issues.chromium.org/issues/359909532) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P4 |
 | **Component** | Blink>WebGPU |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | wg...@gmail.com |

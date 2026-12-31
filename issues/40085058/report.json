@@ -2,9 +2,9 @@
   "id": "40085058",
   "url": "https://issues.chromium.org/issues/40085058",
   "title": "Security: Format String Vulnerability in Chrome OS",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Obsolete",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals",
   "os_platforms": [
     "ChromeOS"

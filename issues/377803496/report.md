@@ -1,15 +1,15 @@
-# MiraclePtr bypass due to PtrCount overflow
+# MiraclePtr bypass by abusing ref_count double fetch
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [377803496](https://issues.chromium.org/issues/377803496) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
 | **Priority** | P2 |
 | **Component** | Unknown |
-| **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, iOS, ChromeOS |
 | **Chrome Version** | 124.0.0.0 |
-| **Reporter** | ha...@gmail.com |
+| **Reporter** | vu...@darknavy.com |
 | **Assignee** | gl...@google.com |
 | **Created** | 2024-11-07 |
 | **Bounty** | $100,115.00 |

@@ -1,14 +1,15 @@
-# V8 Sandbox Bypass: Atomics TypedArray TOCTOU (Map/Length Mismatch)
+# V8 Sandbox Bypass: IC Store ElementsKind TOCTOU: OOB Write Outside V8 Sandbox
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492561170](https://issues.chromium.org/issues/492561170) |
-| **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ki...@gmail.com |
+| **Chrome Version** | ● V8 14.7.152, Chrome 147.0.7721.0 (tip of main at time of build) |
+| **Reporter** | pe...@gmail.com |
 | **Assignee** | ma...@chromium.org |
 | **Created** | 2026-03-14 |
 | **Bounty** | $5,000.00 |

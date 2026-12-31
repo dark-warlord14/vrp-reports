@@ -2,8 +2,8 @@
   "id": "430572435",
   "url": "https://issues.chromium.org/issues/430572435",
   "title": "JIT type confusion via corrupted inlining metadata",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40087644",
   "url": "https://issues.chromium.org/issues/40087644",
   "title": "Security: Chrome ᴏꜱ buffer overflow in mount.exfat-fuse after a call to malloc(0)",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Obsolete",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "OS>Systems",
   "os_platforms": [

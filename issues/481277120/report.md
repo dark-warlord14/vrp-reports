@@ -1,16 +1,16 @@
-# ipcz bug can allow renderer duplicate browser process handle to escape sandbox
+# Potential ipcz_driver deserialization issue where renderer-controlled fields may be trusted without proper validation, leading to privilege boundary confusion and possible sandbox escape.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [481277120](https://issues.chromium.org/issues/481277120) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>Mojo>Core |
 | **Platforms** | Windows |
 | **Chrome Version** | 135.0.0.0 |
 | **CVE IDs** | CVE-2025-4609 |
-| **Reporter** | ha...@gmail.com |
+| **Reporter** | kr...@gmail.com |
 | **Assignee** | aj...@chromium.org |
 | **Created** | 2026-02-03 |
 | **Bounty** | $250,000.00 |

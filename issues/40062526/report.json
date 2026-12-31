@@ -2,8 +2,8 @@
   "id": "40062526",
   "url": "https://issues.chromium.org/issues/40062526",
   "title": "UAF in blink::RTCPeerConnectionHandler::OnIceCandidate",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40050563",
   "url": "https://issues.chromium.org/issues/40050563",
   "title": "Security - UAF in OfflineAudioContext",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "Android",

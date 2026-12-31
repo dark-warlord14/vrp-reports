@@ -2,9 +2,9 @@
   "id": "40052303",
   "url": "https://issues.chromium.org/issues/40052303",
   "title": "pdfium(XFA) heap-use-after-free in CXFA_FFField::OnSetFocus",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

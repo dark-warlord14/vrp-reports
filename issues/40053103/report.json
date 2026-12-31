@@ -2,8 +2,8 @@
   "id": "40053103",
   "url": "https://issues.chromium.org/issues/40053103",
   "title": "Security: Possible for extension to escape sandbox via Input.synthesizeTapGesture",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [

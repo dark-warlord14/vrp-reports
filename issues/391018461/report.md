@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [391018461](https://issues.chromium.org/issues/391018461) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GarbageCollection |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

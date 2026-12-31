@@ -2,9 +2,9 @@
   "id": "485397283",
   "url": "https://issues.chromium.org/issues/485397283",
   "title": "Out-of-Bounds Read in Biquad::Process on macOS",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "Mac"

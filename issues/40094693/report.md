@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094693](https://issues.chromium.org/issues/40094693) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Blink, Blink>JavaScript |
 | **Reporter** | de...@googlemail.com |
 | **Assignee** | km...@chromium.org |

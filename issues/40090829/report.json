@@ -2,9 +2,9 @@
   "id": "40090829",
   "url": "https://issues.chromium.org/issues/40090829",
   "title": "Security:  egl::Image::loadImageData - SwiftShader",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [
     "Windows"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064825](https://issues.chromium.org/issues/40064825) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P0 |
 | **Component** | Blink>WebGL, Internals |
 | **Reporter** | mi...@gmail.com |
 | **Assignee** | kb...@chromium.org |

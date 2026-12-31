@@ -2,9 +2,9 @@
   "id": "40063005",
   "url": "https://issues.chromium.org/issues/40063005",
   "title": "Security: Heap-use-after-free in ash::WizardController::HandleAccelerator",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Shell",
   "os_platforms": [
     "ChromeOS"

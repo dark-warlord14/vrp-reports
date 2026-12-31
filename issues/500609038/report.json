@@ -2,8 +2,8 @@
   "id": "500609038",
   "url": "https://issues.chromium.org/issues/500609038",
   "title": "heap-use-after-free in dawn::native::vulkan::BindGroupLayout::GetOrCreateSpecializedHandle",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Dawn",
   "os_platforms": [

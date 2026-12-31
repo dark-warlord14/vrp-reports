@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [504073872](https://issues.chromium.org/issues/504073872) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Workers |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

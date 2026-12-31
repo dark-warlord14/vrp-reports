@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083433](https://issues.chromium.org/issues/40083433) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Intended Behavior |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>HTML |
 | **Reporter** | dy...@gmail.com |
 | **Assignee** | ma...@chromium.org |

@@ -1,14 +1,14 @@
-# Chrome sandbox escape via libGLES_mali.so exploited in the wild
+# Wild vulnerability CVE-2025-6558 Bypass 
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492218546](https://issues.chromium.org/issues/492218546) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU |
-| **Platforms** | Android, Linux, ChromeOS |
-| **Reporter** | he...@google.com |
+| **Platforms** | Android |
+| **Reporter** | ha...@gmail.com |
 | **Assignee** | ge...@chromium.org |
 | **Created** | 2026-03-13 |
 | **Bounty** | $25,000.00 |

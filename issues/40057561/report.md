@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057561](https://issues.chromium.org/issues/40057561) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Loader, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation |
 | **Platforms** | Windows |
 | **Reporter** | nd...@protonmail.com |

@@ -2,8 +2,8 @@
   "id": "40948479",
   "url": "https://issues.chromium.org/issues/40948479",
   "title": "Security: Debug check failed: !can_be_invalid implies result.valid().",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

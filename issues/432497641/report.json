@@ -2,9 +2,9 @@
   "id": "432497641",
   "url": "https://issues.chromium.org/issues/432497641",
   "title": "Security: heap-use-after-free on aura::Window::CleanupGestureState",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input",
   "os_platforms": [
     "Windows"

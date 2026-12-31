@@ -2,8 +2,8 @@
   "id": "351327767",
   "url": "https://issues.chromium.org/issues/351327767",
   "title": "WebAssembly OOB memory access due to cached memory index confusion",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

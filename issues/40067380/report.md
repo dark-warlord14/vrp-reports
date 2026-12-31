@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067380](https://issues.chromium.org/issues/40067380) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | UI>Browser |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

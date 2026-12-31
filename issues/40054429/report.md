@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054429](https://issues.chromium.org/issues/40054429) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>Regexp, Blink>JavaScript>Runtime |
 | **Platforms** | Linux, Mac |
 | **Reporter** | p4...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40089219",
   "url": "https://issues.chromium.org/issues/40089219",
   "title": "SW can intercept potential-navigation-or-subresource request",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>FetchAPI, Blink>ServiceWorker",
   "os_platforms": [

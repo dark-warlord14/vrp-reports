@@ -2,8 +2,8 @@
   "id": "40075363",
   "url": "https://issues.chromium.org/issues/40075363",
   "title": "heap-buffer-overflow in ~SingleShotFrameHandler(imagecapture/image_capture_frame_grabber.cc)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ImageCapture, Blink>Scheduling",
   "os_platforms": [

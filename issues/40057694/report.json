@@ -2,9 +2,9 @@
   "id": "40057694",
   "url": "https://issues.chromium.org/issues/40057694",
   "title": "Security: Heap-use-after-free in AccessibilityUIMessageHandler::RequestWebContentsTree",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Accessibility",
   "os_platforms": [
     "Android",

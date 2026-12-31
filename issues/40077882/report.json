@@ -2,9 +2,9 @@
   "id": "40077882",
   "url": "https://issues.chromium.org/issues/40077882",
   "title": "Security: use-after-free Speech with changing of the page",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Speech, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

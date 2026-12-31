@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [488585488](https://issues.chromium.org/issues/488585488) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Network |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

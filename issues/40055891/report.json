@@ -2,9 +2,9 @@
   "id": "40055891",
   "url": "https://issues.chromium.org/issues/40055891",
   "title": "AddressSanitizer: heap-use-after-free scoped_blocking_call_internal.cc:208 in base::internal::IOJankMonitoringWindow::OnBlockingCallCompleted",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Core",
   "os_platforms": [
     "Windows"

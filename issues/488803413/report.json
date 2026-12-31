@@ -2,8 +2,8 @@
   "id": "488803413",
   "url": "https://issues.chromium.org/issues/488803413",
   "title": "Turboshaft saturated use-count misclassification causes Wasm compressed/tagged base mismatch SIGSEGV",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turboshaft",
   "os_platforms": [

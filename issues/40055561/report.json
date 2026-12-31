@@ -2,8 +2,8 @@
   "id": "40055561",
   "url": "https://issues.chromium.org/issues/40055561",
   "title": "missing the -0 case in VisitSpeculativeIntegerAdditiveOp",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

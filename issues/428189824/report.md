@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [428189824](https://issues.chromium.org/issues/428189824) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>PictureInPicture, Blink>Storage>FileSystem |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

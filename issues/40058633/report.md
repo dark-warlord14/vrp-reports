@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40058633](https://issues.chromium.org/issues/40058633) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>Portals, Blink>WindowDialog |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

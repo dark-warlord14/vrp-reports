@@ -2,8 +2,8 @@
   "id": "489369089",
   "url": "https://issues.chromium.org/issues/489369089",
   "title": "Integer truncation in ANGLE D3D11 VertexDataManager leads to heap OOB read from compromised renderer on Windows",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

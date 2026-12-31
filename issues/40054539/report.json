@@ -2,8 +2,8 @@
   "id": "40054539",
   "url": "https://issues.chromium.org/issues/40054539",
   "title": "Security: UaF in payments::SecurePaymentConfirmationAppFactory",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Payments",
   "os_platforms": [

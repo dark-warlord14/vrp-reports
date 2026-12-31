@@ -2,8 +2,8 @@
   "id": "487208468",
   "url": "https://issues.chromium.org/issues/487208468",
   "title": "Integer overflow in ANGLE TextureVk::reinitImageAsRenderable leads to heap buffer overflow in GPU process",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [

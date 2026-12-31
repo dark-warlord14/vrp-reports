@@ -2,8 +2,8 @@
   "id": "497880137",
   "url": "https://issues.chromium.org/issues/497880137",
   "title": "REFILE: Browser-Process UAF in FileSystemAccessChangeSource::DidInitialize (Reliability-Improved PoC)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [

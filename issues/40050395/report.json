@@ -2,8 +2,8 @@
   "id": "40050395",
   "url": "https://issues.chromium.org/issues/40050395",
   "title": "Security: Debug check failed: Smi::IsValid(value)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>GarbageCollection",
   "os_platforms": [

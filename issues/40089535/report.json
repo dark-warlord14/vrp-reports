@@ -2,8 +2,8 @@
   "id": "40089535",
   "url": "https://issues.chromium.org/issues/40089535",
   "title": "Security:V8:Type Confusion Leads To OOB Read Write",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

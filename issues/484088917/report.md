@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484088917](https://issues.chromium.org/issues/484088917) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebAudio |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

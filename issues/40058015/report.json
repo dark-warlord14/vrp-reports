@@ -2,8 +2,8 @@
   "id": "40058015",
   "url": "https://issues.chromium.org/issues/40058015",
   "title": "Security: webgl global-buffer-overflow in getIncompleteTexture",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE, Internals>GPU>Vulkan",
   "os_platforms": [

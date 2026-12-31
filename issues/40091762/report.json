@@ -2,9 +2,9 @@
   "id": "40091762",
   "url": "https://issues.chromium.org/issues/40091762",
   "title": "heap-use-after-free in ProfileCompare::operator()",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Incognito, UI>Browser>Profiles",
   "os_platforms": [
     "Linux"

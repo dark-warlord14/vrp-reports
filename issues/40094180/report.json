@@ -2,9 +2,9 @@
   "id": "40094180",
   "url": "https://issues.chromium.org/issues/40094180",
   "title": "Security: Malicious link opens multiple tabs via URI handler ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Core",
   "os_platforms": [
     "Windows"

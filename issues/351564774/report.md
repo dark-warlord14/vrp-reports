@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [351564774](https://issues.chromium.org/issues/351564774) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Mobile>Messages, UI>Browser>WebAppInstalls>Android |
 | **Platforms** | Android |
 | **Chrome Version** | 126.0.0.0 |

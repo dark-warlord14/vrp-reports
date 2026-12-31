@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40942152](https://issues.chromium.org/issues/40942152) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "505056913",
   "url": "https://issues.chromium.org/issues/505056913",
   "title": "WebGL indexed-draw validation truncation on ANGLE Metal allows out-of-bounds vertex fetches",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Mac"

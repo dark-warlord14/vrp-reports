@@ -1,16 +1,16 @@
-# Chromium crashes during xdg-desktop-portal screencast on Wayland KDE (Slack screen share)
+# Use-after-free in SharedScreenCastStreamPrivate::StartScreenCastStream on Wayland
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [499572780](https://issues.chromium.org/issues/499572780) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
 | **Priority** | P2 |
 | **Component** | Internals>Media>ScreenCapture |
 | **Platforms** | Linux, ChromeOS |
 | **Chrome Version** | 146.0.7680.177 (Official Build) Arch Linux (64-bit)  |
-| **Reporter** | bo...@gmail.com |
-| **Assignee** | gr...@gmail.com |
+| **Reporter** | ma...@wouterh.nl |
+| **Assignee** | jo...@google.com |
 | **Created** | 2026-04-05 |
 | **Bounty** | $4,000.00 |
 

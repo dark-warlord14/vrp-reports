@@ -2,8 +2,8 @@
   "id": "408093267",
   "url": "https://issues.chromium.org/issues/408093267",
   "title": "Chrome : WebGL DrawArrays Kernel Use-After-Free",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082225](https://issues.chromium.org/issues/40082225) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Skia>PDF |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | th...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "40060715",
   "url": "https://issues.chromium.org/issues/40060715",
   "title": "Security: Heap-use-after-free in FrameUserNoteChanges",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Creation",
   "os_platforms": [

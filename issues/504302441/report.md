@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [504302441](https://issues.chromium.org/issues/504302441) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | UI>Linux Toolkit Theming |
 | **Platforms** | Linux, ChromeOS |
-| **Reporter** | va...@hotmail.com |
+| **Reporter** | so...@gmail.com |
 | **Assignee** | th...@chromium.org |
 | **Created** | 2026-04-19 |
 | **Bounty** | $1,000.00 |

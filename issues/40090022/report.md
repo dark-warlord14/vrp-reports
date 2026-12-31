@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090022](https://issues.chromium.org/issues/40090022) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

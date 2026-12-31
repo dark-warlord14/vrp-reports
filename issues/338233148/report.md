@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [338233148](https://issues.chromium.org/issues/338233148) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Identity>FedCM |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

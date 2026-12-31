@@ -2,8 +2,8 @@
   "id": "498063923",
   "url": "https://issues.chromium.org/issues/498063923",
   "title": "TFLite castInt4ToFloat heap-buffer-overflow (OOB Write) via WebNN dequantizeLinear",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40072287",
   "url": "https://issues.chromium.org/issues/40072287",
   "title": "Security: Fatal error in ../../src/ast/ast.h, line 1477",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>Interpreter, Blink>JavaScript>Parser",
   "os_platforms": [
     "Linux"

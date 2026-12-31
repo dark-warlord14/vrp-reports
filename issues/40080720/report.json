@@ -2,8 +2,8 @@
   "id": "40080720",
   "url": "https://issues.chromium.org/issues/40080720",
   "title": "Heap-use-after-free in matroska_read_seek",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>FFmpeg",
   "os_platforms": [

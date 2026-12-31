@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058092](https://issues.chromium.org/issues/40058092) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

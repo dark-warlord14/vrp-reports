@@ -2,9 +2,9 @@
   "id": "40055446",
   "url": "https://issues.chromium.org/issues/40055446",
   "title": "Security: v8 SIGTRAP in optimized code",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Android",

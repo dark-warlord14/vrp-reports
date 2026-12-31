@@ -2,8 +2,8 @@
   "id": "40051176",
   "url": "https://issues.chromium.org/issues/40051176",
   "title": "heap use-after-free in CFDE_TextEditEngine::Insert",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

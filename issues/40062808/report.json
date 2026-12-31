@@ -2,8 +2,8 @@
   "id": "40062808",
   "url": "https://issues.chromium.org/issues/40062808",
   "title": "heap-buffer-overflow in aom_yv12_copy_v_c",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>Video",
   "os_platforms": [

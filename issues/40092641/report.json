@@ -2,9 +2,9 @@
   "id": "40092641",
   "url": "https://issues.chromium.org/issues/40092641",
   "title": "Security: pageCapture permission allows access to arbitrary local files and chrome:// pages",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Linux",

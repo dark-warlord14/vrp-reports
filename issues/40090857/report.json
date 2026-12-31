@@ -2,9 +2,9 @@
   "id": "40090857",
   "url": "https://issues.chromium.org/issues/40090857",
   "title": "Payment Request API permitted in CSP/iframe sandbox",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>FeaturePolicy, Blink>Payments, Blink>SecurityFeature>ContentSecurityPolicy, Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

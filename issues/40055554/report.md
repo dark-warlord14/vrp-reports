@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055554](https://issues.chromium.org/issues/40055554) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>ServiceWorker, Internals>Sandbox>SiteIsolation, Platform>Extensions, UI>Browser>Navigation, UI>Browser>WebUI |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

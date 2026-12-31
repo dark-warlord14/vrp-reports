@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052935](https://issues.chromium.org/issues/40052935) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40063055",
   "url": "https://issues.chromium.org/issues/40063055",
   "title": "UAF in permissions::PermissionRequest::request_type",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [

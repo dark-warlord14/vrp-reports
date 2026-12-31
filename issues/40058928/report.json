@@ -2,9 +2,9 @@
   "id": "40058928",
   "url": "https://issues.chromium.org/issues/40058928",
   "title": "uaf in  browser_switcher::`anonymous namespace'::OpenBrowserSwitchPage",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise>BrowserSwitcher",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "40078530",
   "url": "https://issues.chromium.org/issues/40078530",
   "title": "speech-dispatcher crashes with window.speechSynthesis() ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Speech",
   "os_platforms": [

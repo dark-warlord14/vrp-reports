@@ -2,9 +2,9 @@
   "id": "40095348",
   "url": "https://issues.chromium.org/issues/40095348",
   "title": "Security: Multiple vulnerabilities in chromeos-disk-firmware.sh",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "OS>Systems",
   "os_platforms": [
     "ChromeOS"

@@ -2,9 +2,9 @@
   "id": "477876507",
   "url": "https://issues.chromium.org/issues/477876507",
   "title": "TWA Origin Spoofing & UI Redressing via Intent Injection",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Services (Use Subcomponents)>Chromoting",
   "os_platforms": [
     "Android"

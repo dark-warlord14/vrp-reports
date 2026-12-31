@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094308](https://issues.chromium.org/issues/40094308) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>Intents |
 | **Platforms** | iOS |
 | **Reporter** | ch...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "466786677",
   "url": "https://issues.chromium.org/issues/466786677",
   "title": " v8 incorrect Integer Overflow Elimination leads to potential OOB R/W",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

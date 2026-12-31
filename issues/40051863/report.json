@@ -2,8 +2,8 @@
   "id": "40051863",
   "url": "https://issues.chromium.org/issues/40051863",
   "title": "UAF in base::SupportsUserData::SetUserData",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Payments",
   "os_platforms": [

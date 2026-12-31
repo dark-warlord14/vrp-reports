@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081917](https://issues.chromium.org/issues/40081917) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Loader, UI>Browser>Navigation |
 | **Reporter** | wa...@gmail.com |
 | **Assignee** | cr...@chromium.org |

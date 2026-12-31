@@ -2,9 +2,9 @@
   "id": "40095326",
   "url": "https://issues.chromium.org/issues/40095326",
   "title": "Site Isolation: Multiple restriction bypasses in register​Protocol​Handler",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>HTML>CustomHandlers, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

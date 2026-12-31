@@ -2,9 +2,9 @@
   "id": "40089466",
   "url": "https://issues.chromium.org/issues/40089466",
   "title": "Read cross-origin video using Canvas and Service Worker",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>SameOriginPolicy, Blink>ServiceWorker, Internals>Media>Network",
   "os_platforms": [
     "Android",

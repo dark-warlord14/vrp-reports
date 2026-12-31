@@ -2,9 +2,9 @@
   "id": "40091410",
   "url": "https://issues.chromium.org/issues/40091410",
   "title": "Security: SpeechSynthesisEvent exposes high-resolution timestamps",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Privacy",
   "os_platforms": [
     "Android",

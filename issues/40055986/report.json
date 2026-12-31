@@ -2,9 +2,9 @@
   "id": "40055986",
   "url": "https://issues.chromium.org/issues/40055986",
   "title": "Security: libxml CVE-2021-3541",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>XML",
   "os_platforms": [
     "Android",

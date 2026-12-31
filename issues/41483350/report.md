@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41483350](https://issues.chromium.org/issues/41483350) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Accessibility |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ti...@gmail.com |

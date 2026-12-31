@@ -2,9 +2,9 @@
   "id": "389970331",
   "url": "https://issues.chromium.org/issues/389970331",
   "title": "V8 Sandbox Bypass: StringToBigIntHelper stack-buffer-overflow",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

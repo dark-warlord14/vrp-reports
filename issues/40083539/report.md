@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083539](https://issues.chromium.org/issues/40083539) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Permissions, Internals>Plugins>Flash |
 | **Platforms** | Mac |
 | **Reporter** | an...@gmail.com |

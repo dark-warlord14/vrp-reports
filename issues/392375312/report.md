@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [392375312](https://issues.chromium.org/issues/392375312) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Media |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
 | **Chrome Version** | 133.0.6876.6  |

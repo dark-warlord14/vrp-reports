@@ -7,7 +7,12 @@
   "priority": "P3",
   "component": "Blink>Input>PointerLock, Blink>SecurityFeature>IFrameSandbox, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
-    "Mac"
+    "Android",
+    "Fuchsia",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [390590778](https://issues.chromium.org/issues/390590778) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls>Isolated |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | tk...@paloaltonetworks.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | gr...@google.com |
 | **Created** | 2025-01-18 |
 | **Bounty** | $4,000.00 |

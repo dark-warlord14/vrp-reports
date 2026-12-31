@@ -2,8 +2,8 @@
   "id": "40061592",
   "url": "https://issues.chromium.org/issues/40061592",
   "title": "Security: UAF in VideoCaptureDeviceWin",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>CameraCapture",
   "os_platforms": [

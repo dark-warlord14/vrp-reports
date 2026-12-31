@@ -2,15 +2,16 @@
   "id": "40056362",
   "url": "https://issues.chromium.org/issues/40056362",
   "title": "use after free content::FontAccessManagerImpl::DidChooseLocalFonts",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>Storage>FontAccess",
   "os_platforms": [
     "Fuchsia",
     "Linux",
     "Mac",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

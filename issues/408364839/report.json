@@ -2,8 +2,8 @@
   "id": "408364839",
   "url": "https://issues.chromium.org/issues/408364839",
   "title": " GPU process crash via WebGPU shader - stack-buffer-overflow in Mesa nir_extract_bits ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

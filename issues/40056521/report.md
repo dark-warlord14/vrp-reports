@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056521](https://issues.chromium.org/issues/40056521) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Messaging, Internals>Mojo>Bindings |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

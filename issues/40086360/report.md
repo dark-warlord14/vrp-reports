@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086360](https://issues.chromium.org/issues/40086360) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Permissions>Model, Platform>Extensions>API |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

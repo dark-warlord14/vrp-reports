@@ -2,9 +2,9 @@
   "id": "40052000",
   "url": "https://issues.chromium.org/issues/40052000",
   "title": "Security: Displaying a page action popup from the omnibox prevents an infobar from displaying",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Infobars",
   "os_platforms": [
     "Linux",

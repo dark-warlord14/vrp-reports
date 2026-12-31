@@ -2,9 +2,9 @@
   "id": "40813839",
   "url": "https://issues.chromium.org/issues/40813839",
   "title": "Browser crash when pasting multiple lines with Text Cursor Indicator enabled (Windows)",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P4",
+  "status": "Obsolete",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "UI>Accessibility>Compatibility",
   "os_platforms": [
     "Windows"

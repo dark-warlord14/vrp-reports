@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485397139](https://issues.chromium.org/issues/485397139) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>MediaStream |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

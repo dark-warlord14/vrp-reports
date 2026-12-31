@@ -2,8 +2,8 @@
   "id": "499606101",
   "url": "https://issues.chromium.org/issues/499606101",
   "title": "OOB Write in V8 TryMatchLoadStoreShift on Mac arm64 (OOB read on non-Mac arm64)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turboshaft",
   "os_platforms": [

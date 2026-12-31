@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052280](https://issues.chromium.org/issues/40052280) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>iOSWeb>PageLoad, UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | iOS |
 | **Reporter** | ra...@gmail.com |

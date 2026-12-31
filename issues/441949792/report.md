@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: Control flow hijack via Torque function type corruption
+# V8 Sandbox Bypass: Argument count inconsistency due to bound args double-fetch in Generate_PushBoundArguments
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [441949792](https://issues.chromium.org/issues/441949792) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
 | **Priority** | P2 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |
-| **Assignee** | ni...@chromium.org |
+| **Assignee** | is...@chromium.org |
 | **Created** | 2025-08-29 |
 | **Bounty** | $20,000.00 |
 

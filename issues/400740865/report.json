@@ -2,9 +2,9 @@
   "id": "400740865",
   "url": "https://issues.chromium.org/issues/400740865",
   "title": "Chrome's updater.exe is prone to privilege escalation through privileged file deletion",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Updater>Client",
   "os_platforms": [
     "Windows"

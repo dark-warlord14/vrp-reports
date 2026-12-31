@@ -2,9 +2,9 @@
   "id": "40056674",
   "url": "https://issues.chromium.org/issues/40056674",
   "title": "Security: Overlong iframe CSP attribute allows you to send near-arbitrary length headers to a server and induce server errors",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

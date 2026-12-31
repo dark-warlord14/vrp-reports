@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [359729268](https://issues.chromium.org/issues/359729268) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>Runtime |
 | **Platforms** | Linux |
 | **Reporter** | ki...@gmail.com |

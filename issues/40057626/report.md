@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057626](https://issues.chromium.org/issues/40057626) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>PerformanceAPIs>ResourceTiming, Blink>ServiceWorker, Internals>Media>Network |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

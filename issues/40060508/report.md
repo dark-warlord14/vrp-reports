@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060508](https://issues.chromium.org/issues/40060508) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation, UI>Browser>Navigation>BFCache |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "391666328",
   "url": "https://issues.chromium.org/issues/391666328",
   "title": "heap-use-after-free in content::RenderFrameHostImpl::ProcessBeforeUnloadCompleted in browser process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DefaultNavigationTransitions, UI>Browser>Navigation",
   "os_platforms": [

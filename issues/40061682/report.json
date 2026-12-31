@@ -2,8 +2,8 @@
   "id": "40061682",
   "url": "https://issues.chromium.org/issues/40061682",
   "title": "Security: UAF in content::RenderFrameDevToolsAgentHost::RenderProcessExited",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Headless",
   "os_platforms": [

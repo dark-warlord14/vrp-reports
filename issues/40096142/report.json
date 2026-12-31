@@ -2,8 +2,8 @@
   "id": "40096142",
   "url": "https://issues.chromium.org/issues/40096142",
   "title": "Security: OOB Access in V8 ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [

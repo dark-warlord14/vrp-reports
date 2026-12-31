@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082658](https://issues.chromium.org/issues/40082658) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
-| **Component** | Platform>Apps, Platform>Extensions |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | ro...@robwu.nl |

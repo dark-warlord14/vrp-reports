@@ -2,9 +2,9 @@
   "id": "40067213",
   "url": "https://issues.chromium.org/issues/40067213",
   "title": "Fullscreen Window is opened behind other windows",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen, UI>Browser>FullScreen",
   "os_platforms": [
     "Linux",

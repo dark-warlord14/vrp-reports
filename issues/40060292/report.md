@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060292](https://issues.chromium.org/issues/40060292) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Creation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | me...@gmail.com |

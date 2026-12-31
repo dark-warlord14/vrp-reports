@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064728](https://issues.chromium.org/issues/40064728) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Media |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

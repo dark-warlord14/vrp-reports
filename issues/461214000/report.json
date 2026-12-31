@@ -2,9 +2,9 @@
   "id": "461214000",
   "url": "https://issues.chromium.org/issues/461214000",
   "title": "Cross thread stack corruption caused by RTCVideoDecoderAdapter::InitializeSync ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Media",
   "os_platforms": [
     "Linux",

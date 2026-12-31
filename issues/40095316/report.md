@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095316](https://issues.chromium.org/issues/40095316) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>Portals |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

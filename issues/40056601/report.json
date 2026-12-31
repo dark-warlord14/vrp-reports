@@ -2,9 +2,9 @@
   "id": "40056601",
   "url": "https://issues.chromium.org/issues/40056601",
   "title": "Security: invalid parsing of HTML by tree_builder_simulator leading to mutation XSS",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>HTML>Parser",
   "os_platforms": [
     "Android",

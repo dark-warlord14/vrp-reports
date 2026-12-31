@@ -2,9 +2,9 @@
   "id": "492374380",
   "url": "https://issues.chromium.org/issues/492374380",
   "title": "[Linux] Cross-Thread Use-After-Free in FontLoader::openStream via Non-Owning MappedFontFile Cache",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Fonts",
   "os_platforms": [
     "Android",

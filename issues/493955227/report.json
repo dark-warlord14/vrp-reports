@@ -2,8 +2,8 @@
   "id": "493955227",
   "url": "https://issues.chromium.org/issues/493955227",
   "title": "Reentrant vector mutation during FrameSink invalidation causes heap use-after-free in Viz process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Services>Viz",
   "os_platforms": [

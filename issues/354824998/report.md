@@ -4,12 +4,12 @@
 |-------|-------|
 | **Issue ID** | [354824998](https://issues.chromium.org/issues/354824998) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Internals>Media |
 | **Platforms** | Windows |
 | **Reporter** | ki...@gmail.com |
-| **Assignee** | fr...@microsoft.com |
+| **Assignee** | fr...@gmail.com |
 | **Created** | 2024-07-23 |
 | **Bounty** | $2,000.00 |
 

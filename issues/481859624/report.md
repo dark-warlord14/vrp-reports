@@ -1,16 +1,16 @@
-# page crash after breakpoint and resume, and in other cases
+# Título sugerido: ESCALAMIENTO CRÍTICO: Re-sumisión por Eliminación de Registro VRP-CRITICAL-PEPPY-DSTN-477401-E5 ​Cuerpo del informe: ​"Se reporta la persistencia de una falla de Acceso Crítico y Sepa
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [481859624](https://issues.chromium.org/issues/481859624) |
-| **Status** | Assigned |
+| **Status** | Not Reproducible |
 | **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Priority** | P4 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 135.0.0.0 |
 | **CVE IDs** | CVE-2025-4050 |
-| **Reporter** | st...@gmail.com |
+| **Reporter** | os...@gmail.com |
 | **Assignee** | is...@chromium.org |
 | **Created** | 2026-02-05 |
 | **Bounty** | $2,000.00 |

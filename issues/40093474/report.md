@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093474](https://issues.chromium.org/issues/40093474) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Layout, Blink>SVG |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

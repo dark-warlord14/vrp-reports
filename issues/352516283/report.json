@@ -2,9 +2,9 @@
   "id": "352516283",
   "url": "https://issues.chromium.org/issues/352516283",
   "title": "Android Chrome Incognito Mode Leaving Alert Dialog Box Origin Confusion",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>Intents, UI>Browser>Navigation",
   "os_platforms": [
     "Android"

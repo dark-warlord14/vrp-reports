@@ -2,8 +2,8 @@
   "id": "417169470",
   "url": "https://issues.chromium.org/issues/417169470",
   "title": "V8 Turboshaft Late Load Elimination Aliasing bug leads to Memory Corruption",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

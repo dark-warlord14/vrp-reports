@@ -2,8 +2,8 @@
   "id": "40076797",
   "url": "https://issues.chromium.org/issues/40076797",
   "title": "Security: JavaScript injection into arbitrary web pages via Intent with JavaScript URI",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals",
   "os_platforms": [

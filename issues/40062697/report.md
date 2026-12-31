@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062697](https://issues.chromium.org/issues/40062697) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Media>Video |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

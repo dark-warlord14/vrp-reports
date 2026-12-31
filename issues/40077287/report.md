@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077287](https://issues.chromium.org/issues/40077287) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Internals |
 | **Platforms** | Linux, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41481877](https://issues.chromium.org/issues/41481877) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>Fundamentals>Security |
 | **Platforms** | iOS |
 | **CVE IDs** | CVE-2022-4185 |

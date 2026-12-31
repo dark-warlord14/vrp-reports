@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [348084786](https://issues.chromium.org/issues/348084786) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 126.0.0.0 |

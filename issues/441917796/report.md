@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [441917796](https://issues.chromium.org/issues/441917796) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>WebCodecs |
 | **Platforms** | Android, Linux, ChromeOS |
 | **Chrome Version** | 138.0.7204.100 |

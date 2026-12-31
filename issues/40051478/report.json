@@ -2,9 +2,9 @@
   "id": "40051478",
   "url": "https://issues.chromium.org/issues/40051478",
   "title": "Security: 'Copy As Curl' in the network panel of the devtools uses '--data' instead of '--data-raw', leading to arbitrary local file access",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Linux",

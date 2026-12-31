@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052878](https://issues.chromium.org/issues/40052878) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>Storage, Blink>Storage>FileAPI, Internals>Sandbox>SiteIsolation, Platform>Apps>BrowserTag, Platform>Extensions |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>Storage, Blink>Storage>FileAPI, Internals>Sandbox>SiteIsolation, Platform>Extensions, Platform>GuestView |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | de...@gmail.com |
 | **Assignee** | me...@chromium.org |

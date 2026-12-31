@@ -2,8 +2,8 @@
   "id": "40073848",
   "url": "https://issues.chromium.org/issues/40073848",
   "title": "ArrayBuffer OOR/W in glBufferData_Exec",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

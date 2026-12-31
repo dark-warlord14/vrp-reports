@@ -1,14 +1,14 @@
-# use-after-poison on address  thread T0
+# attempting free on address which was not malloc
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [475893566](https://issues.chromium.org/issues/475893566) |
-| **Status** | Assigned |
+| **Status** | Duplicate |
 | **Severity** | S4-Minimal |
-| **Priority** | P1 |
-| **Component** | Speed>Tracing |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | mu...@gmail.com |
+| **Priority** | P4 |
+| **Component** | Blink>JavaScript>GarbageCollection |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | sa...@gmail.com |
 | **Assignee** | et...@chromium.org |
 | **Created** | 2026-01-14 |
 | **Bounty** | $2,000.00 |

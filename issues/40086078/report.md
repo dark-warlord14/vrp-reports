@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086078](https://issues.chromium.org/issues/40086078) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Platform>Extensions, UI>Browser>WebUI |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | ro...@robwu.nl |

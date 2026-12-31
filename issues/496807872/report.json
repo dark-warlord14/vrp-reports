@@ -2,8 +2,8 @@
   "id": "496807872",
   "url": "https://issues.chromium.org/issues/496807872",
   "title": "V8: Signed Integer Overflow in Maglev ValueNode use_count_",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

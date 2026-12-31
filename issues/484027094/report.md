@@ -1,14 +1,14 @@
-# WebNN ScatterND integer overflow in TFLite bounds check allows for 512MB controlled heap OOB write
+# Heap out-of-bounds write in WebNN TFLite ScatterND via int32 overflow
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484027094](https://issues.chromium.org/issues/484027094) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>WebML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ci...@gmail.com |
+| **Reporter** | da...@gmail.com |
 | **Assignee** | ju...@intel.com |
 | **Created** | 2026-02-12 |
 | **Bounty** | $43,000.00 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065117](https://issues.chromium.org/issues/40065117) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>PictureInPicture |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | st...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40094866",
   "url": "https://issues.chromium.org/issues/40094866",
   "title": "Security: Mixed content state reset when navigating back",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>PageSecurityState",
   "os_platforms": [
     "Linux",

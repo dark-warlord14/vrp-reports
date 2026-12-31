@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40066346](https://issues.chromium.org/issues/40066346) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | fe...@gmail.com |

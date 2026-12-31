@@ -2,9 +2,9 @@
   "id": "40761656",
   "url": "https://issues.chromium.org/issues/40761656",
   "title": "Loading remotely hosted JavaScript files in V3",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Platform>Extensions",
   "os_platforms": [
     "Linux",

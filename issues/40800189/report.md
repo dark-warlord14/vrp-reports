@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40800189](https://issues.chromium.org/issues/40800189) |
-| **Status** | Assigned |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P1 |
 | **Component** | Blink>Canvas, Blink>JavaScript>API |
 | **Platforms** | Linux |
 | **Reporter** | m....@gmail.com |

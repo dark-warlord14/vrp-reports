@@ -2,8 +2,8 @@
   "id": "502030575",
   "url": "https://issues.chromium.org/issues/502030575",
   "title": "V8: Incorrect Address Computation in Int64LoweringReducer via IncreaseOffset element_scale Mishandling",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turboshaft, Blink>JavaScript>WebAssembly",
   "os_platforms": [

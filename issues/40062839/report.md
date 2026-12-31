@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062839](https://issues.chromium.org/issues/40062839) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>GarbageCollection, Blink>ViewTransitions |
 | **Platforms** | Linux, Mac, Windows |

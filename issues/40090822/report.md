@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090822](https://issues.chromium.org/issues/40090822) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P3 |
+| **Status** | Assigned |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>SameOriginPolicy, Internals>Core, Internals>Network, Privacy |
 | **Platforms** | Windows |
 | **Reporter** | 29...@gmail.com |

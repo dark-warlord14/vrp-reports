@@ -2,8 +2,8 @@
   "id": "40064282",
   "url": "https://issues.chromium.org/issues/40064282",
   "title": "Security:Debug check failed: HasBuiltinId() implies builtin_id() != Builtin::kCompileLazy.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [

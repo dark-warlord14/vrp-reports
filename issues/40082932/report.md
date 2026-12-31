@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082932](https://issues.chromium.org/issues/40082932) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink, UI>Browser>Navigation |
 | **CVE IDs** | CVE-2015-6782 |
 | **Reporter** | he...@gmail.com |

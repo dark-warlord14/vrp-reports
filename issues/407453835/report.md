@@ -1,14 +1,14 @@
-# Security: showSaveFilePicker allowing to save .lnk and .local files on windows!
+# [File System Access API] Previously Fixed Restriction on .local Files Not Enforced
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [407453835](https://issues.chromium.org/issues/407453835) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Intended Behavior |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>Storage>FileSystem |
-| **Platforms** | Linux, Mac, Windows |
-| **Reporter** | ma...@gmail.com |
+| **Platforms** | Windows |
+| **Reporter** | bi...@gmail.com |
 | **Assignee** | as...@chromium.org |
 | **Created** | 2025-03-31 |
 | **Bounty** | $1,000.00 |

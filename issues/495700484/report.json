@@ -2,9 +2,9 @@
   "id": "495700484",
   "url": "https://issues.chromium.org/issues/495700484",
   "title": "Security issue update: Heap-Buffer-Overflow in ResourceKey::Builder::finish via Canvas2D Dash Pattern Size Packing Truncation",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P0",
   "component": "Internals>Skia",
   "os_platforms": [
     "Android",

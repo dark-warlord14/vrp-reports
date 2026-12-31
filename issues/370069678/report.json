@@ -2,8 +2,8 @@
   "id": "370069678",
   "url": "https://issues.chromium.org/issues/370069678",
   "title": "Heap-use-after-free in · content::CacheStorageScheduler::CompleteOperationAndRunNext",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>CacheStorage",
   "os_platforms": [

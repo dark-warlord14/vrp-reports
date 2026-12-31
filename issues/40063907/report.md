@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063907](https://issues.chromium.org/issues/40063907) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Mobile>CustomTabs, UI>Browser>Permissions>Prompts |
 | **Platforms** | Android |
 | **Reporter** | le...@gmail.com |

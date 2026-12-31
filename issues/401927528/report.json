@@ -2,9 +2,9 @@
   "id": "401927528",
   "url": "https://issues.chromium.org/issues/401927528",
   "title": "DevTools Recorder Can Flip Internal Flags Without User Awareness",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Recorder",
   "os_platforms": [
     "Linux",

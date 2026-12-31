@@ -2,9 +2,9 @@
   "id": "389713719",
   "url": "https://issues.chromium.org/issues/389713719",
   "title": "V8 Sandbox Bypass: MemoryChunk metadata_pointer_table OOB write",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

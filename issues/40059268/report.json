@@ -2,9 +2,9 @@
   "id": "40059268",
   "url": "https://issues.chromium.org/issues/40059268",
   "title": "heap-buffer-overflow on ui_devtools::UIElement::ReorderChild",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Mac",

@@ -2,8 +2,8 @@
   "id": "40095672",
   "url": "https://issues.chromium.org/issues/40095672",
   "title": "Security: PDFium Bad cast in ToNode in cxfa_object.cpp",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

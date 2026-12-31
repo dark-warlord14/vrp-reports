@@ -2,9 +2,9 @@
   "id": "40095668",
   "url": "https://issues.chromium.org/issues/40095668",
   "title": "CSS injection in any website using Color Enhancer extension",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Accessibility",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40094073",
   "url": "https://issues.chromium.org/issues/40094073",
   "title": "mXSS: Potential XSS via noembed tags parsed by DOMParser APIs",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>HTML>Parser",
   "os_platforms": [
     "Windows"

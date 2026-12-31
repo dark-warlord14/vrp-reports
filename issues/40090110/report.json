@@ -2,9 +2,9 @@
   "id": "40090110",
   "url": "https://issues.chromium.org/issues/40090110",
   "title": "CSP bypass with blob URL",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

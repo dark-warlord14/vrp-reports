@@ -2,9 +2,9 @@
   "id": "341181414",
   "url": "https://issues.chromium.org/issues/341181414",
   "title": "Container-overflow in blink::QualifiedName::ToString",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>DOM, Blink>SecurityFeature>SanitizerAPI",
   "os_platforms": [
     "Linux"

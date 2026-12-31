@@ -1,14 +1,14 @@
-# Apply Local Network Access permission to workers
+# Service workers bypass PrivateNetworkAccess for localhost
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063868](https://issues.chromium.org/issues/40063868) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>DeprecatedPrivateNetworkAccess |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ct...@chromium.org |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | nd...@protonmail.com |
 | **Assignee** | ct...@chromium.org |
 | **Created** | 2023-04-02 |
 | **Bounty** | $1,000.00 |

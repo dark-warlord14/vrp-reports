@@ -2,9 +2,9 @@
   "id": "40058856",
   "url": "https://issues.chromium.org/issues/40058856",
   "title": "Security: heap-use-after-free in FileSystemAccessRegularFileDelegate::DoFlush",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>GarbageCollection, Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

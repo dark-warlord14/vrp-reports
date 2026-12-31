@@ -2,9 +2,9 @@
   "id": "40089401",
   "url": "https://issues.chromium.org/issues/40089401",
   "title": "SPAKE password-scalar not multiplied by 8",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

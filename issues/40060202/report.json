@@ -2,9 +2,9 @@
   "id": "40060202",
   "url": "https://issues.chromium.org/issues/40060202",
   "title": "Security: `chrome.downloads.onDeterminingFilename` can be used to bypass the fix for issue 1310461 and steal environment variables",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Windows"

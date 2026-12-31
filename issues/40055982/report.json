@@ -2,8 +2,8 @@
   "id": "40055982",
   "url": "https://issues.chromium.org/issues/40055982",
   "title": "Security: UAF in ServiceWorker with bfcache",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>ServiceWorker, UI>Browser>Navigation>BFCache",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40065403",
   "url": "https://issues.chromium.org/issues/40065403",
   "title": "Security: Tapjacking Android Chrome APK Warning",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android"

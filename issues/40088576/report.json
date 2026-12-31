@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40088576",
   "title": "heap-buffer-overflow in SkMatrix::setRSXform",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Internals>Plugins>PDF, Internals>Skia>PDF",
   "os_platforms": [
     "Linux"

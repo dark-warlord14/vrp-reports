@@ -2,9 +2,9 @@
   "id": "40079621",
   "url": "https://issues.chromium.org/issues/40079621",
   "title": "Security: CSP Sandbox bypass",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

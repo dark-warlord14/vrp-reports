@@ -2,9 +2,9 @@
   "id": "40077020",
   "url": "https://issues.chromium.org/issues/40077020",
   "title": "Security: out of bounds write with webgl and gl.DEPTH_COMPONENT",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P0",
   "component": "Blink, Blink>WebGL",
   "os_platforms": [
     "Linux"

@@ -2,8 +2,8 @@
   "id": "338254612",
   "url": "https://issues.chromium.org/issues/338254612",
   "title": "Security UI Spoofing on Android Chrome Due to Picture in Picture PIP Fullscreen ",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Media>UI, UI>Browser>FullScreen",
   "os_platforms": [

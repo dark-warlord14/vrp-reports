@@ -77,41 +77,43 @@
     }
   },
   "by_severity": {
-    "S3-Low": 4161,
-    "S4-Minimal": 546,
-    "Unknown": 71,
-    "S1-High": 9,
-    "S0-Critical": 1,
-    "S2-Medium": 1
+    "S1-High": 2421,
+    "S2-Medium": 1617,
+    "S3-Low": 506,
+    "S0-Critical": 130,
+    "S4-Minimal": 115
   },
   "by_status": {
-    "Assigned": 3716,
-    "Accepted": 767,
-    "New": 149,
-    "Fixed": 99,
-    "Verified": 57,
-    "Unknown": 1
+    "Fixed": 4128,
+    "Verified": 531,
+    "Duplicate": 64,
+    "Not Reproducible": 24,
+    "Obsolete": 17,
+    "Infeasible": 9,
+    "Intended Behavior": 9,
+    "Assigned": 6,
+    "New": 1
   },
   "by_component": {
-    "Blink": 2122,
-    "Internals": 1055,
-    "UI": 638,
-    "Unknown": 353,
-    "Platform": 277,
+    "Blink": 2129,
+    "Internals": 1051,
+    "UI": 643,
+    "Unknown": 348,
+    "Platform": 276,
     "Blink, Blink": 80,
-    "Mobile": 58,
-    "Dawn": 47,
+    "Mobile": 57,
+    "Dawn": 48,
     "Internals, Internals": 41,
-    "OS": 16,
-    "Enterprise": 12,
+    "OS": 15,
+    "Enterprise": 13,
     "Blink, Internals, Internals": 12,
     "Blink, Internals": 9,
     "PDFium": 8,
-    "Speed": 7,
     "Services (Use Subcomponents)": 6,
     "Privacy": 6,
     "Infra": 6,
     "UI, UI": 5,
+    "Speed": 4,
     "IO": 4
   },
   "bounty_histogram": [
@@ -147,37 +149,37 @@
   "top_bounties": [
     {
       "id": "503197487",
-      "title": "ipcz bug can allow renderer duplicate browser process handle to escape sandbox",
+      "title": "`mojo::core::BrokerHost::OnChannelError()` can be exploited to achieve Remote Code Execution",
       "bounty_amount": 250000.0,
-      "severity": "S3-Low",
+      "severity": "S4-Minimal",
       "year": 2026
     },
     {
       "id": "493747593",
       "title": "Qualcomm Wild exploited CVE-2025-27038 bypass",
       "bounty_amount": 250000.0,
-      "severity": "S4-Minimal",
+      "severity": "S0-Critical",
       "year": 2026
     },
     {
       "id": "481277120",
-      "title": "ipcz bug can allow renderer duplicate browser process handle to escape sandbox",
+      "title": "Potential ipcz_driver deserialization issue where renderer-controlled fields may be trusted without proper validation, leading to privilege boundary confusion and possible sandbox escape.",
       "bounty_amount": 250000.0,
-      "severity": "S3-Low",
+      "severity": "S4-Minimal",
       "year": 2026
     },
     {
       "id": "453094710",
       "title": "Out-of-bound read in the jmp table of ActiveMediaSessionController leads to sandbox escape.",
       "bounty_amount": 250000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2025
     },
     {
       "id": "412578726",
       "title": "ipcz bug can allow renderer duplicate browser process handle to escape sandbox",
       "bounty_amount": 250000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2025
     },
     {
@@ -189,7 +191,7 @@
     },
     {
       "id": "377803496",
-      "title": "MiraclePtr bypass due to PtrCount overflow",
+      "title": "MiraclePtr bypass by abusing ref_count double fetch",
       "bounty_amount": 100115.0,
       "severity": "S3-Low",
       "year": 2024
@@ -198,91 +200,91 @@
       "id": "340122160",
       "title": "MiraclePtr bypass due to PtrCount overflow",
       "bounty_amount": 100115.0,
-      "severity": "S3-Low",
+      "severity": "S2-Medium",
       "year": 2024
     },
     {
       "id": "446722008",
       "title": "heap-use-after-free in content::indexed_db::Database::connections_ when force_closing_ is true",
       "bounty_amount": 100000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2025
     },
     {
       "id": "40089045",
       "title": "Chrome OS exploit: WebAsm, Site Isolation, crosh, crash reporter, cryptohomed",
       "bounty_amount": 100000.0,
-      "severity": "S3-Low",
+      "severity": "S0-Critical",
       "year": 2017
     },
     {
       "id": "498904293",
       "title": "Arbitrary Memory Read and Write in ANGLE GL Backend via PBO Desync",
       "bounty_amount": 97000.0,
-      "severity": "S3-Low",
+      "severity": "S0-Critical",
       "year": 2026
     },
     {
       "id": "490170083",
       "title": "ANGLE BlitGL copySubTextureCPUReadback Controlled Heap Overflow via Unsynchronized PACK_ROW_LENGTH",
       "bounty_amount": 90000.0,
-      "severity": "S3-Low",
+      "severity": "S0-Critical",
       "year": 2026
     },
     {
       "id": "487338366",
       "title": "Use-after-free in CreateNewWindow via SINGLETON_TAB disposition leads to sandbox escape",
       "bounty_amount": 90000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2026
     },
     {
       "id": "485935305",
       "title": "Arbitrary Memory Read/Write via WebGLBuffer Created During Context Loss Combined with PBO Operations",
       "bounty_amount": 90000.0,
-      "severity": "S4-Minimal",
+      "severity": "S0-Critical",
       "year": 2026
     },
     {
       "id": "493256564",
       "title": "ANGLE Metal Stale mFormat Cache causes GPU OOB WRITE",
       "bounty_amount": 77000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2026
     },
     {
       "id": "40093479",
       "title": "Security: ChromeOS Persistent root Command Execution",
       "bounty_amount": 75000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2018
     },
     {
       "id": "491518608",
       "title": "Use-After-Free in Dawn Wire Server Uncaptured-Error Callback via Incomplete Device Unregistration Cleanup",
       "bounty_amount": 70000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2026
     },
     {
       "id": "433533359",
       "title": "Consumers of ReadableStream subject to data race with SharedArrayBuffer, leading to RCE + V8 Sandbox bypass",
       "bounty_amount": 70000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2025
     },
     {
       "id": "400086889",
       "title": "Arbitrary Wasm type confusion due to transient canonical index overflow",
       "bounty_amount": 62000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2025
     },
     {
       "id": "40076417",
       "title": "Security: Pwnium 2 TCMalloc profile bug",
       "bounty_amount": 60000.0,
-      "severity": "S3-Low",
+      "severity": "S1-High",
       "year": 2012
     }
   ]

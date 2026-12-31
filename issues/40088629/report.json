@@ -2,8 +2,8 @@
   "id": "40088629",
   "url": "https://issues.chromium.org/issues/40088629",
   "title": "Security: PDFium calls PartitionFree() on heap memory returned by opj_calloc()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40066280",
   "url": "https://issues.chromium.org/issues/40066280",
   "title": "Security: UAF in webrtc::SctpDataChannel::SetState",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>DataChannel",
   "os_platforms": [

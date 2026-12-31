@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513756452](https://issues.chromium.org/issues/513756452) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Bindings |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

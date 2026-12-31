@@ -2,9 +2,9 @@
   "id": "40092215",
   "url": "https://issues.chromium.org/issues/40092215",
   "title": "Chrome notification system permits to a domain to request permissions for each 3rd level domain with no restriction",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Permissions>Prompts, UI>Notifications",
   "os_platforms": [
     "Linux"

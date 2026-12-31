@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [388680893](https://issues.chromium.org/issues/388680893) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Internals>Permissions>PermissionElement |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sa...@gmail.com |

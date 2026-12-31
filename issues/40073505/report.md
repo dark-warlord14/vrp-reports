@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40073505](https://issues.chromium.org/issues/40073505) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
-| **Component** | Internals>Sandbox>SiteIsolation, Platform>Apps>BrowserTag |
+| **Component** | Internals>Sandbox>SiteIsolation, Platform>GuestView |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 18...@gmail.com |
 | **Assignee** | al...@chromium.org |

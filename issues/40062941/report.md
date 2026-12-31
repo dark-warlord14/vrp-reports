@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062941](https://issues.chromium.org/issues/40062941) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>WebShare |
 | **Platforms** | Windows |
 | **Reporter** | ha...@gmail.com |

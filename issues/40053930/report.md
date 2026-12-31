@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053930](https://issues.chromium.org/issues/40053930) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>StreamsAPI, Internals>Core |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

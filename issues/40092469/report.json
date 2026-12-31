@@ -2,9 +2,9 @@
   "id": "40092469",
   "url": "https://issues.chromium.org/issues/40092469",
   "title": "Security: Use-after-free in XFA_DataExporter_DealWithDataGroupNode",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

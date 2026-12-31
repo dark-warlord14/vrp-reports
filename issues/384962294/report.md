@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [384962294](https://issues.chromium.org/issues/384962294) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls>Desktop |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 132.0.6834.46 beta  |

@@ -2,9 +2,9 @@
   "id": "40058330",
   "url": "https://issues.chromium.org/issues/40058330",
   "title": "Security: UAF in FocusController::SetFocusedWindow",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "UI>Accessibility",
   "os_platforms": [
     "Linux",

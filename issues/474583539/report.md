@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474583539](https://issues.chromium.org/issues/474583539) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>TopChrome>TabStrip>SplitView |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 143.0.7499.193 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056896](https://issues.chromium.org/issues/40056896) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>Intents, UI>Browser>Mobile>CustomTabs |
 | **Platforms** | Android |
 | **Reporter** | as...@gmail.com |

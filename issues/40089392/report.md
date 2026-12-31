@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089392](https://issues.chromium.org/issues/40089392) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Network>QUIC |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

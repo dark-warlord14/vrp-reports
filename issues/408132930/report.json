@@ -2,8 +2,8 @@
   "id": "408132930",
   "url": "https://issues.chromium.org/issues/408132930",
   "title": "Security: heap-use-after-free in views::DesktopWindowTreeHostWin::~DesktopWindowTreeHostWin",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Aura",
   "os_platforms": [

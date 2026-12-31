@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [487117772](https://issues.chromium.org/issues/487117772) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>CSS |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

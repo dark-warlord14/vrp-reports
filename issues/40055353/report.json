@@ -2,9 +2,9 @@
   "id": "40055353",
   "url": "https://issues.chromium.org/issues/40055353",
   "title": "Security: Arbitrary file read when caching file using CallAsSelfAndImpersonate2",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

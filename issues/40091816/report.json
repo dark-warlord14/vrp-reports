@@ -2,8 +2,8 @@
   "id": "40091816",
   "url": "https://issues.chromium.org/issues/40091816",
   "title": "Security: URL bar spoofing with Full-screen mode",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [

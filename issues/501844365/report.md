@@ -1,14 +1,14 @@
-# V8 Sandbox Bypass: AAW/PC control via CallKnownJSFunction reduction for builtins
+# V8 Sandbox: Incomplete fix for bug 454927471 — missing IsEnabledAndNotJSTrampoline check on non-CPP builtin path in js-typed-lowering.cc
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [501844365](https://issues.chromium.org/issues/501844365) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>JavaScript>Sandbox |
+| **Status** | Not Reproducible |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | kr...@gmail.com |
+| **Reporter** | bb...@gmail.com |
 | **Assignee** | is...@chromium.org |
 | **Created** | 2026-04-12 |
 | **Bounty** | $22,000.00 |

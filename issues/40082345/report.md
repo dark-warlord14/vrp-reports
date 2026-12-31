@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082345](https://issues.chromium.org/issues/40082345) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Editing |
 | **CVE IDs** | CVE-2015-6784 |
 | **Reporter** | in...@gmail.com |

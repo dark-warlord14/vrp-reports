@@ -2,9 +2,9 @@
   "id": "40059501",
   "url": "https://issues.chromium.org/issues/40059501",
   "title": "Security: Chrome on Android Hide Fullscreen Notification Toast When Multiple Times Enter and Exit Fullscreen",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen",
   "os_platforms": [
     "Android"

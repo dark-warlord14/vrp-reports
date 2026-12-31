@@ -2,9 +2,9 @@
   "id": "40050667",
   "url": "https://issues.chromium.org/issues/40050667",
   "title": "use after poison in rtc_rtp_sender_impl.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [
     "Android",

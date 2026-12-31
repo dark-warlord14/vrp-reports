@@ -2,8 +2,8 @@
   "id": "40056819",
   "url": "https://issues.chromium.org/issues/40056819",
   "title": "Security: v8 CHECK Failed IsStruct_NonInline in Torgue Struct-Tq-Inl",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

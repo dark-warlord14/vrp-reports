@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [377321465](https://issues.chromium.org/issues/377321465) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Dawn>Tint |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | wg...@gmail.com |

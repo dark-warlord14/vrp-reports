@@ -2,9 +2,9 @@
   "id": "40089435",
   "url": "https://issues.chromium.org/issues/40089435",
   "title": "Security: SwiftShader sw::Renderer::taskLoop",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [
     "Windows"

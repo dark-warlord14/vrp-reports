@@ -2,8 +2,8 @@
   "id": "40061186",
   "url": "https://issues.chromium.org/issues/40061186",
   "title": "Security: use-after-poison interface_endpoint_client.cc:900 in mojo::InterfaceEndpointClient::HandleValidatedMessage",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

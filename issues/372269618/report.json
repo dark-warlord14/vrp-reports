@@ -2,8 +2,8 @@
   "id": "372269618",
   "url": "https://issues.chromium.org/issues/372269618",
   "title": "Type confusion due to DefaultReferenceValue() `undefined` default value for kNoExtern",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

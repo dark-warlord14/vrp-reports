@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: controlled OOB write to `Isolate` via RegExp source corruption during tier-up.
+# V8 sandbox escape: deoptimizer TranslatedValue uses DCHECK-only kind guards; corrupted TranslationArray causes type confusion → arbitrary object reference → sandbox escape
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [514120653](https://issues.chromium.org/issues/514120653) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>JavaScript>Regexp |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
+| **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 145.0.7632.46 |
-| **Reporter** | ma...@advert.com.au |
+| **Reporter** | ri...@gmail.com |
 | **Assignee** | jg...@chromium.org |
 | **Created** | 2026-05-18 |
 | **Bounty** | $20,000.00 |

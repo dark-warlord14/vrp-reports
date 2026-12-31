@@ -2,9 +2,9 @@
   "id": "452605803",
   "url": "https://issues.chromium.org/issues/452605803",
   "title": "V8 Sandbox Bypass: WasmCPT handle UAF by import dispatch table corruption (multiple variants of b/446113730)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

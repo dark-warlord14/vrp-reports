@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474670215](https://issues.chromium.org/issues/474670215) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools>Console |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | re...@gmail.com |

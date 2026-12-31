@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084768](https://issues.chromium.org/issues/40084768) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>HTML>Modules, Blink>Layout |
 | **Reporter** | cl...@gmail.com |

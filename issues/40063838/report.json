@@ -2,8 +2,8 @@
   "id": "40063838",
   "url": "https://issues.chromium.org/issues/40063838",
   "title": "Security:  Memory corruption due to accessing invalid context",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ServiceWorker",
   "os_platforms": [

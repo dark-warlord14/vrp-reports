@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495477995](https://issues.chromium.org/issues/495477995) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Media>Video |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

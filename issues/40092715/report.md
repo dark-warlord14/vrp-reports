@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092715](https://issues.chromium.org/issues/40092715) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals, UI>Browser>Navigation |
 | **Reporter** | jc...@gmail.com |
 | **Assignee** | cr...@chromium.org |

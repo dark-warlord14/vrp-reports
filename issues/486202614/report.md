@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486202614](https://issues.chromium.org/issues/486202614) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Blink>Editing>EditContext |
 | **Reporter** | je...@gmail.com |
 | **Assignee** | aj...@google.com |

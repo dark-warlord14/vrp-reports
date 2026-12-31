@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054169](https://issues.chromium.org/issues/40054169) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>Portals, Internals>Plugins>PDF, Platform>Apps>BrowserTag, UI>Browser>Navigation |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>Portals, Internals>Plugins>PDF, Platform>GuestView, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |
 | **Assignee** | mc...@chromium.org |

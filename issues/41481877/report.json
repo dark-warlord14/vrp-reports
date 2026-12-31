@@ -2,9 +2,9 @@
   "id": "41481877",
   "url": "https://issues.chromium.org/issues/41481877",
   "title": "Running JavaScript on file:// URI allowing to access information and access camera for iOS Chrome ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>Fundamentals>Security",
   "os_platforms": [
     "iOS"

@@ -2,9 +2,9 @@
   "id": "40058572",
   "url": "https://issues.chromium.org/issues/40058572",
   "title": "Security: redirect detection via Performance API",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>PerformanceAPIs>NavigationTiming, Blink>PerformanceAPIs>ServerTiming, Internals>Network",
   "os_platforms": [
     "Android",

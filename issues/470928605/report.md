@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [470928605](https://issues.chromium.org/issues/470928605) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Linux Toolkit Theming |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | va...@hotmail.com |

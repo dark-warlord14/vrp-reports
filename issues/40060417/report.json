@@ -2,9 +2,9 @@
   "id": "40060417",
   "url": "https://issues.chromium.org/issues/40060417",
   "title": "Security: UAF in UserNoteService",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Browser>Creation",
   "os_platforms": [
     "Linux",

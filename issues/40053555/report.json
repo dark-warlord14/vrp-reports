@@ -2,9 +2,9 @@
   "id": "40053555",
   "url": "https://issues.chromium.org/issues/40053555",
   "title": "Security: Chrome Browser Policy Bypass \"Allow invocation of file selection dialogs\"",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise",
   "os_platforms": [
     "Linux",

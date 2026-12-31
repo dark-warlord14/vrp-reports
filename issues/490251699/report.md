@@ -1,15 +1,15 @@
-# OOB Write in CalculateNPOTTwiddleSparsePageMap3D cause android chrome gpu crash
+# Integer overflow lead to oob write cause android chrome gpu crash
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490251699](https://issues.chromium.org/issues/490251699) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P2 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |
-| **Assignee** | ge...@google.com |
+| **Assignee** | sy...@chromium.org |
 | **Created** | 2026-03-06 |
 | **Bounty** | $32,000.00 |
 

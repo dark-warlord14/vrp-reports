@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40934491](https://issues.chromium.org/issues/40934491) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Profiles |
-| **Platforms** | Linux, Mac, Windows |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | no...@ssd-disclosure.com |
 | **Assignee** | dr...@chromium.org |
 | **Created** | 2023-10-01 |

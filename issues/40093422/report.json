@@ -2,8 +2,8 @@
   "id": "40093422",
   "url": "https://issues.chromium.org/issues/40093422",
   "title": "QUIC proxying breaks end-to-end encryption",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network, Internals>Network>QUIC",
   "os_platforms": [

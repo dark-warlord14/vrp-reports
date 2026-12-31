@@ -2,8 +2,8 @@
   "id": "446463984",
   "url": "https://issues.chromium.org/issues/446463984",
   "title": "Check failed: !WriteBarrier::IsRequired(heap_object, Tagged<Object>(value)).",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [

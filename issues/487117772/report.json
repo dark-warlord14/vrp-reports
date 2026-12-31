@@ -2,8 +2,8 @@
   "id": "487117772",
   "url": "https://issues.chromium.org/issues/487117772",
   "title": "UAF in blink::PendingInvalidations",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [

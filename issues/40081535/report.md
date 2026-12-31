@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081535](https://issues.chromium.org/issues/40081535) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>XML |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | sc...@chromium.org |

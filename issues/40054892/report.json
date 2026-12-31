@@ -2,9 +2,9 @@
   "id": "40054892",
   "url": "https://issues.chromium.org/issues/40054892",
   "title": "Heap-use-after-free in aura::WindowTreeHostPlatform::OnBoundsChanged",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P4",
+  "status": "Duplicate",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Internals>Aura",
   "os_platforms": [
     "Linux",

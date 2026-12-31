@@ -2,8 +2,8 @@
   "id": "40059651",
   "url": "https://issues.chromium.org/issues/40059651",
   "title": "AddressSanitizer: heap-use-after-free __memory/unique_ptr.h:312:28 in mojo::Connector::HandleError(b",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

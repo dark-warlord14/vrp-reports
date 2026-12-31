@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059860](https://issues.chromium.org/issues/40059860) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions, UI>Settings |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ol...@oliverdunk.com |

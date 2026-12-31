@@ -2,9 +2,9 @@
   "id": "335611025",
   "url": "https://issues.chromium.org/issues/335611025",
   "title": "Chrome on IOS ignores Content-Type header (and nosniff) when rendering XHTML content",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>iOSWeb",
   "os_platforms": [
     "iOS"

@@ -2,8 +2,8 @@
   "id": "40054260",
   "url": "https://issues.chromium.org/issues/40054260",
   "title": "Security: UAF in ContextMenu",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser",
   "os_platforms": [

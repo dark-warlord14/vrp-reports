@@ -2,9 +2,9 @@
   "id": "40062152",
   "url": "https://issues.chromium.org/issues/40062152",
   "title": "Insufficient fix for Cross-Origin (Partial) Status Code leak (XS-Leak)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Mac"

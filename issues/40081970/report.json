@@ -2,8 +2,8 @@
   "id": "40081970",
   "url": "https://issues.chromium.org/issues/40081970",
   "title": "EXTERNAL-REPORT: Windows kernel crash on invalid font",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals",
   "os_platforms": [

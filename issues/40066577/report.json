@@ -2,9 +2,9 @@
   "id": "40066577",
   "url": "https://issues.chromium.org/issues/40066577",
   "title": "Security: Libxslt arbitrary file reading using document() method and external entities.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [
     "Android",

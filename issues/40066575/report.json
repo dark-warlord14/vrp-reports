@@ -2,8 +2,8 @@
   "id": "40066575",
   "url": "https://issues.chromium.org/issues/40066575",
   "title": "Security: Heap-buffer-overflow in CompositorFrameSinkSupport::DidPresentCompositorFrame",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU, Internals>Services>Viz",
   "os_platforms": [

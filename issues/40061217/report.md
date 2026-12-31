@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061217](https://issues.chromium.org/issues/40061217) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Android |
 | **Reporter** | pr...@gmail.com |

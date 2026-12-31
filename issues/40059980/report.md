@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059980](https://issues.chromium.org/issues/40059980) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>IFrameSandbox |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ga...@portswigger.net |

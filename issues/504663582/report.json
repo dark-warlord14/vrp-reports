@@ -2,8 +2,8 @@
   "id": "504663582",
   "url": "https://issues.chromium.org/issues/504663582",
   "title": "V8 SBX Trap Fuzzing: Container Overflow in src/bigint/bigint.h:163:37",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

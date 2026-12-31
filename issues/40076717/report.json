@@ -2,9 +2,9 @@
   "id": "40076717",
   "url": "https://issues.chromium.org/issues/40076717",
   "title": "[LangFuzz] Crash at v8::internal::Deoptimizer::DoComputeOutputFrames with invalid read",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink, Blink>JavaScript",
   "os_platforms": [
     "Linux"

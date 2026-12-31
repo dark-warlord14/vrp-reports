@@ -2,8 +2,8 @@
   "id": "485784597",
   "url": "https://issues.chromium.org/issues/485784597",
   "title": "V8 Sandbox Bypass: V8 JSPI StackMemory use-after-free via EPT entry not invalidated on retirement",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

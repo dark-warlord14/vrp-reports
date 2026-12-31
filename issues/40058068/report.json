@@ -2,9 +2,9 @@
   "id": "40058068",
   "url": "https://issues.chromium.org/issues/40058068",
   "title": "Security: Bypass of Issue 1239709: Cross-Origin Response Leak If wildcard ACAO is sent",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>BackgroundFetch",
   "os_platforms": [
     "Android",

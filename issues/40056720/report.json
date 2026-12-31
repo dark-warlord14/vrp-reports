@@ -2,9 +2,9 @@
   "id": "40056720",
   "url": "https://issues.chromium.org/issues/40056720",
   "title": "Use-after-Free in AudioDebugRecordingsHandler::StartAudioDebugRecordings",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC, Platform>Extensions>API",
   "os_platforms": [
     "Linux",

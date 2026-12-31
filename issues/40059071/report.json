@@ -2,8 +2,8 @@
   "id": "40059071",
   "url": "https://issues.chromium.org/issues/40059071",
   "title": "File picker UI spoof",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Forms>File, UI>Browser>Navigation",
   "os_platforms": [

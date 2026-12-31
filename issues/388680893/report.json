@@ -2,9 +2,9 @@
   "id": "388680893",
   "url": "https://issues.chromium.org/issues/388680893",
   "title": "the autofill prompt obscured by permission prompt lead to spoof",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Permissions>PermissionElement",
   "os_platforms": [
     "Linux",

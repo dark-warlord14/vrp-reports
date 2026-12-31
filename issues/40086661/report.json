@@ -2,9 +2,9 @@
   "id": "40086661",
   "url": "https://issues.chromium.org/issues/40086661",
   "title": "Security: Cross-origin pixel reading and history sniffing via SVG filter timing attack",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SVG, Privacy",
   "os_platforms": [
     "Linux",

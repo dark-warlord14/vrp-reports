@@ -2,8 +2,8 @@
   "id": "40074918",
   "url": "https://issues.chromium.org/issues/40074918",
   "title": "Security: Bypass the Protection of input fields cache (Autofill) Similar to (1358647 ,1395164 ,1108181) with Different Vector",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Autofill",
   "os_platforms": [

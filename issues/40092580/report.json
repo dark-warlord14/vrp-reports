@@ -2,9 +2,9 @@
   "id": "40092580",
   "url": "https://issues.chromium.org/issues/40092580",
   "title": "Data URLs can be loaded on the top frame using iOS Mobile Chrome",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

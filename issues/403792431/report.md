@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [403792431](https://issues.chromium.org/issues/403792431) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>Media>PictureInPicture |
 | **Platforms** | Windows |
 | **Reporter** | sa...@gmail.com |

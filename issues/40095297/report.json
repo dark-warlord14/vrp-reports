@@ -2,9 +2,9 @@
   "id": "40095297",
   "url": "https://issues.chromium.org/issues/40095297",
   "title": "Chrome Content security Policy bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Mac"

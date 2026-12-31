@@ -2,9 +2,9 @@
   "id": "392818696",
   "url": "https://issues.chromium.org/issues/392818696",
   "title": "Bypass :// Characters in Download Security UI lead to Origin Spoofing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Fuchsia",

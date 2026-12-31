@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090857](https://issues.chromium.org/issues/40090857) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>FeaturePolicy, Blink>Payments, Blink>SecurityFeature>ContentSecurityPolicy, Blink>SecurityFeature>IFrameSandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | s....@gmail.com |

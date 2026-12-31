@@ -2,9 +2,9 @@
   "id": "380487911",
   "url": "https://issues.chromium.org/issues/380487911",
   "title": "Debug check failed: input_count <= std::numeric_limits<decltype(this->input_count)>::max() (65554 vs. 65535). in v8",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

@@ -1,15 +1,15 @@
-# Security: <select> data can cross browser line of death if input box is too large
+# Compromised renderer can spoof trusted browser UI via PopupWidgetHost
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [424995036](https://issues.chromium.org/issues/424995036) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
-| **Component** | Blink>Forms>Select, Blink>SecurityFeature |
-| **Platforms** | Windows |
-| **Reporter** | ha...@gmail.com |
-| **Assignee** | ja...@chromium.org |
+| **Component** | Blink>Forms |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Reporter** | fo...@gmail.com |
+| **Assignee** | ma...@chromium.org |
 | **Created** | 2025-06-14 |
 | **Bounty** | Confirmed (amount unknown) |
 

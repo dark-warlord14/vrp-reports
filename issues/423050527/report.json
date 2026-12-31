@@ -2,9 +2,9 @@
   "id": "423050527",
   "url": "https://issues.chromium.org/issues/423050527",
   "title": "Deoptimize: inconsistency in materialization can insert unexpected value to the interpreter stack frame",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

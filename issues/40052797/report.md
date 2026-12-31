@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052797](https://issues.chromium.org/issues/40052797) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>BackgroundFetch |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

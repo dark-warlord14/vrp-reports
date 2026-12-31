@@ -2,8 +2,8 @@
   "id": "406054655",
   "url": "https://issues.chromium.org/issues/406054655",
   "title": "Heap-buffer-overflow in SkPngCodecBase::createColorTable",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Images>Codecs, Internals>Skia",
   "os_platforms": [

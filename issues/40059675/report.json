@@ -2,8 +2,8 @@
   "id": "40059675",
   "url": "https://issues.chromium.org/issues/40059675",
   "title": "AddressSanitizer: heap-use-after-free location_bar\\permission_request_chip.cc:127 in PermissionReque",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Omnibox, UI>Browser>Permissions>Prompts",
   "os_platforms": [

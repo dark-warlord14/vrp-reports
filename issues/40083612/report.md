@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083612](https://issues.chromium.org/issues/40083612) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>XML |
 | **CVE IDs** | CVE-2016-1683 |
 | **Reporter** | ni...@gmail.com |

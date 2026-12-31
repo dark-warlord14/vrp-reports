@@ -2,8 +2,8 @@
   "id": "40084718",
   "url": "https://issues.chromium.org/issues/40084718",
   "title": "Security: UAF with namespace nodes in XPointer ranges",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [

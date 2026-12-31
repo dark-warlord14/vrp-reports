@@ -2,8 +2,8 @@
   "id": "40077287",
   "url": "https://issues.chromium.org/issues/40077287",
   "title": "Kernel stack info leak via the tkill and the tgkill syscalls",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S3-Low",
   "priority": "P3",
   "component": "Internals",
   "os_platforms": [

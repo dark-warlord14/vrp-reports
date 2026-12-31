@@ -2,9 +2,9 @@
   "id": "390743124",
   "url": "https://issues.chromium.org/issues/390743124",
   "title": "SIGSEGV in v8 regexp",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

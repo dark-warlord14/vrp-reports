@@ -2,9 +2,9 @@
   "id": "40093523",
   "url": "https://issues.chromium.org/issues/40093523",
   "title": "Security: Two autocomplete flaws together allow sites to invisibly read credit card numbers after a single keypress",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Android",

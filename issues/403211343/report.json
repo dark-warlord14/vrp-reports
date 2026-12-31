@@ -2,8 +2,8 @@
   "id": "403211343",
   "url": "https://issues.chromium.org/issues/403211343",
   "title": "Improper Error Handling in LateLoadElimination for String Map in Turboshaft Leads to RCE",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

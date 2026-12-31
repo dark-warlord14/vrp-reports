@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055949](https://issues.chromium.org/issues/40055949) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

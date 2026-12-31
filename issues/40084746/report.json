@@ -2,9 +2,9 @@
   "id": "40084746",
   "url": "https://issues.chromium.org/issues/40084746",
   "title": "Security: Heap-use-after-free in ScriptInjector",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

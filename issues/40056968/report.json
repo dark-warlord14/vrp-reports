@@ -2,12 +2,13 @@
   "id": "40056968",
   "url": "https://issues.chromium.org/issues/40056968",
   "title": "Heap-use-after-free in ui::SendDamagedRectsRecursive",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Compositing",
   "os_platforms": [
-    "Linux"
+    "Linux",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

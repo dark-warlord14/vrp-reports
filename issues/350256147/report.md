@@ -1,14 +1,14 @@
-# Fatal error in ../../src/heap/mark-compact.cc, line 3665
+# Debug check failed: !InReadOnlySpace(value). in v8
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [350256147](https://issues.chromium.org/issues/350256147) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>GarbageCollection |
-| **Platforms** | Linux |
-| **Reporter** | da...@gmail.com |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | ki...@gmail.com |
 | **Assignee** | ni...@chromium.org |
 | **Created** | 2024-07-01 |
 | **Bounty** | $7,000.00 |

@@ -2,9 +2,9 @@
   "id": "40055358",
   "url": "https://issues.chromium.org/issues/40055358",
   "title": "Security: Heap-use-after-free in TabDragController::EndDragImpl",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40065894",
   "url": "https://issues.chromium.org/issues/40065894",
   "title": "Security: Heap-use-after-free in ui::PropertyHandler::GetPropertyInternal",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Views, UI>Browser>Sharing",
   "os_platforms": [
     "ChromeOS"

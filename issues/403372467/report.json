@@ -2,9 +2,9 @@
   "id": "403372467",
   "url": "https://issues.chromium.org/issues/403372467",
   "title": "V8 Sandbox Bypass: OOB write in icu_74::CharString::append",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

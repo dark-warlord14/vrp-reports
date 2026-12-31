@@ -2,8 +2,8 @@
   "id": "40055233",
   "url": "https://issues.chromium.org/issues/40055233",
   "title": "Chromium illegally paints outside of iframe when using -webkit-box-reflect",
-  "status": "Accepted",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Compositing",
   "os_platforms": [

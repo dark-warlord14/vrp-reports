@@ -2,8 +2,8 @@
   "id": "40942439",
   "url": "https://issues.chromium.org/issues/40942439",
   "title": "use-after-poison in mojo::SimpleWatcher::OnHandleReady - image_bitmap_factories.cc Check failed: script_state->ContextIsValid(). ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection, Internals>Mojo",
   "os_platforms": [

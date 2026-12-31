@@ -2,9 +2,9 @@
   "id": "40091989",
   "url": "https://issues.chromium.org/issues/40091989",
   "title": "Security: Google Update for Windows allows arbitrary file creation when logs are enabled",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

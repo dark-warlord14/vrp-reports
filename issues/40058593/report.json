@@ -2,9 +2,9 @@
   "id": "40058593",
   "url": "https://issues.chromium.org/issues/40058593",
   "title": "CSP is bypassed for status code 100, 101, and 102 pages.",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "40052058",
   "url": "https://issues.chromium.org/issues/40052058",
   "title": "Security: ChromeOS root privilege escalation and persistence",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "OS>Systems",
   "os_platforms": [

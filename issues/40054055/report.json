@@ -2,8 +2,8 @@
   "id": "40054055",
   "url": "https://issues.chromium.org/issues/40054055",
   "title": "Security: Skia GPU bug",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

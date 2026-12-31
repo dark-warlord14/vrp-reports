@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080032](https://issues.chromium.org/issues/40080032) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink |
 | **Reporter** | bz...@mit.edu |
 | **Assignee** | mk...@chromium.org |

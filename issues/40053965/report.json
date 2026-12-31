@@ -2,9 +2,9 @@
   "id": "40053965",
   "url": "https://issues.chromium.org/issues/40053965",
   "title": "Security: Uninitialised memory read with BigInt right-shift",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

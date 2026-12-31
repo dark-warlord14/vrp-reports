@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40058436",
   "title": "Side-channel attack can deanonymize users (potential risk to journalists and activists) \"Targeted Deanonymization via the Cache Side Channel: Attacks and Defenses\"",
   "status": "Assigned",
-  "severity": "S1-High",
-  "priority": "P3",
+  "severity": "S3-Low",
+  "priority": "P1",
   "component": "Privacy>Fingerprinting",
   "os_platforms": [
     "Android",

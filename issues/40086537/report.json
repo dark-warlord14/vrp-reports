@@ -2,8 +2,8 @@
   "id": "40086537",
   "url": "https://issues.chromium.org/issues/40086537",
   "title": "Security: Heap buffer overflow in V8 ValueDeserializer::ReadJSArrayBuffer()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

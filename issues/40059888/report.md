@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059888](https://issues.chromium.org/issues/40059888) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Mobile>CustomTabs |
 | **Reporter** | ph...@gmail.com |
 | **Created** | 2022-06-07 |

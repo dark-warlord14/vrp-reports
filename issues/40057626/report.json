@@ -2,8 +2,8 @@
   "id": "40057626",
   "url": "https://issues.chromium.org/issues/40057626",
   "title": "Leaking size of cross-origin resources by using Range Requests, Service Workers, Fetch API, and the Cache API",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>PerformanceAPIs>ResourceTiming, Blink>ServiceWorker, Internals>Media>Network",
   "os_platforms": [

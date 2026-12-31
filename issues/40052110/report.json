@@ -2,9 +2,9 @@
   "id": "40052110",
   "url": "https://issues.chromium.org/issues/40052110",
   "title": "Security: javascript URI sandbox flags aren't propagated in a blank string case",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

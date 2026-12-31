@@ -2,9 +2,9 @@
   "id": "513289241",
   "url": "https://issues.chromium.org/issues/513289241",
   "title": "V8 type confusion in FulfillPromise via double settlement of chrome.runtime.getPackageDirectoryEntry() Promise",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [334120897](https://issues.chromium.org/issues/334120897) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Reporter** | ze...@gmail.com |
 | **Assignee** | jk...@chromium.org |

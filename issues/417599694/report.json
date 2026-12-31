@@ -2,8 +2,8 @@
   "id": "417599694",
   "url": "https://issues.chromium.org/issues/417599694",
   "title": "OOB read in skia::BGRAConvolve2D",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Skia",
   "os_platforms": [

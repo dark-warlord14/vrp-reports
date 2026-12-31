@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095277](https://issues.chromium.org/issues/40095277) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Network>SSL |
 | **Platforms** | Android, Fuchsia, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | ta...@computest.nl |

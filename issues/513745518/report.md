@@ -1,14 +1,14 @@
-# Leaking size of cross-origin resources via rangeless opaque responses using Service Workers and the Fetch API
+# Cross-Origin Resource Size Leak via Service Worker Manipulation
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513745518](https://issues.chromium.org/issues/513745518) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Infeasible |
+| **Severity** | S2-Medium |
+| **Priority** | P2 |
 | **Component** | Blink>Network>FetchAPI |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | he...@gmail.com |
+| **Reporter** | hu...@gmail.com |
 | **Assignee** | yy...@chromium.org |
 | **Created** | 2026-05-16 |
 | **Bounty** | $3,000.00 |

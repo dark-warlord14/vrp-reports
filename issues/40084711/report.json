@@ -2,8 +2,8 @@
   "id": "40084711",
   "url": "https://issues.chromium.org/issues/40084711",
   "title": "Use-after-poison in blink::PersistentBase<blink::WorkerWebSocketChannel::Bridge,",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection, Blink>Workers",
   "os_platforms": [

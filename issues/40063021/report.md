@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063021](https://issues.chromium.org/issues/40063021) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Forms>File, UI>Browser>Navigation |
 | **Platforms** | Android, Linux |
 | **Reporter** | st...@gmail.com |

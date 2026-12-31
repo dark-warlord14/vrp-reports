@@ -2,9 +2,9 @@
   "id": "40055618",
   "url": "https://issues.chromium.org/issues/40055618",
   "title": "Security: use-of-uninitialized-value in libavif when decode the crafted avif file",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40056583",
   "url": "https://issues.chromium.org/issues/40056583",
   "title": "Cross-site information leak - Leaking cross-origin redirect destination URI due to CORS (iOS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

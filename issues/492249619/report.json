@@ -2,8 +2,8 @@
   "id": "492249619",
   "url": "https://issues.chromium.org/issues/492249619",
   "title": "ANGLE Metal Shadow Buffer Stale Size causes GPU OOB WRITE",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

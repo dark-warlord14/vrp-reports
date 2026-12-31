@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094410](https://issues.chromium.org/issues/40094410) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads, UI>Browser>Navigation, UI>Browser>Permissions>Prompts |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | rs...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40064579",
   "url": "https://issues.chromium.org/issues/40064579",
   "title": "Security: Chrome iOS iframe SandBox Download",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

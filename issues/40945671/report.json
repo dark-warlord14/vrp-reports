@@ -2,8 +2,8 @@
   "id": "40945671",
   "url": "https://issues.chromium.org/issues/40945671",
   "title": "Security: SincResampler buffer UAF",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

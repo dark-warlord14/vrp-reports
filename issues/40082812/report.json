@@ -2,8 +2,8 @@
   "id": "40082812",
   "url": "https://issues.chromium.org/issues/40082812",
   "title": "Bad-cast to util from Document;JS_Define.h:165:13",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

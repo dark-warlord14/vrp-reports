@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [331123811](https://issues.chromium.org/issues/331123811) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>WebGPU, Internals>GPU>Dawn |
+| **Component** | Blink>WebGPU |
 | **Platforms** | Android, Windows |
 | **Reporter** | wg...@gmail.com |
 | **Assignee** | am...@google.com |

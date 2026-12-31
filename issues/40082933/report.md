@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082933](https://issues.chromium.org/issues/40082933) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>SSL, UI>Browser>Navigation |
 | **Platforms** | iOS |
 | **Reporter** | kr...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40074906",
   "url": "https://issues.chromium.org/issues/40074906",
   "title": "Security: No Origin For PresentAPI",
-  "status": "Verified",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
   "priority": "P4",
   "component": "Internals>Cast>UI",
   "os_platforms": [

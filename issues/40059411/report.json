@@ -2,8 +2,8 @@
   "id": "40059411",
   "url": "https://issues.chromium.org/issues/40059411",
   "title": "Security: webgl2 CompileShader Heap Corruption",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

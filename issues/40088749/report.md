@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088749](https://issues.chromium.org/issues/40088749) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions, UI>Browser>Downloads |
 | **Platforms** | Mac, Windows |
 | **Reporter** | be...@gmail.com |

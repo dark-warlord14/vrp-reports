@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063777](https://issues.chromium.org/issues/40063777) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>Input |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086999](https://issues.chromium.org/issues/40086999) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P3 |
+| **Status** | Assigned |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Internals>Network>DomainSecurityPolicy |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | a3...@gmail.com |

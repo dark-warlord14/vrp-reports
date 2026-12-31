@@ -2,9 +2,9 @@
   "id": "40050175",
   "url": "https://issues.chromium.org/issues/40050175",
   "title": "Security: URL bar spoofing on iOS ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

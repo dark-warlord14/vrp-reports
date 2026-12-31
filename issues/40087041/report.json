@@ -2,9 +2,9 @@
   "id": "40087041",
   "url": "https://issues.chromium.org/issues/40087041",
   "title": "Security: SEGV on unknown address 0x7f9b9b71c828 in (anonymous namespace)::PixelAccessor",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Android",

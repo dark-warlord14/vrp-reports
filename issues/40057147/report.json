@@ -2,9 +2,9 @@
   "id": "40057147",
   "url": "https://issues.chromium.org/issues/40057147",
   "title": "Security: Compromised renderer can set custom cursor up to 1024px over browser UI and other windows",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input",
   "os_platforms": [
     "Mac",

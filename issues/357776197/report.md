@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [357776197](https://issues.chromium.org/issues/357776197) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>ParcelTracking |
 | **Platforms** | iOS |
 | **Chrome Version** | 127.0.0.0 |

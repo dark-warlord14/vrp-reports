@@ -2,9 +2,9 @@
   "id": "479326680",
   "url": "https://issues.chromium.org/issues/479326680",
   "title": "Incorrect Origin Display in PWA Install Prompt When Using RTL Characters",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>WebAppInstalls",
   "os_platforms": [
     "Linux",

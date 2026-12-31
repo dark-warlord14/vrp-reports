@@ -2,9 +2,9 @@
   "id": "40086846",
   "url": "https://issues.chromium.org/issues/40086846",
   "title": "Corrupted memory use in blink::visualRectForDisplayItem",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Paint",
   "os_platforms": [
     "Windows"

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [519007689](https://issues.chromium.org/issues/519007689) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | PDFium |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

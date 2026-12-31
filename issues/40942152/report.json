@@ -2,8 +2,8 @@
   "id": "40942152",
   "url": "https://issues.chromium.org/issues/40942152",
   "title": "Security: Attacker Can Execute Arbitrary JavaScript Code in the Highly Privileged \"devtools://devtools\" Origin",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>DevTools",
   "os_platforms": [

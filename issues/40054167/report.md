@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054167](https://issues.chromium.org/issues/40054167) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Layout, Blink>MathML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

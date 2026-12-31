@@ -2,9 +2,9 @@
   "id": "366375482",
   "url": "https://issues.chromium.org/issues/366375482",
   "title": "Able to bypass URLBlocklist policy via custom_background_image",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Enterprise, UI>Browser>New Tab Page (use subcomponent)>Desktop",
   "os_platforms": [
     "Linux",

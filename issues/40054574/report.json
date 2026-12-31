@@ -2,9 +2,9 @@
   "id": "40054574",
   "url": "https://issues.chromium.org/issues/40054574",
   "title": "UI/URL Spoofing by putting the page into fullscreen when a user opens the emoji dialog",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WindowDialog, UI>Browser>FullScreen",
   "os_platforms": [
     "Linux",

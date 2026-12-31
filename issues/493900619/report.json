@@ -2,8 +2,8 @@
   "id": "493900619",
   "url": "https://issues.chromium.org/issues/493900619",
   "title": "Dawn: Heap Use-After-Free in AsyncTaskManager::RunTask via premature WaitableEvent nullification",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

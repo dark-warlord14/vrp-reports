@@ -2,8 +2,8 @@
   "id": "41481374",
   "url": "https://issues.chromium.org/issues/41481374",
   "title": "UAF in mojo::WaitSet::State::Context::OnNotification",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage, Internals>Mojo",
   "os_platforms": [

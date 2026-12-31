@@ -2,9 +2,9 @@
   "id": "40095628",
   "url": "https://issues.chromium.org/issues/40095628",
   "title": "Security: URL in Omnibox doesn't always match page content (repro 897641)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

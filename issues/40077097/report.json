@@ -2,9 +2,9 @@
   "id": "40077097",
   "url": "https://issues.chromium.org/issues/40077097",
   "title": "Security: H.264 scaling list parsing overflow",
-  "status": "New",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P0",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

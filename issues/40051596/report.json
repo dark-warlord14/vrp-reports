@@ -2,9 +2,9 @@
   "id": "40051596",
   "url": "https://issues.chromium.org/issues/40051596",
   "title": "Security: Possible to cause incorrect origin to be used when performing a same document navigation",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40094660",
   "url": "https://issues.chromium.org/issues/40094660",
   "title": "pdfium (XFA): oob read+write in CFDE_TextOut",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

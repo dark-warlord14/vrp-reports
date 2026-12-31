@@ -2,8 +2,8 @@
   "id": "41493674",
   "url": "https://issues.chromium.org/issues/41493674",
   "title": "Security: Debug check failed: start_instr <= end_instr . in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

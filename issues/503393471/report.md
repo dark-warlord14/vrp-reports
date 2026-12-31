@@ -1,15 +1,15 @@
-# Elevation of Privilege in GoogleUpdate with Windows
+# Local Privilege Escalation / Arbitrary File Deletion via Directory Junction Traversal in base::DeletePathRecursively
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503393471](https://issues.chromium.org/issues/503393471) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Infeasible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>Updater |
 | **Platforms** | Windows |
 | **CVE IDs** | CVE-2024-1694 |
-| **Reporter** | do...@pksecurity.io |
+| **Reporter** | sa...@gmail.com |
 | **Assignee** | ga...@chromium.org |
 | **Created** | 2026-04-16 |
 | **Bounty** | $5,000.00 |

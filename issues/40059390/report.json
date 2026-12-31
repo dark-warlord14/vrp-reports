@@ -2,8 +2,8 @@
   "id": "40059390",
   "url": "https://issues.chromium.org/issues/40059390",
   "title": "Security: heap-use-after-free in views::View::GetEffectiveViewTargeter",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Views",
   "os_platforms": [

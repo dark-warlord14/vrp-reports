@@ -2,9 +2,9 @@
   "id": "471580187",
   "url": "https://issues.chromium.org/issues/471580187",
   "title": "CSA_DCHECK failed: IsNotCleared(value)",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

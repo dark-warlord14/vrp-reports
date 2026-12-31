@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [407315793](https://issues.chromium.org/issues/407315793) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals>Services>GPU |
 | **Platforms** | Mac |
 | **Chrome Version** | 134.0.0.0 |

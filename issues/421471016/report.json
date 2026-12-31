@@ -2,8 +2,8 @@
   "id": "421471016",
   "url": "https://issues.chromium.org/issues/421471016",
   "title": "UAF in StackSampler",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Metrics>SamplingProfiler",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40051448",
   "url": "https://issues.chromium.org/issues/40051448",
   "title": "Extensions with no special privileges are allowed to navigate to devtools:// scheme pages.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

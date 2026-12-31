@@ -2,8 +2,8 @@
   "id": "491685406",
   "url": "https://issues.chromium.org/issues/491685406",
   "title": "Update Poc: Container-Overflow in `SurfaceAllocationGroup::OnFirstSurfaceActivation` due to reentrant mutation of `active_embedders_` in GPU process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Compositing",
   "os_platforms": [

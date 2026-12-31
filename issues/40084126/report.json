@@ -2,9 +2,9 @@
   "id": "40084126",
   "url": "https://issues.chromium.org/issues/40084126",
   "title": "Compiled regexps execute incorrectly on function source strings",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Language",
   "os_platforms": [
     "Windows"

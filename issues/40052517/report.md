@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052517](https://issues.chromium.org/issues/40052517) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Platform>Extensions>API |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

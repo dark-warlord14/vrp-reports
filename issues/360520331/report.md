@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [360520331](https://issues.chromium.org/issues/360520331) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Autofill>Payments |
 | **Platforms** | Android, iOS |
 | **Chrome Version** | 127.0.6533.103 |

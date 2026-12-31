@@ -2,9 +2,9 @@
   "id": "40093891",
   "url": "https://issues.chromium.org/issues/40093891",
   "title": "Framebusting protection bypass because a download redirected cross-origin gets processed as a main frame navigation",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "Android",

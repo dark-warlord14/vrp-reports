@@ -2,8 +2,8 @@
   "id": "494248550",
   "url": "https://issues.chromium.org/issues/494248550",
   "title": "ORT DML EP: heap-buffer-overflow in CreateCpuResource via int4/uint4 constants",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [

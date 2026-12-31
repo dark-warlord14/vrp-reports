@@ -2,8 +2,8 @@
   "id": "40057859",
   "url": "https://issues.chromium.org/issues/40057859",
   "title": "Security: UaF in AccessibilityUIMessageHandler::Callback",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Accessibility",
   "os_platforms": [

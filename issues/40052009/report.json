@@ -2,9 +2,9 @@
   "id": "40052009",
   "url": "https://issues.chromium.org/issues/40052009",
   "title": "Security: URL spoofing using 'very-long-hostname' URL in the Suggestion box",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "iOS"

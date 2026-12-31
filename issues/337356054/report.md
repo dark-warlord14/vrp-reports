@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [337356054](https://issues.chromium.org/issues/337356054) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>FileAPI, Blink>Storage>FileSystem |
 | **Platforms** | Windows |
 | **Chrome Version** | 125.0.0.0 |

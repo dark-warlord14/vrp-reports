@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052699](https://issues.chromium.org/issues/40052699) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage, Internals>Core, Privacy>Incognito |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

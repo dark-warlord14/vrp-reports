@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056362](https://issues.chromium.org/issues/40056362) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>Runtime, Blink>Storage>FontAccess |
-| **Platforms** | Fuchsia, Linux, Mac, Windows |
+| **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wx...@gmail.com |
 | **Assignee** | pw...@chromium.org |
 | **Created** | 2021-06-28 |

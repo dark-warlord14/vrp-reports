@@ -2,9 +2,9 @@
   "id": "40092145",
   "url": "https://issues.chromium.org/issues/40092145",
   "title": "Security: fullscreen UI spoof using pdf prompt",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>HTML>Dialog, UI>Browser>FullScreen",
   "os_platforms": [
     "Linux",

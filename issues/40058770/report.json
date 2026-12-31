@@ -2,9 +2,9 @@
   "id": "40058770",
   "url": "https://issues.chromium.org/issues/40058770",
   "title": "Security: leak user html content using Dangling Markup injection when http upgrade to https",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>HTML>Parser",
   "os_platforms": [
     "Android",

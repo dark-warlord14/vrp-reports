@@ -1,13 +1,14 @@
-# Implement an IR for ANGLE's translator
+# A crafted GLSL ES 3.0 shader triggers an AST transformation bug in ANGLE's shared compiler frontend that produces an internally inconsistent AST (dangling variable references).
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484756087](https://issues.chromium.org/issues/484756087) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P2 |
-| **Component** | Unknown |
-| **Reporter** | sy...@chromium.org |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Internals>GPU>ANGLE |
+| **Platforms** | Mac, Windows |
+| **Reporter** | ja...@gmail.com |
 | **Assignee** | sy...@chromium.org |
 | **Created** | 2026-02-15 |
 | **Bounty** | $2,000.00 |

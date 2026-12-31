@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40059038",
   "title": "Security: use after free in cups_printers_handler",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P3",
   "component": "Internals>Printing",
   "os_platforms": [
     "ChromeOS"

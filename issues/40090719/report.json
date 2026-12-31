@@ -2,9 +2,9 @@
   "id": "40090719",
   "url": "https://issues.chromium.org/issues/40090719",
   "title": "Security: SMB credentials leak through PDFium",
-  "status": "Accepted",
-  "severity": "S1-High",
-  "priority": "P3",
+  "status": "Assigned",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Windows"

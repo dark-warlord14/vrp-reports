@@ -2,8 +2,8 @@
   "id": "40095414",
   "url": "https://issues.chromium.org/issues/40095414",
   "title": "Security: heap-use-after-free in blink::NGBlockNode::SaveStaticOffsetForLegacy",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Layout",
   "os_platforms": [

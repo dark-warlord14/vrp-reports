@@ -2,9 +2,9 @@
   "id": "40090822",
   "url": "https://issues.chromium.org/issues/40090822",
   "title": "Security: Downloaded HTML can make requests over SMB, revealing Windows credential hashes",
-  "status": "Accepted",
-  "severity": "S1-High",
-  "priority": "P3",
+  "status": "Assigned",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>SameOriginPolicy, Internals>Core, Internals>Network, Privacy",
   "os_platforms": [
     "Windows"

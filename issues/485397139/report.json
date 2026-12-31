@@ -2,8 +2,8 @@
   "id": "485397139",
   "url": "https://issues.chromium.org/issues/485397139",
   "title": "Use-After-Free in WebAudioMediaStreamAudioSink Destructor via Data Race with OnSetFormat",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [

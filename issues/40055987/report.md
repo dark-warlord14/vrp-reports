@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055987](https://issues.chromium.org/issues/40055987) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>XML |
 | **Platforms** | Android, Linux, Mac, Windows |
 | **CVE IDs** | CVE-2013-0340 |

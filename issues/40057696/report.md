@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057696](https://issues.chromium.org/issues/40057696) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Privacy, UI>Browser>Passwords |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | ch...@gmail.com |

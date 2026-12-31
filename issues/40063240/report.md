@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063240](https://issues.chromium.org/issues/40063240) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P0 |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>WebGL, Internals, Internals>GPU |
 | **Platforms** | ChromeOS |
 | **Reporter** | mi...@gmail.com |

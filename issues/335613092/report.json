@@ -2,8 +2,8 @@
   "id": "335613092",
   "url": "https://issues.chromium.org/issues/335613092",
   "title": "heap-buffer-overflow in SpirvTransformerBase::copyInstruction",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE, Internals>GPU>SwiftShader",
   "os_platforms": [

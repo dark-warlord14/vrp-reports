@@ -2,9 +2,9 @@
   "id": "40095850",
   "url": "https://issues.chromium.org/issues/40095850",
   "title": "Overflow of the transform scale CSS property freezes/crashes the renderer allowing cross-origin content spoofing",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Compositing>Rasterization",
   "os_platforms": [
     "Linux",

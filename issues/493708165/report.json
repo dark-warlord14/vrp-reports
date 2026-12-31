@@ -2,8 +2,8 @@
   "id": "493708165",
   "url": "https://issues.chromium.org/issues/493708165",
   "title": "Missing output channel divisibility check in grouped convolution leads to heap OOB read in the GPU process via WebNN",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [

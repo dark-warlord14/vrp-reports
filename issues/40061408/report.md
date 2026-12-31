@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061408](https://issues.chromium.org/issues/40061408) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>WebTransport |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

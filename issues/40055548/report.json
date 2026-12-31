@@ -2,8 +2,8 @@
   "id": "40055548",
   "url": "https://issues.chromium.org/issues/40055548",
   "title": "use-after-poison in  blink::ImageDecoderExternal::OnMetadata",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [

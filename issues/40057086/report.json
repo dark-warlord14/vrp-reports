@@ -2,8 +2,8 @@
   "id": "40057086",
   "url": "https://issues.chromium.org/issues/40057086",
   "title": "Security:  Cross-Origin information leak or delete in ContentIndex",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ContentIndexing",
   "os_platforms": [

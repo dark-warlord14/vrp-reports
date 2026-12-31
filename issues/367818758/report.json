@@ -2,8 +2,8 @@
   "id": "367818758",
   "url": "https://issues.chromium.org/issues/367818758",
   "title": "invariant of cve-2024-7550",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly",
   "os_platforms": [

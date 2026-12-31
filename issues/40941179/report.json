@@ -2,8 +2,8 @@
   "id": "40941179",
   "url": "https://issues.chromium.org/issues/40941179",
   "title": "Security: UAF in FedCmAccountSelectionView::Show",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "491994185",
   "url": "https://issues.chromium.org/issues/491994185",
   "title": "Iterator Invalidation in LayoutSubtreeRootList During Container Query Interleaved Style Recalc Leads to Use-After-Free",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>CSS",
   "os_platforms": [
     "Android",

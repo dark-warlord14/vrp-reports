@@ -2,9 +2,9 @@
   "id": "40051897",
   "url": "https://issues.chromium.org/issues/40051897",
   "title": "Security: tel: URL scheme reference origin spoof on Android Chrome",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Loader, Mobile, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

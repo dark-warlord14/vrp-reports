@@ -2,8 +2,8 @@
   "id": "499717570",
   "url": "https://issues.chromium.org/issues/499717570",
   "title": "V8 Sandbox Bypass:TypedArray.prototype.set ElementsKind TOCTOU",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

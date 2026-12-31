@@ -2,8 +2,8 @@
   "id": "40054646",
   "url": "https://issues.chromium.org/issues/40054646",
   "title": "Heap-use-after-free in MessageLoop::AddToIncomingQueue",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals, Internals>Media, Internals>Media>Video",
   "os_platforms": [

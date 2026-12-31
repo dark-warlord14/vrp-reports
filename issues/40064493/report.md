@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064493](https://issues.chromium.org/issues/40064493) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>Input |
 | **Reporter** | 0x...@gmail.com |
 | **Assignee** | bo...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "40050707",
   "url": "https://issues.chromium.org/issues/40050707",
   "title": "2 Vulnerabilities in websql & sqlite (Tracking Bug)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>WebSQL, Internals>Storage",
   "os_platforms": [

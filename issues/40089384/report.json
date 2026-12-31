@@ -2,9 +2,9 @@
   "id": "40089384",
   "url": "https://issues.chromium.org/issues/40089384",
   "title": "Relative report-uri for CSP combined against wrong base",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

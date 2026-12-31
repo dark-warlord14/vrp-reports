@@ -2,9 +2,9 @@
   "id": "40062770",
   "url": "https://issues.chromium.org/issues/40062770",
   "title": "Security: SwiftShader binaries are included in the following Dockerfile by just pulling them from a bucket",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Infra",
   "os_platforms": [
     "Linux"

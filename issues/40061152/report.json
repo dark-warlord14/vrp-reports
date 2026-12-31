@@ -2,9 +2,9 @@
   "id": "40061152",
   "url": "https://issues.chromium.org/issues/40061152",
   "title": "Security: SameSite cookie bypass on Android by redirecting to to intent-picker",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>Cookies, Mobile>Intents",
   "os_platforms": [
     "Android"

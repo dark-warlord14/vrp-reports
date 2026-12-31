@@ -2,9 +2,9 @@
   "id": "40088404",
   "url": "https://issues.chromium.org/issues/40088404",
   "title": "alert() titles from apps leak to webpages in the same process",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux"

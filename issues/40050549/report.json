@@ -2,9 +2,9 @@
   "id": "40050549",
   "url": "https://issues.chromium.org/issues/40050549",
   "title": "Security: heap-use-after-free in content::SpeechRecognizerImpl::Abort",
-  "status": "New",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>Speech",
   "os_platforms": [
     "Android",

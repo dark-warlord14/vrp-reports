@@ -2,8 +2,8 @@
   "id": "40059582",
   "url": "https://issues.chromium.org/issues/40059582",
   "title": "Security: UAF in UserEducationInternalsPageHandlerImpl::GetFeaturePromos",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>UserEducation",
   "os_platforms": [

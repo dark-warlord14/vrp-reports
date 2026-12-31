@@ -2,8 +2,8 @@
   "id": "493534950",
   "url": "https://issues.chromium.org/issues/493534950",
   "title": "Maglev: unsound node replacement when inlining can lead to exploitable write barrier omission",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

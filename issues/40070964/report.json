@@ -2,9 +2,9 @@
   "id": "40070964",
   "url": "https://issues.chromium.org/issues/40070964",
   "title": "Security: https://bugs.chromium.org/p/chromium/issues/detail?id=1259694 can be reproduced",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Contacts",
   "os_platforms": [
     "Android"

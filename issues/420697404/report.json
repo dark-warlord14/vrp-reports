@@ -2,9 +2,9 @@
   "id": "420697404",
   "url": "https://issues.chromium.org/issues/420697404",
   "title": "Debug check failed: escapes >= 0 (-2005397586 vs. 0)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

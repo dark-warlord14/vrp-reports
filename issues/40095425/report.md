@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095425](https://issues.chromium.org/issues/40095425) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Canvas, Blink>Paint, Blink>WebGL, Internals>GPU |
 | **Platforms** | Linux |

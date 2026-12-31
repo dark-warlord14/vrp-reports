@@ -2,13 +2,14 @@
   "id": "40055998",
   "url": "https://issues.chromium.org/issues/40055998",
   "title": "AddressSanitizer: use-after-poison frame_or_worker_scheduler.cc:88 in blink::FrameOrWorkerScheduler::NotifyLifecycleObservers",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Scheduling, Internals>Core, Internals>Skia",
   "os_platforms": [
     "Linux",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

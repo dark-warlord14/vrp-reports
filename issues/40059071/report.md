@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059071](https://issues.chromium.org/issues/40059071) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Forms>File, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows |

@@ -2,8 +2,8 @@
   "id": "40057453",
   "url": "https://issues.chromium.org/issues/40057453",
   "title": "Security: Chrome 94 does not correctly set Integrity level of all processes to Untrusted",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095913](https://issues.chromium.org/issues/40095913) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>Audio, UI>Browser>Downloads |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

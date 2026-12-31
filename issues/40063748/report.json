@@ -2,8 +2,8 @@
   "id": "40063748",
   "url": "https://issues.chromium.org/issues/40063748",
   "title": "UAF in content::NavigationState::RunCommitSameDocumentNavigationCallback",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [

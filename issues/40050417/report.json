@@ -2,9 +2,9 @@
   "id": "40050417",
   "url": "https://issues.chromium.org/issues/40050417",
   "title": "Security: expose stored (in cache) cross-site response's size",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Storage>CacheStorage, Blink>Storage>Quota",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "40057806",
   "url": "https://issues.chromium.org/issues/40057806",
   "title": "Security: container-overflow in ExtensionsToolbarContainer::SetExtensionIconVisibility",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [

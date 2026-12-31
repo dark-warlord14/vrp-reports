@@ -2,9 +2,9 @@
   "id": "40089258",
   "url": "https://issues.chromium.org/issues/40089258",
   "title": "iframe sandbox bypass with SW openWindow()",
-  "status": "Accepted",
-  "severity": "S1-High",
-  "priority": "P3",
+  "status": "Assigned",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Blink>ServiceWorker",
   "os_platforms": [
     "Mac"

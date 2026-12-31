@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090019](https://issues.chromium.org/issues/40090019) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Input>PointerLock, UI>Browser>FullScreen |
 | **Platforms** | Linux |
 | **Reporter** | ma...@gmail.com |

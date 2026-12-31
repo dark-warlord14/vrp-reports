@@ -2,9 +2,9 @@
   "id": "40061783",
   "url": "https://issues.chromium.org/issues/40061783",
   "title": "Security: Permissions Prompt UI spoof through a custom CSS cursor",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Fuchsia",

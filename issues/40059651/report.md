@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059651](https://issues.chromium.org/issues/40059651) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>Storage>IndexedDB |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

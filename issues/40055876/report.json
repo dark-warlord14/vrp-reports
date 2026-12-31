@@ -2,8 +2,8 @@
   "id": "40055876",
   "url": "https://issues.chromium.org/issues/40055876",
   "title": "http authentication spoof on chrome iOS ",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Network>Auth, UI>Browser>Navigation",
   "os_platforms": [

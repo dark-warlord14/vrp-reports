@@ -2,9 +2,9 @@
   "id": "356658477",
   "url": "https://issues.chromium.org/issues/356658477",
   "title": "Android Chrome External Navigation Bubble Tapjacking",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>Intents",
   "os_platforms": [
     "Android"

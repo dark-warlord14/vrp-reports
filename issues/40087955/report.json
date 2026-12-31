@@ -2,8 +2,8 @@
   "id": "40087955",
   "url": "https://issues.chromium.org/issues/40087955",
   "title": "Security: IndexedDB OpenCursor UaF",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

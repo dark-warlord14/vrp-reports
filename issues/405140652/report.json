@@ -2,8 +2,8 @@
   "id": "405140652",
   "url": "https://issues.chromium.org/issues/405140652",
   "title": "UAF when accessing member variable after destruction of throttle (SubframeHistoryNavigationThrottle)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals",
   "os_platforms": [

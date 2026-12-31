@@ -2,8 +2,8 @@
   "id": "40060156",
   "url": "https://issues.chromium.org/issues/40060156",
   "title": "Security: UAF in CloseBubbleOnTabActivationHelper::~CloseBubbleOnTabActivationHelper",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Views, UI>Browser>WebUI",
   "os_platforms": [

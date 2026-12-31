@@ -2,8 +2,8 @@
   "id": "40050595",
   "url": "https://issues.chromium.org/issues/40050595",
   "title": "Security: Roll expat to patch CVE-2019-18197, CVE-2019-13117, CVE-2019-13118",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [

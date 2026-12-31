@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067530](https://issues.chromium.org/issues/40067530) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | m-...@github.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | ve...@chromium.org |
 | **Created** | 2023-07-17 |
 | **Bounty** | $21,000.00 |

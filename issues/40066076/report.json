@@ -2,8 +2,8 @@
   "id": "40066076",
   "url": "https://issues.chromium.org/issues/40066076",
   "title": "Security: [ANGLE] opengl : Out-of-bounds memory can be accessed using offsets in vertexAttribPointer",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

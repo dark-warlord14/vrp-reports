@@ -2,8 +2,8 @@
   "id": "40091079",
   "url": "https://issues.chromium.org/issues/40091079",
   "title": "Security: In-memory Cache UaF 2",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>Cache",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40059077",
   "url": "https://issues.chromium.org/issues/40059077",
   "title": "AddressSanitizer: use-after-poison in blink::WebrtcVideoPerfReporter::InitializeOnTaskRunner webrtc_video_perf_reporter.cc:36",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>Perf",
   "os_platforms": [

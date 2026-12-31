@@ -1,15 +1,15 @@
-# ipcz bug can allow renderer duplicate browser process handle to escape sandbox
+# `mojo::core::BrokerHost::OnChannelError()` can be exploited to achieve Remote Code Execution
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503197487](https://issues.chromium.org/issues/503197487) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Infeasible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>Mojo>Core |
-| **Platforms** | Windows |
-| **Chrome Version** | 135.0.0.0 |
-| **Reporter** | ha...@gmail.com |
+| **Platforms** | Linux, ChromeOS |
+| **Chrome Version** | 149.0.7794.1 |
+| **Reporter** | mu...@gmail.com |
 | **Assignee** | aj...@chromium.org |
 | **Created** | 2026-04-16 |
 | **Bounty** | $250,000.00 |

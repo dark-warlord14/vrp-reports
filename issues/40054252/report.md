@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054252](https://issues.chromium.org/issues/40054252) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Storage |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

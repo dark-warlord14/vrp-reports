@@ -1,16 +1,16 @@
-# page crash after breakpoint and resume, and in other cases
+# [VRP-CRITICAL-477401-E5] Security: V8 Sandbox Break via Structural Blindness in debug-scopes.cc & BigQuery PCI DSS Impact
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [561655175](https://issues.chromium.org/issues/561655175) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Infeasible |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
-| **Component** | Platform>DevTools |
+| **Component** | Security (Use Subcomponents) |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 135.0.0.0 |
 | **CVE IDs** | CVE-2025-4050 |
-| **Reporter** | st...@gmail.com |
+| **Reporter** | ry...@gmail.com |
 | **Assignee** | is...@chromium.org |
 | **Created** | 2026-09-15 |
 | **Bounty** | $2,000.00 |

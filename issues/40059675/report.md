@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059675](https://issues.chromium.org/issues/40059675) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox, UI>Browser>Permissions>Prompts |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

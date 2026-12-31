@@ -2,8 +2,8 @@
   "id": "452209495",
   "url": "https://issues.chromium.org/issues/452209495",
   "title": "truncated long domain on Digital Credentials API prompt lead to spoof",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Payments",
   "os_platforms": [

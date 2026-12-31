@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [342456991](https://issues.chromium.org/issues/342456991) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | m-...@github.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | le...@chromium.org |
 | **Created** | 2024-05-24 |
 | **Bounty** | $25,000.00 |

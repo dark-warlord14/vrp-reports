@@ -2,9 +2,9 @@
   "id": "40059871",
   "url": "https://issues.chromium.org/issues/40059871",
   "title": "Security: heap-buffer-overflow in chrome_pdf::PDFiumEngine::GetNamedDestination",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

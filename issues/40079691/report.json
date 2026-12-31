@@ -2,9 +2,9 @@
   "id": "40079691",
   "url": "https://issues.chromium.org/issues/40079691",
   "title": "Security: JavaScript can detect visited links via CSS nested <a><button> + getClientRects height (OSX)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CSS, Privacy",
   "os_platforms": [
     "Mac"

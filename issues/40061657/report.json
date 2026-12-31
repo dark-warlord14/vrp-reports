@@ -2,9 +2,9 @@
   "id": "40061657",
   "url": "https://issues.chromium.org/issues/40061657",
   "title": "Security: Chrome on Android Keyboard Able to Overlap Fullscreen Notification Toast",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen, UI>Browser>FullScreen",
   "os_platforms": [
     "Android"

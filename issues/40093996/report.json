@@ -2,9 +2,9 @@
   "id": "40093996",
   "url": "https://issues.chromium.org/issues/40093996",
   "title": "Security: CORS policy not applied for bitmap canvases loaded without CORS support",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Canvas, Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Mac"

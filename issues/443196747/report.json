@@ -2,8 +2,8 @@
   "id": "443196747",
   "url": "https://issues.chromium.org/issues/443196747",
   "title": "out of bound  in function ECPublicKeyFromBytes",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Services (Use Subcomponents)>Sync",
   "os_platforms": [

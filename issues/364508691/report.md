@@ -1,15 +1,15 @@
-# Security: `Android` Top-level redirect from cross-origin iframe by setting `Content-Security-Policy: sandbox allow-top-navigation` Bypass of Issue 1251790
+# Android TapJacking Bypass Redirect and Popup Blocked
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [364508691](https://issues.chromium.org/issues/364508691) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
 | **Priority** | P2 |
 | **Component** | UI>Browser>PopupBlocker |
 | **Platforms** | Android |
-| **Reporter** | el...@gmail.com |
-| **Assignee** | lb...@google.com |
+| **Reporter** | fe...@gmail.com |
+| **Assignee** | la...@google.com |
 | **Created** | 2024-09-04 |
 | **Bounty** | $3,000.00 |
 

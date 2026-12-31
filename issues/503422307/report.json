@@ -1,11 +1,11 @@
 {
   "id": "503422307",
   "url": "https://issues.chromium.org/issues/503422307",
-  "title": "V8 sandbox bypass: reuse `protected_uses` of `WasmDispatchTable` after grow",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P2",
-  "component": "Blink>JavaScript>Sandbox, Blink>JavaScript>WebAssembly",
+  "title": "V8 sandbox bypass: reuse unpublished WasmDispatchTable lead to reproduce of 483220222",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
+  "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",
     "Fuchsia",

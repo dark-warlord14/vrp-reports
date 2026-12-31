@@ -2,9 +2,9 @@
   "id": "40087358",
   "url": "https://issues.chromium.org/issues/40087358",
   "title": "Heap-use-after-free in blink::EventHandler::SelectAutoCursor",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input, Internals>Input",
   "os_platforms": [
     "Android",

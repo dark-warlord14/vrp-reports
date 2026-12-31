@@ -2,9 +2,9 @@
   "id": "40090538",
   "url": "https://issues.chromium.org/issues/40090538",
   "title": "Security: Referrer leak + CSS injection at home page of remote debugging server = RCE",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",

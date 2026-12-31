@@ -3,13 +3,13 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [424468754](https://issues.chromium.org/issues/424468754) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Intended Behavior |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | se...@gmail.com |
-| **Assignee** | ol...@chromium.org |
+| **Reporter** | li...@gmail.com |
+| **Assignee** | cl...@chromium.org |
 | **Created** | 2025-06-12 |
 | **Bounty** | $20,000.00 |
 

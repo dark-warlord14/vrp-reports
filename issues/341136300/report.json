@@ -2,8 +2,8 @@
   "id": "341136300",
   "url": "https://issues.chromium.org/issues/341136300",
   "title": "Extensions can run JS on any priveledged origin by using chrome.devtools.inspectedWindow.reload and crashing the page",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [

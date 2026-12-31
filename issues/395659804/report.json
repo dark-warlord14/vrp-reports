@@ -2,9 +2,9 @@
   "id": "395659804",
   "url": "https://issues.chromium.org/issues/395659804",
   "title": "V8 Sandbox Bypass: Arbitrary code execution via OSR DeoptimizationData confusion",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

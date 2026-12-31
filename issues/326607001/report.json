@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/326607001",
   "title": "malloc_consolidate(): unaligned fastbin chunk detected in v8",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P3",
   "component": "Blink>JavaScript, Infra>Client>V8",
   "os_platforms": [
     "Linux"

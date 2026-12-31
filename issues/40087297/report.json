@@ -2,9 +2,9 @@
   "id": "40087297",
   "url": "https://issues.chromium.org/issues/40087297",
   "title": "Security: <link rel='prerender'> causes same-site cookies to be sent along with cross-site requests",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Internals>Preload",
   "os_platforms": [
     "Android",

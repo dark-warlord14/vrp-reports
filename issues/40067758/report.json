@@ -2,9 +2,9 @@
   "id": "40067758",
   "url": "https://issues.chromium.org/issues/40067758",
   "title": "Security: Heap-use-after-free in HostResolverManager::Job::RunNextTask",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>DNS",
   "os_platforms": [
     "Android",

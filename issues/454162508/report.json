@@ -2,9 +2,9 @@
   "id": "454162508",
   "url": "https://issues.chromium.org/issues/454162508",
   "title": "Service Worker Navigation bypass LNA checks for localhost",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>LocalNetworkAccess",
   "os_platforms": [
     "Android",

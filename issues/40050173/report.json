@@ -2,9 +2,9 @@
   "id": "40050173",
   "url": "https://issues.chromium.org/issues/40050173",
   "title": "Security: Headers are processed for aborted requests when passed through service worker",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Network>FetchAPI, Blink>ServiceWorker",
   "os_platforms": [
     "Android",

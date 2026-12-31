@@ -2,8 +2,8 @@
   "id": "40054325",
   "url": "https://issues.chromium.org/issues/40054325",
   "title": "Security: racing UAF during usrsctp_close in usrsctp in webrtc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

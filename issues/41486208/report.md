@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41486208](https://issues.chromium.org/issues/41486208) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>DataTransfer |
 | **Platforms** | Mac, Windows |
 | **Reporter** | ba...@gmail.com |

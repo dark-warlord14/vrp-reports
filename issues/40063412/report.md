@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063412](https://issues.chromium.org/issues/40063412) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Passwords |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | du...@gmail.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | va...@chromium.org |
 | **Created** | 2023-03-06 |
 | **Bounty** | $10,000.00 |

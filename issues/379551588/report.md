@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [379551588](https://issues.chromium.org/issues/379551588) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Dawn>Tint |
 | **Platforms** | Android |
 | **Reporter** | a7...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40062890",
   "url": "https://issues.chromium.org/issues/40062890",
   "title": "type mismatch with turboshaft,1 vs NaN",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Windows"

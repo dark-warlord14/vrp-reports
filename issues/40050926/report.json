@@ -2,8 +2,8 @@
   "id": "40050926",
   "url": "https://issues.chromium.org/issues/40050926",
   "title": "Security: heap-buffer-overflow in blink::FFTFrame::DoFFT",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

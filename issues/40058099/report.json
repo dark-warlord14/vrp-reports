@@ -2,8 +2,8 @@
   "id": "40058099",
   "url": "https://issues.chromium.org/issues/40058099",
   "title": "Security: UAF in ScreenCaptureMachineAndroid::OnActivityResult",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia, Internals>Media>ScreenCapture",
   "os_platforms": [

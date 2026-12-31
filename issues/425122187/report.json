@@ -2,9 +2,9 @@
   "id": "425122187",
   "url": "https://issues.chromium.org/issues/425122187",
   "title": "V8 Sandbox Bypass: UB V8HeapExplorer::GetSystemEntryName leads to OOB write",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

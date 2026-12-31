@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061617](https://issues.chromium.org/issues/40061617) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P0 |
 | **Component** | Internals>Media>Audio |
 | **Platforms** | ChromeOS |
 | **Reporter** | hi...@gmail.com |

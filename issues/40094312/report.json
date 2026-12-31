@@ -2,8 +2,8 @@
   "id": "40094312",
   "url": "https://issues.chromium.org/issues/40094312",
   "title": "UAF in indexeddb  IndexedDBDatabase::RequestComplete",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

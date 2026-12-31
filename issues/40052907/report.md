@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052907](https://issues.chromium.org/issues/40052907) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Autofill |
 | **Reporter** | gc...@gmail.com |
 | **Assignee** | ma...@chromium.org |

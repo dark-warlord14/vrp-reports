@@ -2,9 +2,9 @@
   "id": "472376568",
   "url": "https://issues.chromium.org/issues/472376568",
   "title": "WebGLOnWebGPU: draw allowed with invalid vertex / index buffer state",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>WebGPU",
   "os_platforms": [
     "Android",

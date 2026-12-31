@@ -2,8 +2,8 @@
   "id": "40072651",
   "url": "https://issues.chromium.org/issues/40072651",
   "title": "Security: UAF in base::win::MessageWindow::WindowProc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>PlatformIntegration",
   "os_platforms": [

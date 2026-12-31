@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080096](https://issues.chromium.org/issues/40080096) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature |
 | **Reporter** | we...@gmail.com |
 | **Assignee** | ts...@chromium.org |

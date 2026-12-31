@@ -2,8 +2,8 @@
   "id": "360533914",
   "url": "https://issues.chromium.org/issues/360533914",
   "title": "Arbitrary WASM type confusion due to incomplete fix of CVE-2024-6100",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

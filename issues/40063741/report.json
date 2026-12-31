@@ -2,8 +2,8 @@
   "id": "40063741",
   "url": "https://issues.chromium.org/issues/40063741",
   "title": "Security: Error Path Double Free in __i915_gem_ttm_object_init",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

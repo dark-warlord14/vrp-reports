@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40078126](https://issues.chromium.org/issues/40078126) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>Editing |
 | **Reporter** | cl...@gmail.com |
 | **Assignee** | yo...@chromium.org |

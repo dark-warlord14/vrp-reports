@@ -2,9 +2,9 @@
   "id": "40094891",
   "url": "https://issues.chromium.org/issues/40094891",
   "title": "Security: storage estimate allows obtaining size of cached cross-origin resource",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>Quota, Internals>Network>Cache",
   "os_platforms": [
     "Android",

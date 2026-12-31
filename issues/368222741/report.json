@@ -2,8 +2,8 @@
   "id": "368222741",
   "url": "https://issues.chromium.org/issues/368222741",
   "title": "heap-use-after-free cc\\tiles\\gpu_image_decode_cache.cc:2469 in cc::GpuImageDecodeCache::DecodeImageIfNecessary",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Compositing",
   "os_platforms": [

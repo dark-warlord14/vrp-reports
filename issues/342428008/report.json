@@ -2,8 +2,8 @@
   "id": "342428008",
   "url": "https://issues.chromium.org/issues/342428008",
   "title": " GPU process crash via WebGPU shader - UAF in GlobalIsNeeded at GlobalDCE.cpp:244",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU, Dawn>Tint",
   "os_platforms": [

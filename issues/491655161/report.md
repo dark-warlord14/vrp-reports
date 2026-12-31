@@ -1,15 +1,15 @@
-# WebCodecs libaom, libvpx: OOB Read in AV1 and VP9  encoder when encoding I420 frames with mismatched U and V strides
+# Heap Buffer Over-Read in OpenH264 Encoder Due to U/V Stride Mismatch
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [491655161](https://issues.chromium.org/issues/491655161) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Internals>Media>Video |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>WebRTC>Video |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | eu...@chromium.org |
-| **Assignee** | jz...@chromium.org |
+| **Reporter** | je...@gmail.com |
+| **Assignee** | sp...@chromium.org |
 | **Created** | 2026-03-11 |
 | **Bounty** | $3,000.00 |
 

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088980](https://issues.chromium.org/issues/40088980) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebRTC>Audio |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | lo...@gmail.com |

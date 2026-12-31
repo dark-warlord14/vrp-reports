@@ -2,8 +2,8 @@
   "id": "40088095",
   "url": "https://issues.chromium.org/issues/40088095",
   "title": "Chrome sandbox escape due to use of invalid PP_Instance in IPC handler OnMsgDidDeleteInProcessInstance",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>Pepper",
   "os_platforms": [

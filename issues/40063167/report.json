@@ -2,8 +2,8 @@
   "id": "40063167",
   "url": "https://issues.chromium.org/issues/40063167",
   "title": "Security: UAF in simple_devtools_protocol_client::SimpleDevToolsProtocolClient::DispatchProtocolMessageTask(",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Headless",
   "os_platforms": [

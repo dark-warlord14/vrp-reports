@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053738](https://issues.chromium.org/issues/40053738) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Canvas, Blink>Paint |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

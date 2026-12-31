@@ -2,9 +2,9 @@
   "id": "494352590",
   "url": "https://issues.chromium.org/issues/494352590",
   "title": "Heap UAF in Blink OffscreenCanvas",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Internals>Mojo",
   "os_platforms": [
     "Linux",

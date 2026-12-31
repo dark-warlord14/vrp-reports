@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091076](https://issues.chromium.org/issues/40091076) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation, Mobile>Intents, UI>Browser>Navigation |
 | **Platforms** | Android |
 | **Reporter** | s....@gmail.com |

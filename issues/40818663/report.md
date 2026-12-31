@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40818663](https://issues.chromium.org/issues/40818663) |
-| **Status** | Assigned |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Linux |
 | **Reporter** | cl...@chromium.org |

@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40061915",
   "title": "Security: UAF in content::NavigationRequest::SetViewTransitionState  in browser process",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "severity": "S0-Critical",
+  "priority": "P3",
   "component": "Blink>ViewTransitions",
   "os_platforms": [
     "Android",

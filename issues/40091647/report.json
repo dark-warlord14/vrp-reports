@@ -2,9 +2,9 @@
   "id": "40091647",
   "url": "https://issues.chromium.org/issues/40091647",
   "title": "Security: Chrome for iOS URL spoofing using location.replace and history.back",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

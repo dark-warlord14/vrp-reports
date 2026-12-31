@@ -2,9 +2,9 @@
   "id": "40094558",
   "url": "https://issues.chromium.org/issues/40094558",
   "title": "Security: IntersectionObserver V2 fails for CSS property scale transform",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Layout",
   "os_platforms": [
     "Android",

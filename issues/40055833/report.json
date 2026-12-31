@@ -2,9 +2,9 @@
   "id": "40055833",
   "url": "https://issues.chromium.org/issues/40055833",
   "title": "File System Access API - Save shows saving as JPEG, however, downloaded as an executable .bat",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

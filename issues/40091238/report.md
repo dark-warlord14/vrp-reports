@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40091238](https://issues.chromium.org/issues/40091238) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

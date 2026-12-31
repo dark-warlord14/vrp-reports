@@ -2,8 +2,8 @@
   "id": "483853103",
   "url": "https://issues.chromium.org/issues/483853103",
   "title": "UAF in ModelContext::ForEachScriptTool",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Agentic Platform>WebMCP",
   "os_platforms": [

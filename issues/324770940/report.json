@@ -2,9 +2,9 @@
   "id": "324770940",
   "url": "https://issues.chromium.org/issues/324770940",
   "title": "Chrome Update Elevation of Privilege",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

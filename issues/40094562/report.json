@@ -2,9 +2,9 @@
   "id": "40094562",
   "url": "https://issues.chromium.org/issues/40094562",
   "title": "Security: pdfium SEGV on unknown address in CXFA_Graphics::FillPathWithShading",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

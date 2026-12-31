@@ -2,8 +2,8 @@
   "id": "479726070",
   "url": "https://issues.chromium.org/issues/479726070",
   "title": "Hole leak in MaglevGraphBuilder",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

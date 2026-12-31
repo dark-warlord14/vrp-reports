@@ -2,8 +2,8 @@
   "id": "40059473",
   "url": "https://issues.chromium.org/issues/40059473",
   "title": "AddressSanitizer: heap-use-after-free in PermissionRequestChip::CreateBubble",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Omnibox, UI>Browser>Permissions>Prompts",
   "os_platforms": [

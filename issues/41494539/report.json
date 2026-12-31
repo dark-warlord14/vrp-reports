@@ -2,8 +2,8 @@
   "id": "41494539",
   "url": "https://issues.chromium.org/issues/41494539",
   "title": "Undefined behavior in ipcz::DriverMemory::Clone()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Core",
   "os_platforms": [

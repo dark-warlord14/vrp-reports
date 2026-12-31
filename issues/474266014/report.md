@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474266014](https://issues.chromium.org/issues/474266014) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>WebGL |
-| **Platforms** | Android |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ha...@gmail.com |
 | **Assignee** | ge...@google.com |
 | **Created** | 2026-01-08 |

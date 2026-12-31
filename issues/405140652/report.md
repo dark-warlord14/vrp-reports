@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [405140652](https://issues.chromium.org/issues/405140652) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

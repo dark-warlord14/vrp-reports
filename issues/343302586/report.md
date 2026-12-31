@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [343302586](https://issues.chromium.org/issues/343302586) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | UI>Notifications |
 | **Platforms** | Mac |
 | **Chrome Version** | 127.0.0.0 |

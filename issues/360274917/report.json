@@ -2,9 +2,9 @@
   "id": "360274917",
   "url": "https://issues.chromium.org/issues/360274917",
   "title": "Security: Heap-use-after-free in the ReadAnythingAppController::Install",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Accessibility, UI>Accessibility>ReadingMode",
   "os_platforms": [
     "Android",

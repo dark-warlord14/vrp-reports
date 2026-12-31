@@ -2,8 +2,8 @@
   "id": "40064965",
   "url": "https://issues.chromium.org/issues/40064965",
   "title": "Security: heap-use-after-free on LibcastSocketService",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Cast>Providers",
   "os_platforms": [

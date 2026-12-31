@@ -2,9 +2,9 @@
   "id": "40063021",
   "url": "https://issues.chromium.org/issues/40063021",
   "title": "Security: Android file picker dialog can be shown over a different tab",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>File, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

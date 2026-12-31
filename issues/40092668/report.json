@@ -2,9 +2,9 @@
   "id": "40092668",
   "url": "https://issues.chromium.org/issues/40092668",
   "title": "Security: window.location update methods don't always restrict access to local resources",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

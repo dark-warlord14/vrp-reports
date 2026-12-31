@@ -2,8 +2,8 @@
   "id": "391788835",
   "url": "https://issues.chromium.org/issues/391788835",
   "title": "googlelogoligature ligature can disguise security-sensitive surfaces",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>LookalikeChecks",
   "os_platforms": [

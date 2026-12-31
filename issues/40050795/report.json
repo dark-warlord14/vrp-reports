@@ -2,9 +2,9 @@
   "id": "40050795",
   "url": "https://issues.chromium.org/issues/40050795",
   "title": "Heap-buffer-overflow in blink::FindBuffer::RangeFromBufferIndex",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Editing",
   "os_platforms": [
     "Linux"

@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [409911705](https://issues.chromium.org/issues/409911705) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>HTML, IO>Keyboard |
+| **Component** | Blink>HTML |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | m....@gmail.com |
 | **Assignee** | do...@chromium.org |

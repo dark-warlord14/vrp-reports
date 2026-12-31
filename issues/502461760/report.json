@@ -2,8 +2,8 @@
   "id": "502461760",
   "url": "https://issues.chromium.org/issues/502461760",
   "title": "Heap-use-after-free in `remoting::PamAuthorizer::GetNextMessage` / `OnMessageProcessed`",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S3-Low",
   "priority": "P3",
   "component": "Services (Use Subcomponents)>Chromoting",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "492744328",
   "url": "https://issues.chromium.org/issues/492744328",
   "title": "Heap buffer overflow (read) in skcms curve table lookup via crafted ICC profile",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

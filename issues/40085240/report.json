@@ -2,8 +2,8 @@
   "id": "40085240",
   "url": "https://issues.chromium.org/issues/40085240",
   "title": "Location Bar URL and SSL Spoofing Risk using \"Confirm Form Resubmission\" box and a targeted website which allow a redirect",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Navigation, UI>Browser>Omnibox>SecurityIndicators",
   "os_platforms": [

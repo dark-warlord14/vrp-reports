@@ -1,14 +1,14 @@
-# UAF in v8_inspector DomainDispatcherImpl
+# Use-After-Free in Inspector Heap Profiler
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [483853098](https://issues.chromium.org/issues/483853098) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Platform>DevTools>Extensions |
-| **Platforms** | Linux, ChromeOS |
-| **Reporter** | he...@gmail.com |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
+| **Component** | Platform>DevTools, Platform>DevTools>Memory |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | ma...@gmail.com |
 | **Assignee** | sz...@google.com |
 | **Created** | 2026-02-12 |
 | **Bounty** | $1,000.00 |

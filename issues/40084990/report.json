@@ -2,9 +2,9 @@
   "id": "40084990",
   "url": "https://issues.chromium.org/issues/40084990",
   "title": "Security: If two windows are in fullscreen at the same time they can navigate to different origins without fullscreen being exited automatically.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

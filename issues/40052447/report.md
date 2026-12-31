@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052447](https://issues.chromium.org/issues/40052447) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Canvas, Internals>GPU, Internals>Skia |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@popovs.lv |

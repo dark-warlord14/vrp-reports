@@ -3,11 +3,13 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [491515787](https://issues.chromium.org/issues/491515787) |
-| **Status** | Verified |
-| **Severity** | Unknown |
-| **Priority** | P4 |
-| **Component** | Unknown |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
+| **Component** | Blink>Media>WebCodecs |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sh...@gmail.com |
+| **Assignee** | eu...@chromium.org |
 | **Created** | 2026-03-11 |
 | **Bounty** | $7,000.00 |
 

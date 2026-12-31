@@ -2,9 +2,9 @@
   "id": "40065552",
   "url": "https://issues.chromium.org/issues/40065552",
   "title": "Security: Multiple cros_ec bugs when handling host commands from Application Processor",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

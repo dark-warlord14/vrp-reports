@@ -2,9 +2,9 @@
   "id": "40077703",
   "url": "https://issues.chromium.org/issues/40077703",
   "title": "Security: Chrome shared memory file can be world readable and lacks security checks when opening existing mappings.",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Android",

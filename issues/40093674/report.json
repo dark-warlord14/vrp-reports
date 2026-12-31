@@ -2,8 +2,8 @@
   "id": "40093674",
   "url": "https://issues.chromium.org/issues/40093674",
   "title": "Heap-use-after-free in SelectFileDialogExtension::ExtensionDialogClosing",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Views, UI>Browser",
   "os_platforms": [

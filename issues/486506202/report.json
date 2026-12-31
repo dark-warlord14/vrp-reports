@@ -2,8 +2,8 @@
   "id": "486506202",
   "url": "https://issues.chromium.org/issues/486506202",
   "title": "Uninitialized alpha-plane padding in VP9-with-alpha external frame buffer decode causes renderer heap data disclosure via WebCodecs VideoFrame.copyTo(codedRect)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [

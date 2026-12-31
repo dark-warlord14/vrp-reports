@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091762](https://issues.chromium.org/issues/40091762) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Incognito, UI>Browser>Profiles |
 | **Platforms** | Linux |
 | **Reporter** | cd...@gmail.com |

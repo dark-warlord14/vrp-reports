@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082700](https://issues.chromium.org/issues/40082700) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF, Privacy |
 | **Reporter** | [Deleted User] |

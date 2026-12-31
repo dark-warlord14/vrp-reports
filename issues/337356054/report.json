@@ -2,9 +2,9 @@
   "id": "337356054",
   "url": "https://issues.chromium.org/issues/337356054",
   "title": "Cross origin dialog spoof",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileAPI, Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

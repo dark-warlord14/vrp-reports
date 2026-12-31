@@ -2,8 +2,8 @@
   "id": "40054711",
   "url": "https://issues.chromium.org/issues/40054711",
   "title": "uaf in CrossOriginEmbedderPolicyReporter(browser)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>SecurityFeature>OriginPolicy, Blink>Workers",
   "os_platforms": [

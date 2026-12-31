@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058015](https://issues.chromium.org/issues/40058015) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE, Internals>GPU>Vulkan |
 | **Platforms** | Android, Linux, Mac, Windows |

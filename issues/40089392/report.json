@@ -2,8 +2,8 @@
   "id": "40089392",
   "url": "https://issues.chromium.org/issues/40089392",
   "title": "Security: Stack Buffer Overflow in QuicClientPromisedInfo::OnPromiseHeaders",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>QUIC",
   "os_platforms": [

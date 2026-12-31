@@ -2,9 +2,9 @@
   "id": "40056717",
   "url": "https://issues.chromium.org/issues/40056717",
   "title": "Security: a READ memory access in jsimd_huff_encode_one_block_sse2",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Internals>Images>Codecs",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061380](https://issues.chromium.org/issues/40061380) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI, UI>Accessibility |
 | **Platforms** | Android |
 | **Reporter** | pa...@google.com |

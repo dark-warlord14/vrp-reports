@@ -2,8 +2,8 @@
   "id": "40056027",
   "url": "https://issues.chromium.org/issues/40056027",
   "title": "Security: Heap-use-after-free in BackgroundFetchDelegateBase::CancelDownload ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>BackgroundFetch",
   "os_platforms": [

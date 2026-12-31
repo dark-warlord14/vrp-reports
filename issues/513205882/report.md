@@ -1,14 +1,14 @@
-# Type confusion in BuildCheckSmi constant folding in V8/Maglev
+# V8 Maglev `BuildCheckSmi` HeapNumber-constant elision → write-barrier bypass → addrof primitive
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513205882](https://issues.chromium.org/issues/513205882) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | qq...@calif.io |
+| **Reporter** | ju...@gmail.com |
 | **Assignee** | jg...@chromium.org |
 | **Created** | 2026-05-14 |
 | **Bounty** | $55,000.00 |

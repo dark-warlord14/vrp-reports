@@ -2,9 +2,9 @@
   "id": "40059765",
   "url": "https://issues.chromium.org/issues/40059765",
   "title": "Security: Web Share dialog URL is not elided correctly on Android",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebShare, UI>Security (Use Subcomponent)>UrlFormatting",
   "os_platforms": [
     "Android"

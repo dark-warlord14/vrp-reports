@@ -2,8 +2,8 @@
   "id": "487522152",
   "url": "https://issues.chromium.org/issues/487522152",
   "title": "Dawn QueueWriteBufferXl / QueueWriteTextureXl OOB Heap Read via GetSourceData() Fast Path",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Dawn",
   "os_platforms": [

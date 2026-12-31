@@ -2,9 +2,9 @@
   "id": "40069416",
   "url": "https://issues.chromium.org/issues/40069416",
   "title": "heap-buffer-overflow in StringForwardingTable::UpdateAfterFullEvacuation",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [
     "Android",

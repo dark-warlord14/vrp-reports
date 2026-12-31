@@ -2,9 +2,9 @@
   "id": "502449857",
   "url": "https://issues.chromium.org/issues/502449857",
   "title": "Security: Heap-use-after-free in CastActivityManager::FindActivityForSessionJoin",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Cast",
   "os_platforms": [
     "Android",

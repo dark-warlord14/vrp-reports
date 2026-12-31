@@ -2,8 +2,8 @@
   "id": "508092634",
   "url": "https://issues.chromium.org/issues/508092634",
   "title": "Forged audio_forwarder in SpeechRecognition IPC bypasses per-origin microphone permission on Android",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Speech",
   "os_platforms": [

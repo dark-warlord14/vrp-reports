@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40062739",
   "title": "Security: Security DCHECK failed: IsA<Derived>(from) blink::`anonymous namespace'::CalcToNumericValue:css_numeric_value.cc:162",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>CSS",
   "os_platforms": [
     "Android",

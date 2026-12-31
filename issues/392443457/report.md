@@ -1,17 +1,17 @@
-# Clickjacking Exploit Leading to Unintentional Credit Card Submission in Chrome iOS
+# Autofill Bypass of CVE-2024-11111: Clickjacking Exploit Enabling Unintentional Credit Card Submission in Chrome Android
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [392443457](https://issues.chromium.org/issues/392443457) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Intended Behavior |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Autofill>Payments |
-| **Platforms** | Android, iOS |
+| **Platforms** | Android |
 | **Chrome Version** | 127.0.6533.103 |
 | **CVE IDs** | CVE-2024-11111 |
-| **Reporter** | ia...@gmail.com |
-| **Assignee** | vi...@google.com |
+| **Reporter** | ar...@gmail.com |
+| **Assignee** | sm...@chromium.org |
 | **Created** | 2025-01-26 |
 | **Bounty** | $1,000.00 |
 

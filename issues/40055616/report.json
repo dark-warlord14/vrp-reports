@@ -2,9 +2,9 @@
   "id": "40055616",
   "url": "https://issues.chromium.org/issues/40055616",
   "title": "Security: Container-overflow when extension is disabled or uninstalled while dragging icon in extensions toolbar",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

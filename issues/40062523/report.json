@@ -2,9 +2,9 @@
   "id": "40062523",
   "url": "https://issues.chromium.org/issues/40062523",
   "title": "Chrome Theme contains link to malware, safe browser does not catch it",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Themes",
   "os_platforms": [
     "Linux",

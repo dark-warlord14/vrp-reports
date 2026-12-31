@@ -2,8 +2,8 @@
   "id": "379516109",
   "url": "https://issues.chromium.org/issues/379516109",
   "title": "AddressSanitizer:heap-use-after-free on  LanguageDetectionModel::NotifyModelLoaded\n",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Language>Translate",
   "os_platforms": [

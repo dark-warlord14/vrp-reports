@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051242](https://issues.chromium.org/issues/40051242) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen |
 | **Platforms** | Windows |
 | **Reporter** | ch...@gmail.com |

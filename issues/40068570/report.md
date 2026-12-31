@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40068570](https://issues.chromium.org/issues/40068570) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>DataTransfer, UI>Browser>Omnibox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pu...@gmail.com |

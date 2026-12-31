@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40074906](https://issues.chromium.org/issues/40074906) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
 | **Priority** | P4 |
 | **Component** | Internals>Cast>UI |
 | **Platforms** | Linux, Mac, ChromeOS |

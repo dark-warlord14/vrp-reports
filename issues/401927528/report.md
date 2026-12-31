@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [401927528](https://issues.chromium.org/issues/401927528) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Recorder |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | bi...@gmail.com |

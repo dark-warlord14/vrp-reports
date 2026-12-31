@@ -2,9 +2,9 @@
   "id": "40092040",
   "url": "https://issues.chromium.org/issues/40092040",
   "title": "Security: Loading mixed content without insecure warning",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>Video, Internals>Media>Network, UI>Browser>Omnibox>SecurityIndicators",
   "os_platforms": [
     "Linux",

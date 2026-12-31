@@ -2,8 +2,8 @@
   "id": "40058771",
   "url": "https://issues.chromium.org/issues/40058771",
   "title": "Security: memory bug on webui tab dragging",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Shell>UIFoundations",
   "os_platforms": [

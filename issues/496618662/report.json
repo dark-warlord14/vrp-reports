@@ -2,8 +2,8 @@
   "id": "496618662",
   "url": "https://issues.chromium.org/issues/496618662",
   "title": "V8 Sandbox Bypass: BigInt CachedMod Native Heap OOB via Corrupted BigInt Length",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

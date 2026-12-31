@@ -1,14 +1,14 @@
-# RenderFrameHostImpl::RunJavaScriptDialog() missing browser-side allow-modals sandbox flag check
+# ScreenOrientationProvider::LockOrientation() missing browser-side sandbox flag check — compromised renderer bypasses kOrientationLock via Mojo IPC
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [510968707](https://issues.chromium.org/issues/510968707) |
-| **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Status** | Obsolete |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>HTML>Dialog, Blink>SecurityFeature>IFrameSandbox, Internals>Sandbox>SiteIsolation |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | os...@gmail.com |
+| **Reporter** | ar...@gmail.com |
 | **Assignee** | av...@chromium.org |
 | **Created** | 2026-05-08 |
 | **Bounty** | $2,000.00 |

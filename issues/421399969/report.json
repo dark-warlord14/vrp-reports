@@ -2,8 +2,8 @@
   "id": "421399969",
   "url": "https://issues.chromium.org/issues/421399969",
   "title": "GPU process crash via WebGPU shader - heap-buffer-overflow in Mesa anv_nir_compute_push_layout",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

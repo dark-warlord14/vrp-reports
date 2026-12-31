@@ -2,8 +2,8 @@
   "id": "40060610",
   "url": "https://issues.chromium.org/issues/40060610",
   "title": "Security: [ANGLE] Heap-buffer-overflow caused by writing exceeding the querypool size",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [

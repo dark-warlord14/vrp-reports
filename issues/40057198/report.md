@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057198](https://issues.chromium.org/issues/40057198) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebRTC>Video |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

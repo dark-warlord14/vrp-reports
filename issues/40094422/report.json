@@ -2,8 +2,8 @@
   "id": "40094422",
   "url": "https://issues.chromium.org/issues/40094422",
   "title": "Security: heap-use-after-free in SMILTimeContainer::UpdateAnimations()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [

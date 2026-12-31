@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: Atomics TypedArray TOCTOU (Map/Length Mismatch)
+# TOCTOU Type Confusion in Atomics.wait via ElementsKind Switcheroo (Bypass of Issue 488927521)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495046320](https://issues.chromium.org/issues/495046320) |
-| **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Intended Behavior |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ki...@gmail.com |
-| **Assignee** | ma...@chromium.org |
+| **Reporter** | ve...@gmail.com |
+| **Assignee** | ar...@google.com |
 | **Created** | 2026-03-22 |
 | **Bounty** | $5,000.00 |
 

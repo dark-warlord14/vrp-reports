@@ -2,8 +2,8 @@
   "id": "488585504",
   "url": "https://issues.chromium.org/issues/488585504",
   "title": "Heap buffer overflow in CFX_Face::RenderGlyph when expanding MONO bitmap glyphs under LCD anti-aliasing",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "PDFium",
   "os_platforms": [

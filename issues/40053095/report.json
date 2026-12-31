@@ -2,8 +2,8 @@
   "id": "40053095",
   "url": "https://issues.chromium.org/issues/40053095",
   "title": "Security: Use After Free in PresentationConnectionCallbacks::OnSuccess",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>PresentationAPI",
   "os_platforms": [

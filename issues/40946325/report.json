@@ -2,8 +2,8 @@
   "id": "40946325",
   "url": "https://issues.chromium.org/issues/40946325",
   "title": "Elevation of Privilege in GoogleUpdate with Windows",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Updater",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40091074",
   "url": "https://issues.chromium.org/issues/40091074",
   "title": "SameSite cookie bypass via source map",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Internals>Network>Cookies, Internals>Sandbox>SiteIsolation, Platform>DevTools>Sources",
   "os_platforms": [
     "Linux",

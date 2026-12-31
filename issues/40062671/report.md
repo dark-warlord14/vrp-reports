@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062671](https://issues.chromium.org/issues/40062671) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wh...@gmail.com |

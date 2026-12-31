@@ -2,9 +2,9 @@
   "id": "481749436",
   "url": "https://issues.chromium.org/issues/481749436",
   "title": "## V8 Sandbox Bypass: Native stack OOB write in arm64 `Generate_PushBoundArguments`",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

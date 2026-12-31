@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067496](https://issues.chromium.org/issues/40067496) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Fuchsia, Linux, Mac, ChromeOS |
 | **Reporter** | m....@gmail.com |

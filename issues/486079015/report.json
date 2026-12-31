@@ -2,9 +2,9 @@
   "id": "486079015",
   "url": "https://issues.chromium.org/issues/486079015",
   "title": ".lnk File Download Bypass Using \"Save As\" Link (Bypass of #444803530)",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

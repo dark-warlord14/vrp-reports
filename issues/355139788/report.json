@@ -2,9 +2,9 @@
   "id": "355139788",
   "url": "https://issues.chromium.org/issues/355139788",
   "title": "UAF in FacilitatedPaymentsPaymentMethodsControllerBridge",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P4",
   "component": "UI>Browser>Autofill>Payments",
   "os_platforms": [
     "Android"

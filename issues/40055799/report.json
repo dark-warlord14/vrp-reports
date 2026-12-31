@@ -2,9 +2,9 @@
   "id": "40055799",
   "url": "https://issues.chromium.org/issues/40055799",
   "title": "Security: heap-buffer-overflow in extensions",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API, UI>Browser>TopChrome>TabStrip",
   "os_platforms": [
     "Linux",

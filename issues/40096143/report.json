@@ -2,8 +2,8 @@
   "id": "40096143",
   "url": "https://issues.chromium.org/issues/40096143",
   "title": "Security: Use after free in MojoCdmService",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Media>Encrypted",
   "os_platforms": [

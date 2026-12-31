@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: MemoryChunk metadata_pointer_table OOB write
+# V8 Sandbox Bypass: OOB write in AstValueFactory::GetOneByteStringInternal
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [392938085](https://issues.chromium.org/issues/392938085) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>JavaScript, Blink>JavaScript>Sandbox |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Priority** | P1 |
+| **Component** | Blink>JavaScript>Sandbox |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | v8...@gmail.com |
-| **Assignee** | sr...@google.com |
+| **Assignee** | is...@chromium.org |
 | **Created** | 2025-01-29 |
 | **Bounty** | $5,000.00 |
 

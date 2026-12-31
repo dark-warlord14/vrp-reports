@@ -2,9 +2,9 @@
   "id": "40078623",
   "url": "https://issues.chromium.org/issues/40078623",
   "title": "[LangFuzz] Crash on Heap with Array access/length and invalid read",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux"

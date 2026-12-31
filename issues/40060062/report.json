@@ -2,8 +2,8 @@
   "id": "40060062",
   "url": "https://issues.chromium.org/issues/40060062",
   "title": "Security: container-overflow in TabStripModel::AddToNewGroupImpl",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Journeys",
   "os_platforms": [

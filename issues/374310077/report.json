@@ -2,8 +2,8 @@
   "id": "374310077",
   "url": "https://issues.chromium.org/issues/374310077",
   "title": "Incomplete Fix for Issue 361782106",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

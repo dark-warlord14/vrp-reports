@@ -2,9 +2,9 @@
   "id": "40053716",
   "url": "https://issues.chromium.org/issues/40053716",
   "title": "Security: Chromium doesn't conform to SMS Verification APIs leading to potential Access to app protected components vulnerability",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>WebOTP",
   "os_platforms": [
     "Android"

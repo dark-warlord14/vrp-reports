@@ -2,9 +2,9 @@
   "id": "40092483",
   "url": "https://issues.chromium.org/issues/40092483",
   "title": "Security: SiteInstanceImpl::GetSiteForURL ignores hash in Data URL",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

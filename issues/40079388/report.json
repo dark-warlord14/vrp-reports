@@ -2,9 +2,9 @@
   "id": "40079388",
   "url": "https://issues.chromium.org/issues/40079388",
   "title": "Malicious page can escalate to content script privilege level when content script modifies page DOM",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>DOM, Platform>Extensions",
   "os_platforms": [
     "Windows"

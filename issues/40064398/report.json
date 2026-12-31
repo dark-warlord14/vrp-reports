@@ -2,9 +2,9 @@
   "id": "40064398",
   "url": "https://issues.chromium.org/issues/40064398",
   "title": "Security: Chrome iOS",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>Security, Mobile>iOSWeb>WebPlatform",
   "os_platforms": [
     "iOS"

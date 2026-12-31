@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [461214000](https://issues.chromium.org/issues/461214000) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Media |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | al...@gmail.com |

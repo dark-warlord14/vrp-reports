@@ -2,9 +2,9 @@
   "id": "40055897",
   "url": "https://issues.chromium.org/issues/40055897",
   "title": "uaf in browser process DestroyURLLoader(network::cors::CorsURLLoaderFactory) ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network, Internals>Services>Network",
   "os_platforms": [
     "Linux"

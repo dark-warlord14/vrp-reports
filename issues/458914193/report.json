@@ -2,8 +2,8 @@
   "id": "458914193",
   "url": "https://issues.chromium.org/issues/458914193",
   "title": "Dcheck failure in fixed-array-inl.h",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "439305148",
   "url": "https://issues.chromium.org/issues/439305148",
   "title": "Mojo’s ChannelPosix incorrectly handles >128 file descriptors in a message, leading to fd confusion",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo",
   "os_platforms": [

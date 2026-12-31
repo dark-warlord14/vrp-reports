@@ -2,8 +2,8 @@
   "id": "40063839",
   "url": "https://issues.chromium.org/issues/40063839",
   "title": "Security: Memory corruption due to HeapVector iterator invalidation",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ServiceWorker",
   "os_platforms": [

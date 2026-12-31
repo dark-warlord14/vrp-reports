@@ -2,8 +2,8 @@
   "id": "40091050",
   "url": "https://issues.chromium.org/issues/40091050",
   "title": "Security: heap-use-after-free in check_client_download_request.cc when in incognito mode",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Unknown",
   "os_platforms": [

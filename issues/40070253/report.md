@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40070253](https://issues.chromium.org/issues/40070253) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Internals, Internals>Media>Audio |
 | **Reporter** | at...@gmail.com |
 | **Assignee** | sc...@chromium.org |

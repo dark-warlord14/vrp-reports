@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059657](https://issues.chromium.org/issues/40059657) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Shell |
 | **Platforms** | ChromeOS |
 | **Reporter** | rh...@gmail.com |

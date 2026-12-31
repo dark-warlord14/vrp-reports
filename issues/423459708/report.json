@@ -2,9 +2,9 @@
   "id": "423459708",
   "url": "https://issues.chromium.org/issues/423459708",
   "title": "JSON.parse() Out-of-Bounds Access to DescriptorArray",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

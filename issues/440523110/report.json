@@ -2,8 +2,8 @@
   "id": "440523110",
   "url": "https://issues.chromium.org/issues/440523110",
   "title": "(Split View) UI spoofing Upload leads leaking confidential files, Photos to Attacker",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>SplitView",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052042](https://issues.chromium.org/issues/40052042) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | UI, UI>Browser>Navigation |
 | **Reporter** | ch...@gmail.com |

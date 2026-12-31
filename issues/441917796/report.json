@@ -2,9 +2,9 @@
   "id": "441917796",
   "url": "https://issues.chromium.org/issues/441917796",
   "title": "WebCodecs VideoFrame constructor crashes browser when non-even width and height are used",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>WebCodecs",
   "os_platforms": [
     "Android",

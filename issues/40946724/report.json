@@ -2,9 +2,9 @@
   "id": "40946724",
   "url": "https://issues.chromium.org/issues/40946724",
   "title": "Security: Security UI Spoofing on Chrome for Android due to the tabstrip hiding the fullscreen notification ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen, UI>Browser>Mobile>TabStrip",
   "os_platforms": [
     "Android"

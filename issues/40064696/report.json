@@ -2,8 +2,8 @@
   "id": "40064696",
   "url": "https://issues.chromium.org/issues/40064696",
   "title": "Security:Integer overflow in vn_decode_vkExecuteCommandStreamsMESA_args_temp",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

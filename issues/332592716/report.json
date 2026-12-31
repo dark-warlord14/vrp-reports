@@ -2,9 +2,9 @@
   "id": "332592716",
   "url": "https://issues.chromium.org/issues/332592716",
   "title": "heap-use-after-free on ModelExecutionManager::ExecuteModel",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>OptimizationGuide",
   "os_platforms": [
     "Mac"

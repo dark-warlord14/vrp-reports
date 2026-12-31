@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40079669](https://issues.chromium.org/issues/40079669) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>FileSystem, UI>Browser>Downloads |
 | **Reporter** | vi...@gmail.com |
 | **Assignee** | as...@chromium.org |

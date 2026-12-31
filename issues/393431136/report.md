@@ -1,15 +1,15 @@
-# Fake Downloads and Deceptive Notifications through Browsing History Manipulation.
+# Desktop Chrome Fake Downloads and Deceptive Notification which indicates it's from any trusted legitimate site
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [393431136](https://issues.chromium.org/issues/393431136) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
 | **Priority** | P2 |
-| **Component** | UI>Browser>Downloads, UI>Browser>Navigation |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | st...@gmail.com |
-| **Assignee** | qi...@chromium.org |
+| **Component** | UI>Browser>Navigation |
+| **Platforms** | Linux, Mac, Windows |
+| **Reporter** | pr...@gmail.com |
+| **Assignee** | qi...@google.com |
 | **Created** | 2025-01-30 |
 | **Bounty** | $5,000.00 |
 

@@ -2,8 +2,8 @@
   "id": "40057384",
   "url": "https://issues.chromium.org/issues/40057384",
   "title": "use after poison in blink::Element::DidMoveToNewDocument",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

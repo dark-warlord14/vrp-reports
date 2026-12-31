@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064755](https://issues.chromium.org/issues/40064755) |
-| **Status** | New |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **Reporter** | we...@gmail.com |
 | **Assignee** | pa...@chromium.org |

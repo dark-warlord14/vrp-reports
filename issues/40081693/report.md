@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081693](https://issues.chromium.org/issues/40081693) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P1 |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink |
 | **Reporter** | ja...@gmail.com |
 | **Assignee** | dg...@chromium.org |

@@ -2,9 +2,9 @@
   "id": "40088036",
   "url": "https://issues.chromium.org/issues/40088036",
   "title": "Security: Use-after-free in CPDFSDK_WidgetHandler::OnLoad",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

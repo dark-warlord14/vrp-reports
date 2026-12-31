@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [479122455](https://issues.chromium.org/issues/479122455) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Mobile>Toolbar |
 | **Platforms** | Android |
 | **Chrome Version** | 146.0.7651.0 |

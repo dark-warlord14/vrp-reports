@@ -2,8 +2,8 @@
   "id": "40092222",
   "url": "https://issues.chromium.org/issues/40092222",
   "title": "Read AV in browser process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [

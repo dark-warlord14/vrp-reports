@@ -2,8 +2,8 @@
   "id": "40057929",
   "url": "https://issues.chromium.org/issues/40057929",
   "title": "heap-use-after-free in TabGroupModel::GetTabGroup",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

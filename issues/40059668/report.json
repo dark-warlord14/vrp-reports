@@ -2,8 +2,8 @@
   "id": "40059668",
   "url": "https://issues.chromium.org/issues/40059668",
   "title": "Security: heap-after-free on iOS 15.4 simulator + Chromium Dev Asan",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Mobile>AppMenu",
   "os_platforms": [

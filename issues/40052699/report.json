@@ -2,8 +2,8 @@
   "id": "40052699",
   "url": "https://issues.chromium.org/issues/40052699",
   "title": "heap-buffer-overflow in storage::ObfuscatedFileUtilMemoryDelegate(browser process)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage, Internals>Core, Privacy>Incognito",
   "os_platforms": [

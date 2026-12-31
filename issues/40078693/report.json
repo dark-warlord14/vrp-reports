@@ -2,8 +2,8 @@
   "id": "40078693",
   "url": "https://issues.chromium.org/issues/40078693",
   "title": "Security: Windows Sandbox Named Pipe Policy Doesn't Block Relative Paths",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox",
   "os_platforms": [

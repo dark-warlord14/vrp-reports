@@ -2,9 +2,9 @@
   "id": "40051828",
   "url": "https://issues.chromium.org/issues/40051828",
   "title": "Untrustworthy navigation causes HTTP Basic Auth dialog origin confusion/spoofing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser",
   "os_platforms": [
     "iOS"

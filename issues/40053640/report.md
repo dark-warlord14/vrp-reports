@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053640](https://issues.chromium.org/issues/40053640) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebGL, Blink>WebGPU, Internals>GPU>ANGLE |
 | **Platforms** | Fuchsia, Linux, Windows |

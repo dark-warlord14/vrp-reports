@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [356423093](https://issues.chromium.org/issues/356423093) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | Blink>WebGL |
 | **Platforms** | Windows |
 | **Reporter** | de...@gmail.com |

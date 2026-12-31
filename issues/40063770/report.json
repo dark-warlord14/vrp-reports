@@ -2,8 +2,8 @@
   "id": "40063770",
   "url": "https://issues.chromium.org/issues/40063770",
   "title": "Arbitrary OOB read and write with WebGL via SwiftShader",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

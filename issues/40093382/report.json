@@ -2,8 +2,8 @@
   "id": "40093382",
   "url": "https://issues.chromium.org/issues/40093382",
   "title": "UAP in blink::FileReaderLoader::OnStartLoading",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>FileAPI",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062366](https://issues.chromium.org/issues/40062366) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Payments |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | st...@gmail.com |

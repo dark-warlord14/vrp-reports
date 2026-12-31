@@ -2,8 +2,8 @@
   "id": "495996858",
   "url": "https://issues.chromium.org/issues/495996858",
   "title": "UAF in WebRTC LibaomAv1Encoder sync issues triggered by frequent resolution changes",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Media>Codecs",
   "os_platforms": [

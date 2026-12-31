@@ -2,9 +2,9 @@
   "id": "41487721",
   "url": "https://issues.chromium.org/issues/41487721",
   "title": "Security: Spoofing request source of Apple mobile configuration profile downloads by UI impersonation",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

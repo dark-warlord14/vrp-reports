@@ -2,9 +2,9 @@
   "id": "40060996",
   "url": "https://issues.chromium.org/issues/40060996",
   "title": "Security: Heap-use-after-free in UnusedSitePermissionsService::UpdateUnusedPermissionsAsync",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Permissions",
   "os_platforms": [
     "Linux"

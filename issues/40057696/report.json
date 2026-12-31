@@ -2,9 +2,9 @@
   "id": "40057696",
   "url": "https://issues.chromium.org/issues/40057696",
   "title": "Improper restriction in password saving form, while navigation from one site to another site",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Privacy, UI>Browser>Passwords",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "488188176",
   "url": "https://issues.chromium.org/issues/488188176",
   "title": "Security: heap-use-after-free in blink::WebAudioSourceProviderImpl::TeeFilter::Render",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "Mac"

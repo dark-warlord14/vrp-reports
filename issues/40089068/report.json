@@ -2,8 +2,8 @@
   "id": "40089068",
   "url": "https://issues.chromium.org/issues/40089068",
   "title": "Security: UAF in CPWL_Edit::OnChar",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

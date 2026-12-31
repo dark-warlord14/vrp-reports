@@ -2,8 +2,8 @@
   "id": "355465305",
   "url": "https://issues.chromium.org/issues/355465305",
   "title": "OOB write in SkSLRasterPipelineBuilder",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

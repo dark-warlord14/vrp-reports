@@ -2,9 +2,9 @@
   "id": "464296297",
   "url": "https://issues.chromium.org/issues/464296297",
   "title": "V8 Sandbox Bypass: AAW due to JSArrayBuffer extension handle double fetch",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

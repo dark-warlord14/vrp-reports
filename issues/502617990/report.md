@@ -1,15 +1,15 @@
-# Integer overflow in ANGLE D3D11 compressed 3D texture deferred-init leads to heap OOB read in GPU process
+# ANGLE heap-buffer-overflow in LoadCompressedToNative via WebGL2 compressed 3D texture (2048x2048x320). Crashes GPU process on D3D11 and Vulkan backends. ASAN confirmed. No flags needed.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502617990](https://issues.chromium.org/issues/502617990) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>GPU>ANGLE |
-| **Platforms** | Windows |
+| **Platforms** | ChromeOS |
 | **CVE IDs** | CVE-2026-5859 |
-| **Reporter** | se...@gmail.com |
+| **Reporter** | as...@gmail.com |
 | **Assignee** | sh...@google.com |
 | **Created** | 2026-04-14 |
 | **Bounty** | $3,000.00 |

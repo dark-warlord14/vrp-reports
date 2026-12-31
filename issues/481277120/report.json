@@ -1,10 +1,10 @@
 {
   "id": "481277120",
   "url": "https://issues.chromium.org/issues/481277120",
-  "title": "ipcz bug can allow renderer duplicate browser process handle to escape sandbox",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "title": "Potential ipcz_driver deserialization issue where renderer-controlled fields may be trusted without proper validation, leading to privilege boundary confusion and possible sandbox escape.",
+  "status": "Not Reproducible",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Internals>Mojo>Core",
   "os_platforms": [
     "Windows"
@@ -13,7 +13,7 @@
   "cve_ids": [
     "CVE-2025-4609"
   ],
-  "reporter": "ha...@gmail.com",
+  "reporter": "kr...@gmail.com",
   "assignee": "aj...@chromium.org",
   "created_date": "2026-02-03T13:25:05+00:00",
   "modified_date": "2026-05-14T07:56:12+00:00",

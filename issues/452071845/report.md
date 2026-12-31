@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [452071845](https://issues.chromium.org/issues/452071845) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>WebXR |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

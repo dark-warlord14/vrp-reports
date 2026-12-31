@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [386992811](https://issues.chromium.org/issues/386992811) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Compositing |
 | **Platforms** | Mac |
 | **Chrome Version** | 131.0.0.0 |

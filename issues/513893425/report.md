@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513893425](https://issues.chromium.org/issues/513893425) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | UI>Browser>WebAppInstalls |
 | **Platforms** | Windows |
 | **Reporter** | ro...@gmail.com |

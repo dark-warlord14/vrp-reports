@@ -2,9 +2,9 @@
   "id": "371247941",
   "url": "https://issues.chromium.org/issues/371247941",
   "title": "Bypass of https://issues.chromium.org/issues/333708039",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Geometry",
   "os_platforms": [
     "Android",

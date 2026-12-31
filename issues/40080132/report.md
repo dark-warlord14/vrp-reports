@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080132](https://issues.chromium.org/issues/40080132) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>HTTP2, Internals>Network>SSL |
 | **Reporter** | ag...@chromium.org |
 | **Assignee** | rc...@chromium.org |

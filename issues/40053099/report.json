@@ -2,8 +2,8 @@
   "id": "40053099",
   "url": "https://issues.chromium.org/issues/40053099",
   "title": "Security: heap-buffer-overflow in \"SkiaState::AdjustClip\" function",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

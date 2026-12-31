@@ -2,8 +2,8 @@
   "id": "370217726",
   "url": "https://issues.chromium.org/issues/370217726",
   "title": "UAF in SupervisedUserGoogleAuthNavigationThrottle::WillStartOrRedirectRequest",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "FamilyExperiences>Browser",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "365089001",
   "url": "https://issues.chromium.org/issues/365089001",
   "title": "Select Option can be opened on top of Popups with Different Origins and can be used to Spoof important Security Prompts",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Forms>Select",
   "os_platforms": [

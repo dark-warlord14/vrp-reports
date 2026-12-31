@@ -2,9 +2,9 @@
   "id": "41486150",
   "url": "https://issues.chromium.org/issues/41486150",
   "title": "Security: Debug check failed: displacement == 0 . in v8",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40052466",
   "url": "https://issues.chromium.org/issues/40052466",
   "title": "Security: no user interaction: URL spoofing using blob + @ (iOS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

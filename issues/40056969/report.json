@@ -2,8 +2,8 @@
   "id": "40056969",
   "url": "https://issues.chromium.org/issues/40056969",
   "title": "Security:  Blink - Use After Free of DawnCallback.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

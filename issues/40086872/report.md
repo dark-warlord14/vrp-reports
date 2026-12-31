@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086872](https://issues.chromium.org/issues/40086872) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Blink>HTML>Link, Blink>HTML>Parser, Internals>Network>DNS, Privacy |
 | **Reporter** | ce...@argeniss.com |
 | **Assignee** | mk...@chromium.org |

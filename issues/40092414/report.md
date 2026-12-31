@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092414](https://issues.chromium.org/issues/40092414) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40050032",
   "url": "https://issues.chromium.org/issues/40050032",
   "title": "Security: OfflinePageAutoFetcher UAF 2",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Offline",
   "os_platforms": [

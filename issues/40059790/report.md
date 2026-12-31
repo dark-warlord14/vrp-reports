@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059790](https://issues.chromium.org/issues/40059790) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Shell>UIFoundations |
 | **Platforms** | ChromeOS |
 | **Reporter** | rh...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "495477995",
   "url": "https://issues.chromium.org/issues/495477995",
   "title": "UAF in SVC reconfiguration of AV1 encoder",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>Video",
   "os_platforms": [

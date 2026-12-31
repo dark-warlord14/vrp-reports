@@ -2,8 +2,8 @@
   "id": "509789237",
   "url": "https://issues.chromium.org/issues/509789237",
   "title": "[Security] Hole leakage into packed elements due to elided TDZ check in dynamic scope",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

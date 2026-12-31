@@ -2,9 +2,9 @@
   "id": "475265304",
   "url": "https://issues.chromium.org/issues/475265304",
   "title": "NetError's page AutoReloader leads to multi-download blocker bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android",

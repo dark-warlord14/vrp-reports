@@ -2,9 +2,9 @@
   "id": "40940830",
   "url": "https://issues.chromium.org/issues/40940830",
   "title": "Security: heap-buffer-overflow in gfx::RenderText::TextIndexToDisplayIndex",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P3",
   "component": "UI>GFX",
   "os_platforms": [
     "Linux",

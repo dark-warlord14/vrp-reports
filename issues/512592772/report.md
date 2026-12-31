@@ -1,14 +1,14 @@
-# V8 TryFastAddDataProperty descriptor-array OOB access
+# V8 TryFastAddDataProperty stale descriptor after map normalization causes release write access violation
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [512592772](https://issues.chromium.org/issues/512592772) |
-| **Status** | Assigned |
+| **Status** | Duplicate |
 | **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Runtime |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | hu...@gmail.com |
+| **Reporter** | ro...@gmail.com |
 | **Assignee** | le...@chromium.org |
 | **Created** | 2026-05-12 |
 | **Bounty** | $55,000.00 |

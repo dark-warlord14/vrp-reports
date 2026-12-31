@@ -2,9 +2,9 @@
   "id": "488400770",
   "url": "https://issues.chromium.org/issues/488400770",
   "title": "Security: Cross-tab GPU memory exfiltration via uint64 to uint32 truncation in Dawn's Metal vertex buffer length tracking",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Dawn>Native",
   "os_platforms": [
     "Mac"

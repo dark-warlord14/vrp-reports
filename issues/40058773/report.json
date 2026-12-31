@@ -2,9 +2,9 @@
   "id": "40058773",
   "url": "https://issues.chromium.org/issues/40058773",
   "title": "Security: Chrome Enterprise MSI installer Elevation of Privileges Vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

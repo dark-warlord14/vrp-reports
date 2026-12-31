@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091074](https://issues.chromium.org/issues/40091074) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Internals>Network>Cookies, Internals>Sandbox>SiteIsolation, Platform>DevTools>Sources |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | s....@gmail.com |

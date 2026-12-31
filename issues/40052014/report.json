@@ -2,8 +2,8 @@
   "id": "40052014",
   "url": "https://issues.chromium.org/issues/40052014",
   "title": "Security: UAF in the blink.mojom.SmsReceiverPtr interface",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebOTP",
   "os_platforms": [

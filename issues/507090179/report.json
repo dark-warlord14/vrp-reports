@@ -2,9 +2,9 @@
   "id": "507090179",
   "url": "https://issues.chromium.org/issues/507090179",
   "title": "Heap-buffer-overflow read in libavformat `mov_seek_stream` / `can_seek_to_key_sample` via a crafted HEVC MP4 and an HTMLMediaElement seek",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media>FFmpeg",
   "os_platforms": [
     "Linux",

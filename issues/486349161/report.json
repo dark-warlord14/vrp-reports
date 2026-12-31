@@ -2,9 +2,9 @@
   "id": "486349161",
   "url": "https://issues.chromium.org/issues/486349161",
   "title": "Stack buffer overflow in WebRTC ResamplerHelper::MaybeResample leads to renderer process crash via crafted SDP and Insertable Streams",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Android",

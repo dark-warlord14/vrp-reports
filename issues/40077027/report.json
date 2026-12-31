@@ -2,9 +2,9 @@
   "id": "40077027",
   "url": "https://issues.chromium.org/issues/40077027",
   "title": "cross-process memory address leak via sa_restorer",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals",
   "os_platforms": [
     "Linux"

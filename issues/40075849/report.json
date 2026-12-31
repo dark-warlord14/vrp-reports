@@ -2,8 +2,8 @@
   "id": "40075849",
   "url": "https://issues.chromium.org/issues/40075849",
   "title": "Security: Elevation of Privilege via Vulnerability in Keystone for macOS",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Updater",
   "os_platforms": [

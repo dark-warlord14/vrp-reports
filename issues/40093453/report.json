@@ -2,8 +2,8 @@
   "id": "40093453",
   "url": "https://issues.chromium.org/issues/40093453",
   "title": "OOB write in sw::VertexProgram::Program",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [

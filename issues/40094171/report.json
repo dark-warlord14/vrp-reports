@@ -2,9 +2,9 @@
   "id": "40094171",
   "url": "https://issues.chromium.org/issues/40094171",
   "title": "Security: CORS issue with Chrome Extensions",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>CORS, Platform>Extensions",
   "os_platforms": [
     "Linux",

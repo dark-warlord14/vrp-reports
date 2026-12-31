@@ -1,16 +1,16 @@
-# Use-After-Free via re-entrant attribute mutation during synchronous speculation-rules error dispatch
+# Heap-use-after-free read in `blink::Document::ProcessBaseElement` via re-entrant SpeculationRules error dispatch from `UpdateBaseURL`
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [506347575](https://issues.chromium.org/issues/506347575) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>DOM |
+| **Component** | Blink>Loader>Preload |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 150.0.7849.0 |
-| **Reporter** | pw...@gmail.com |
-| **Assignee** | db...@chromium.org |
+| **Reporter** | qw...@gmail.com |
+| **Assignee** | nh...@chromium.org |
 | **Created** | 2026-04-25 |
 | **Bounty** | $1,000.00 |
 

@@ -2,9 +2,9 @@
   "id": "40060702",
   "url": "https://issues.chromium.org/issues/40060702",
   "title": "Security: Draw Mouse Cursor to hide omni box",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Input, UI>HighDPI",
   "os_platforms": [
     "Linux",

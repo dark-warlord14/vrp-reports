@@ -2,9 +2,9 @@
   "id": "40062470",
   "url": "https://issues.chromium.org/issues/40062470",
   "title": "Security: Incognito Mode-specific external protocol prompts can be overlaid on other origins on Android.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>Intents, UI>Browser>Incognito",
   "os_platforms": [
     "Android"

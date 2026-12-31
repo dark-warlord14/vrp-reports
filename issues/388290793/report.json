@@ -2,8 +2,8 @@
   "id": "388290793",
   "url": "https://issues.chromium.org/issues/388290793",
   "title": "WebAssembly out-of-bounds memory access due to broken memory64 guard page assumptions",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

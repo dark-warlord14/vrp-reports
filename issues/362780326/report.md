@@ -1,13 +1,13 @@
-# WebAssembly OOB memory access due to cached memory index confusion
+# WebAssembly OOB memory access on SmiTagging<8> platforms due to i31.get_s sign extension
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [362780326](https://issues.chromium.org/issues/362780326) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>WebAssembly |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |
 | **Assignee** | jk...@chromium.org |
 | **Created** | 2024-08-29 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085645](https://issues.chromium.org/issues/40085645) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF, Internals>Sandbox>SiteIsolation |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | ro...@robwu.nl |

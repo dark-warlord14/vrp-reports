@@ -2,8 +2,8 @@
   "id": "40091185",
   "url": "https://issues.chromium.org/issues/40091185",
   "title": "Chrome exploit: WebAssembly type confusion + V8 OOB read + sandbox escape",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>JavaScript, Blink>JavaScript>WebAssembly",
   "os_platforms": [

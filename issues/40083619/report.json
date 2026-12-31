@@ -2,8 +2,8 @@
   "id": "40083619",
   "url": "https://issues.chromium.org/issues/40083619",
   "title": "Universal XSS in DocumentLoader::createWriterFor + full-chain exploit",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Downloads",
   "os_platforms": [

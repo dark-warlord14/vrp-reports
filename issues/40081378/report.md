@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081378](https://issues.chromium.org/issues/40081378) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Platform>Extensions, Platform>Extensions>API |
 | **Reporter** | ro...@robwu.nl |

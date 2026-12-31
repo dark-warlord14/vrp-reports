@@ -2,9 +2,9 @@
   "id": "40094021",
   "url": "https://issues.chromium.org/issues/40094021",
   "title": "Security: Invalid read. SEGV on CXFA_Graphics::FillPathWithShading",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

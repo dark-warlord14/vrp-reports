@@ -2,9 +2,9 @@
   "id": "40769704",
   "url": "https://issues.chromium.org/issues/40769704",
   "title": "Stack-buffer-overflow in spv::Builder::createMatrixConstructor",
-  "status": "Accepted",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P2",
   "component": "Internals>GPU>ANGLE, Internals>GPU>Internals",
   "os_platforms": [
     "Linux",

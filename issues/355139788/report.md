@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [355139788](https://issues.chromium.org/issues/355139788) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P4 |
 | **Component** | UI>Browser>Autofill>Payments |
 | **Platforms** | Android |
 | **Reporter** | jt...@gmail.com |

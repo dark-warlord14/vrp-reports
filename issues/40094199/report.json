@@ -2,9 +2,9 @@
   "id": "40094199",
   "url": "https://issues.chromium.org/issues/40094199",
   "title": "Security: Invalid read. SEGV on CXFA_Radial::Draw.",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

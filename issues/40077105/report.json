@@ -2,8 +2,8 @@
   "id": "40077105",
   "url": "https://issues.chromium.org/issues/40077105",
   "title": "Security: Possible path traversal in file_util::AbsolutePath (Windows XP/2K3)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Core",
   "os_platforms": [

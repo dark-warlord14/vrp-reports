@@ -2,9 +2,9 @@
   "id": "40064099",
   "url": "https://issues.chromium.org/issues/40064099",
   "title": "Security: Custom Tab Scroll Inference",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Scroll, UI>Browser>Mobile>CustomTabs",
   "os_platforms": [
     "Android"

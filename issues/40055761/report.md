@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055761](https://issues.chromium.org/issues/40055761) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Internals>Cast>UI, UI>Browser>Permissions>Prompts |
 | **Platforms** | Linux, Mac |
 | **Reporter** | ch...@gmail.com |

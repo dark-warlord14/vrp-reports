@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061865](https://issues.chromium.org/issues/40061865) |
-| **Status** | Fixed |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P3 |
 | **Component** | Blink>Animation, Blink>CSS |
 | **Platforms** | Linux, Windows |
 | **Reporter** | m....@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40053738",
   "url": "https://issues.chromium.org/issues/40053738",
   "title": " use-after-poison in blink::CanvasResourceHost::InitializeForRecording(canvas_resource_host.cc)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Canvas, Blink>Paint",
   "os_platforms": [

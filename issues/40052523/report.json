@@ -2,8 +2,8 @@
   "id": "40052523",
   "url": "https://issues.chromium.org/issues/40052523",
   "title": "Cross-domain content can be fetched from resources loaded by the content scheme",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Obsolete",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>SecurityFeature>CORS",
   "os_platforms": [

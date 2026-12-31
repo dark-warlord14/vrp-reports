@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [483771899](https://issues.chromium.org/issues/483771899) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>IFrameSandbox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2017-2371 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40946724](https://issues.chromium.org/issues/40946724) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen, UI>Browser>Mobile>TabStrip |
 | **Platforms** | Android |
 | **Reporter** | ch...@gmail.com |

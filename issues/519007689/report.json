@@ -2,8 +2,8 @@
   "id": "519007689",
   "url": "https://issues.chromium.org/issues/519007689",
   "title": "PDFium NameTree lookup-only path still truncates /Limits",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "PDFium",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "403792431",
   "url": "https://issues.chromium.org/issues/403792431",
   "title": " spoof file reads and writes Document using PIP",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Windows"

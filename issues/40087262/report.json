@@ -2,9 +2,9 @@
   "id": "40087262",
   "url": "https://issues.chromium.org/issues/40087262",
   "title": "Security: Heap-use-after-free in autofill::SaveCardBubbleViews::WindowClosing\t",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

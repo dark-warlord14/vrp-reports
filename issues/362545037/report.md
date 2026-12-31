@@ -1,15 +1,15 @@
-# Security: Android: URL spoofing in address bar if scheme is later in URL
+# Preview Link Android: URL spoofing in address bar if scheme is later in URL
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [362545037](https://issues.chromium.org/issues/362545037) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P1 |
-| **Component** | UI>Browser>Omnibox |
+| **Priority** | P3 |
+| **Component** | UI>Browser>Mobile>CustomTabs, UI>Browser>Mobile>PreviewTab |
 | **Platforms** | Android |
-| **Reporter** | al...@alesandroortiz.com |
-| **Assignee** | en...@google.com |
+| **Reporter** | hi...@gmail.com |
+| **Assignee** | ji...@chromium.org |
 | **Created** | 2024-08-27 |
 | **Bounty** | $8,500.00 |
 

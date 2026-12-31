@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40813839](https://issues.chromium.org/issues/40813839) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Obsolete |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | UI>Accessibility>Compatibility |
 | **Platforms** | Windows |
 | **Reporter** | fr...@gmail.com |

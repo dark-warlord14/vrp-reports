@@ -2,8 +2,8 @@
   "id": "40084202",
   "url": "https://issues.chromium.org/issues/40084202",
   "title": "Security: Heap-use-after-free in ProfileInfoCache::SetAuthInfoOfProfileAtIndex ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Profiles",
   "os_platforms": [

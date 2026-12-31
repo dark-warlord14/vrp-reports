@@ -2,8 +2,8 @@
   "id": "40058177",
   "url": "https://issues.chromium.org/issues/40058177",
   "title": "Security: heap-use-after-free in  TemplateURLRef::ParseHostAndSearchTermKey",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40087232",
   "url": "https://issues.chromium.org/issues/40087232",
   "title": "Security: Persistent pre and post login command execution as chronos user, with noexec bypass allowing any binary",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Enterprise, UI>Settings",
   "os_platforms": [

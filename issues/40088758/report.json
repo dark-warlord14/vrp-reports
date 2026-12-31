@@ -2,9 +2,9 @@
   "id": "40088758",
   "url": "https://issues.chromium.org/issues/40088758",
   "title": "blob:chrome-extension:-URLs should not bypass CSP in extension pages",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Platform>Extensions",
   "os_platforms": [
     "Linux",

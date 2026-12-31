@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [341208341](https://issues.chromium.org/issues/341208341) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Severity** | S4-Minimal |
+| **Priority** | P3 |
 | **Component** | Mobile>WebAPKs |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |

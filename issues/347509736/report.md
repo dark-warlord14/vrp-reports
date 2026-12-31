@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [347509736](https://issues.chromium.org/issues/347509736) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Geometry |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ja...@gmail.com |

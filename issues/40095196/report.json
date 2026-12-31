@@ -2,9 +2,9 @@
   "id": "40095196",
   "url": "https://issues.chromium.org/issues/40095196",
   "title": "Security: Code run by redirecting same-origin download to a javascript: URL gains user activation and bypasses CSP",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "Android",

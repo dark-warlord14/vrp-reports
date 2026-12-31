@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [353244363](https://issues.chromium.org/issues/353244363) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Services (Use Subcomponents)>Safebrowsing, UI>Browser>Downloads |
 | **Platforms** | Android |
 | **Reporter** | fa...@gmail.com |

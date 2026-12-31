@@ -2,8 +2,8 @@
   "id": "493319454",
   "url": "https://issues.chromium.org/issues/493319454",
   "title": "Heap buffer overflow in TFLite FullyConnectedPerChannel via WebNN quantized GEMM with wrong per-axis quantization dimension",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [

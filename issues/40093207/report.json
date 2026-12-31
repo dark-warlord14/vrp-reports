@@ -2,9 +2,9 @@
   "id": "40093207",
   "url": "https://issues.chromium.org/issues/40093207",
   "title": "Security: WebGL heap-buffer-overflow in clearBufferuiv()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU",
   "os_platforms": [
     "Android",

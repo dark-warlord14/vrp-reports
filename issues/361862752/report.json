@@ -2,8 +2,8 @@
   "id": "361862752",
   "url": "https://issues.chromium.org/issues/361862752",
   "title": "V8 Sandbox Bypass: compiled JS-to-WASM wrappers don't guard against `trusted_function_data` overwrites",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S3-Low",
   "priority": "P3",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

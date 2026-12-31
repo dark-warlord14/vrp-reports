@@ -2,8 +2,8 @@
   "id": "40094206",
   "url": "https://issues.chromium.org/issues/40094206",
   "title": "heap-use-after-free in AsyncCompileJob",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

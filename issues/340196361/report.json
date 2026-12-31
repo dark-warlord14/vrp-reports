@@ -2,8 +2,8 @@
   "id": "340196361",
   "url": "https://issues.chromium.org/issues/340196361",
   "title": "GPU process crash via WebGPU shader - UAF in GetIfCondition at BasicBlockUtils.cpp:810",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

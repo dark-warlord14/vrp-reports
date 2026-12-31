@@ -2,8 +2,8 @@
   "id": "40060151",
   "url": "https://issues.chromium.org/issues/40060151",
   "title": "Security: Bypass(1301873)Chrome for Android Hide Custom Fullscreen Toast View with Repeated  delayed Enter Fullscreen Request ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [

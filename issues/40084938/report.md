@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084938](https://issues.chromium.org/issues/40084938) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Blink>SecurityFeature>ContentSecurityPolicy |
 | **Platforms** | Mac |
 | **Reporter** | ia...@iancarrico.com |

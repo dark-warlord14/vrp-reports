@@ -4,13 +4,14 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503420438](https://issues.chromium.org/issues/503420438) |
-| **Status** | Verified |
-| **Severity** | Unknown |
-| **Priority** | P4 |
-| **Component** | Unknown |
-| **Platforms** | Windows |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
+| **Component** | Blink>Web Authentication (Passkeys & Security Keys) |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 147.0.0.0 |
 | **Reporter** | me...@gmail.com |
+| **Assignee** | ns...@chromium.org |
 | **Created** | 2026-04-17 |
 | **Bounty** | $3,000.00 |
 

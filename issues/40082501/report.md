@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082501](https://issues.chromium.org/issues/40082501) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Internals |
 | **Reporter** | sc...@gmail.com |
 | **Assignee** | yu...@chromium.org |

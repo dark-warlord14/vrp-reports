@@ -2,9 +2,9 @@
   "id": "487471101",
   "url": "https://issues.chromium.org/issues/487471101",
   "title": "Sandboxed iframe bypasses allow-popups restriction via CreateNewWindow Mojo IPC — browser has zero sandbox enforcement",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "40084831",
   "url": "https://issues.chromium.org/issues/40084831",
   "title": "Use-after-poison in content::WebMessagePortChannelImpl::OnMessage",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Core",
   "os_platforms": [

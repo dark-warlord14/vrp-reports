@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [507743677](https://issues.chromium.org/issues/507743677) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | UI>Browser>Mobile |
 | **Platforms** | Android |
 | **Reporter** | ad...@gmail.com |

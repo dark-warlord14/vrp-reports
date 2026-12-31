@@ -2,9 +2,9 @@
   "id": "479122455",
   "url": "https://issues.chromium.org/issues/479122455",
   "title": "Mini bar not rendering when omnibox is hidden on Pixel 8 and 9",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Mobile>Toolbar",
   "os_platforms": [
     "Android"

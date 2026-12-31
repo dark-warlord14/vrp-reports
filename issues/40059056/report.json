@@ -2,9 +2,9 @@
   "id": "40059056",
   "url": "https://issues.chromium.org/issues/40059056",
   "title": "Leaking window.length without opener reference. ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>COOP, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

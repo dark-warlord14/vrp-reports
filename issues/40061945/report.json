@@ -3,9 +3,9 @@
   "url": "https://issues.chromium.org/issues/40061945",
   "title": "Security:  stack-use-after-scope in dawn::native::CommandEncoder::BeginRenderPass",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
-  "component": "Internals>GPU>Dawn, Internals>Skia",
+  "severity": "S1-High",
+  "priority": "P3",
+  "component": "Internals>Skia",
   "os_platforms": [
     "Windows"
   ],

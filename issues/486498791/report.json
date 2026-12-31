@@ -2,9 +2,9 @@
   "id": "486498791",
   "url": "https://issues.chromium.org/issues/486498791",
   "title": "Signed integer overflow in UniqueTimestampCounter::Add leads to heap buffer underflow via negative array index",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>WebRTC>Video",
   "os_platforms": [
     "Android",

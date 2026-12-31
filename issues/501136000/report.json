@@ -2,8 +2,8 @@
   "id": "501136000",
   "url": "https://issues.chromium.org/issues/501136000",
   "title": "V8 Sandbox Bypass: double-free in HandleScope::Extend via concurrent JS stack printing from MainMarkingVisitor and ConcurrentMarkingVisitor",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092151](https://issues.chromium.org/issues/40092151) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P0 |
 | **Component** | Blink |
 | **Reporter** | sh...@gmail.com |
 | **Assignee** | ab...@chromium.org |

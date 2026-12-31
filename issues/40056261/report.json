@@ -2,9 +2,9 @@
   "id": "40056261",
   "url": "https://issues.chromium.org/issues/40056261",
   "title": "OpenXR VR session exits with Samsung mixed reality controllers",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebXR",
   "os_platforms": [
     "Windows"

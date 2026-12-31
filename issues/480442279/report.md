@@ -1,15 +1,16 @@
-# V8 Sandbox Bypass: UB in MessageHandler::GetMessage because of invalid MessageTemplate variant
+# V8 Undefined Behavior to Sandbox Bypass: Perfetto
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [480442279](https://issues.chromium.org/issues/480442279) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | v8...@gmail.com |
-| **Assignee** | sr...@google.com |
+| **Chrome Version** | V8 version 14.5.0 (candidate) |
+| **Reporter** | am...@gmail.com |
+| **Assignee** | om...@chromium.org |
 | **Created** | 2026-02-01 |
 | **Bounty** | $5,000.00 |
 

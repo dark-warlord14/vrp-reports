@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493952652](https://issues.chromium.org/issues/493952652) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Blink>CSS |
 | **Platforms** | Linux, ChromeOS |
 | **Chrome Version** | 146.0.7680.x |

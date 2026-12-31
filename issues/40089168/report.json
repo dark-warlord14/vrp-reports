@@ -2,9 +2,9 @@
   "id": "40089168",
   "url": "https://issues.chromium.org/issues/40089168",
   "title": "Stack-buffer-overflow in Runtime_CanonicalizeLanguageTag",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

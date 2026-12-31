@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [361862752](https://issues.chromium.org/issues/361862752) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

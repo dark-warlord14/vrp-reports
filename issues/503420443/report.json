@@ -2,8 +2,8 @@
   "id": "503420443",
   "url": "https://issues.chromium.org/issues/503420443",
   "title": "Missing lifetime check in SpdyStream::IncreaseRecvWindowSize leads to use-after-free in Network Service",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>HTTP2",
   "os_platforms": [

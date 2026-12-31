@@ -1,15 +1,15 @@
-# Mojo’s ChannelPosix incorrectly handles >128 file descriptors in a message, leading to fd confusion
+# AddressSanitizer: BUS on unknown address
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [483101823](https://issues.chromium.org/issues/483101823) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Intended Behavior |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Mojo |
-| **Platforms** | Android, Linux, ChromeOS |
-| **Reporter** | sa...@gmail.com |
-| **Assignee** | ff...@google.com |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | mu...@gmail.com |
+| **Assignee** | dc...@chromium.org |
 | **Created** | 2026-02-09 |
 | **Bounty** | $30,000.00 |
 

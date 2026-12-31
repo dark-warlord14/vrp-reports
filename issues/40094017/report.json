@@ -2,9 +2,9 @@
   "id": "40094017",
   "url": "https://issues.chromium.org/issues/40094017",
   "title": "Extension has an ability to execute script in New Tab Page",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Fuchsia",

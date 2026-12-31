@@ -2,9 +2,9 @@
   "id": "40051350",
   "url": "https://issues.chromium.org/issues/40051350",
   "title": "Security: Extension fingerprinting by detecting fetched resources",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>PerformanceAPIs>ResourceTiming, Platform>Extensions, Privacy",
   "os_platforms": [
     "Linux",

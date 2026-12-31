@@ -2,9 +2,9 @@
   "id": "382540635",
   "url": "https://issues.chromium.org/issues/382540635",
   "title": "Extension popup can appear over WebUSB permission prompt",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

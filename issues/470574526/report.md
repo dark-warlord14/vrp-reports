@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [470574526](https://issues.chromium.org/issues/470574526) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Network>Cookies, Platform>DevTools>Sources |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 143.0.0.0 |

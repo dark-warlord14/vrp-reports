@@ -2,9 +2,9 @@
   "id": "364773822",
   "url": "https://issues.chromium.org/issues/364773822",
   "title": "Non-error pages can reuse the error page policy container",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>PolicyContainer, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

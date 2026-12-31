@@ -2,8 +2,8 @@
   "id": "337998760",
   "url": "https://issues.chromium.org/issues/337998760",
   "title": "UAF in BackgroundProcessor::OnDataPipeReadable",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Bindings",
   "os_platforms": [

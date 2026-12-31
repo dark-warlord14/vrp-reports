@@ -2,9 +2,9 @@
   "id": "40056231",
   "url": "https://issues.chromium.org/issues/40056231",
   "title": "Crash in GL_GenerateMipmap method.",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Linux"

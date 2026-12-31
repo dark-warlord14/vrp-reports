@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [487522152](https://issues.chromium.org/issues/487522152) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Dawn |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

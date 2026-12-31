@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40076783](https://issues.chromium.org/issues/40076783) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals |
 | **Reporter** | at...@gmail.com |
 | **Assignee** | sc...@chromium.org |

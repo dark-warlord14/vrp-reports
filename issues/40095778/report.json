@@ -2,9 +2,9 @@
   "id": "40095778",
   "url": "https://issues.chromium.org/issues/40095778",
   "title": "Security: pdfium XFA CJX_Object::SetContent Use After Free",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Fuchsia",

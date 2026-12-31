@@ -2,9 +2,9 @@
   "id": "40057665",
   "url": "https://issues.chromium.org/issues/40057665",
   "title": "Security: Heap-use-after-free in feedback::FeedbackData::SendReport",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Profiles, UI>Browser>ReportAnIssue",
   "os_platforms": [
     "Linux",

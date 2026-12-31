@@ -2,9 +2,9 @@
   "id": "406631048",
   "url": "https://issues.chromium.org/issues/406631048",
   "title": "Copy as Curl (CMD) Leads to code execution on windows",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Windows"

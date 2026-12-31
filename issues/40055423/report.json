@@ -2,8 +2,8 @@
   "id": "40055423",
   "url": "https://issues.chromium.org/issues/40055423",
   "title": "Security: The Browser Process wrongly handle ACCEPT_BROKER_CLIENT message",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo>Core",
   "os_platforms": [

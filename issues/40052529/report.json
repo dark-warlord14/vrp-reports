@@ -2,9 +2,9 @@
   "id": "40052529",
   "url": "https://issues.chromium.org/issues/40052529",
   "title": "Security: OpenFileViaShell may open executables in the same directory with similar filenames unexpectedly ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

@@ -2,9 +2,9 @@
   "id": "40092636",
   "url": "https://issues.chromium.org/issues/40092636",
   "title": "Security: crosvm: integer overflow in PluginVcpu::handle_request",
-  "status": "Assigned",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P1",
   "component": "OS>Systems",
   "os_platforms": [
     "ChromeOS"

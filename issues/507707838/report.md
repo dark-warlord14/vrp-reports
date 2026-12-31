@@ -1,14 +1,14 @@
-# Potential UAF write in GPU process via glBufferData OOM on Android
+# GPU passthrough decoder UAF: DoBufferData GL error path skips mapped_buffer_map.erase()
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [507707838](https://issues.chromium.org/issues/507707838) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>Internals |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | vm...@google.com |
+| **Platforms** | Android, Linux, ChromeOS |
+| **Reporter** | pa...@gmail.com |
 | **Assignee** | sh...@google.com |
 | **Created** | 2026-04-29 |
 | **Bounty** | $25,000.00 |

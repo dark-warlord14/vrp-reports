@@ -2,8 +2,8 @@
   "id": "485945891",
   "url": "https://issues.chromium.org/issues/485945891",
   "title": "memory corruption in glsl::glslTypeGen::GetConstantByType leads to Android gpu crash",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40054164",
   "url": "https://issues.chromium.org/issues/40054164",
   "title": "uaf in  use-after-poison in blink::CanvasResourceHost::InitializeForRecording(canvas_resource_host.cc)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Canvas, Blink>Paint",
   "os_platforms": [

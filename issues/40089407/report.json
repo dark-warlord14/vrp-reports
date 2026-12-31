@@ -2,8 +2,8 @@
   "id": "40089407",
   "url": "https://issues.chromium.org/issues/40089407",
   "title": "Security: OOB Write in QuicStreamSequencerBuffer::OnStreamData",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>QUIC",
   "os_platforms": [

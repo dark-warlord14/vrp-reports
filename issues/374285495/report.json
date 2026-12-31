@@ -2,9 +2,9 @@
   "id": "374285495",
   "url": "https://issues.chromium.org/issues/374285495",
   "title": "Chrome iOS Address Bar Spoof Using 2 RTL (Arabic Characters) Subdomains",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

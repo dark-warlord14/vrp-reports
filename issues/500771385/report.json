@@ -2,8 +2,8 @@
   "id": "500771385",
   "url": "https://issues.chromium.org/issues/500771385",
   "title": "V8 Sandbox Bypass: Compiler-Eliminated CPT Tag Check",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

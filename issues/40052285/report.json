@@ -2,8 +2,8 @@
   "id": "40052285",
   "url": "https://issues.chromium.org/issues/40052285",
   "title": "Security: Browser_crash - heap-use-after-free in extensions::ChromeExtensionsBrowserClient::GetOriginalContext(content::BrowserContext*) ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Speech, Platform>Extensions>API",
   "os_platforms": [

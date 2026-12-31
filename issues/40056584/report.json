@@ -2,8 +2,8 @@
   "id": "40056584",
   "url": "https://issues.chromium.org/issues/40056584",
   "title": "Security: heap-use-after-free in WebDataRequestManager::RequestCompletedOnThread",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Autofill",
   "os_platforms": [

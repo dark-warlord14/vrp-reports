@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095719](https://issues.chromium.org/issues/40095719) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Bookmarks |
 | **Platforms** | Android |
 | **Reporter** | ja...@gmail.com |

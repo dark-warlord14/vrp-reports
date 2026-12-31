@@ -2,9 +2,9 @@
   "id": "40060076",
   "url": "https://issues.chromium.org/issues/40060076",
   "title": "Prevent server redirect to non web accessible resource",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

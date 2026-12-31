@@ -2,9 +2,9 @@
   "id": "40094390",
   "url": "https://issues.chromium.org/issues/40094390",
   "title": "Security: Chrome (Mac OS X) - Arbitrary File Permission Modification",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Mac"

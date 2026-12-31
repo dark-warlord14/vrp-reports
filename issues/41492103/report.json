@@ -2,9 +2,9 @@
   "id": "41492103",
   "url": "https://issues.chromium.org/issues/41492103",
   "title": "Security: Directory listing no-cors issue",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40088984",
   "url": "https://issues.chromium.org/issues/40088984",
   "title": "Security: PDFium Out-Of-Bounds Read in CJPX_Decoder::Decode",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

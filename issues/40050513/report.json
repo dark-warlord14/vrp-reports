@@ -2,9 +2,9 @@
   "id": "40050513",
   "url": "https://issues.chromium.org/issues/40050513",
   "title": "Security: URL bar spoofing on iOS with a very long URL",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

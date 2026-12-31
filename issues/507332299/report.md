@@ -1,15 +1,15 @@
-# Use-after-free in DevToolsRendererChannel::ForceDetachWorkerSessions via duplicate ChildTargetCreated for dedicated workers
+# Use-After-Free in DevTools EmulationHandler - dangling Unretained ScreenOrientationProvider callback
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [507332299](https://issues.chromium.org/issues/507332299) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2026-6919 |
-| **Reporter** | je...@gmail.com |
+| **Reporter** | sc...@gmail.com |
 | **Assignee** | yy...@chromium.org |
 | **Created** | 2026-04-28 |
 | **Bounty** | $26,000.00 |

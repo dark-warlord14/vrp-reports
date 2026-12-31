@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40074269](https://issues.chromium.org/issues/40074269) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | fa...@gmail.com |

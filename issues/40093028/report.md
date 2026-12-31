@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093028](https://issues.chromium.org/issues/40093028) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>ServiceWorker, Platform>Extensions, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | de...@gmail.com |

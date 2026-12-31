@@ -2,8 +2,8 @@
   "id": "40055890",
   "url": "https://issues.chromium.org/issues/40055890",
   "title": "Security: OOB read when window is closed while a link is being dragged over the tab strip",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip",
   "os_platforms": [

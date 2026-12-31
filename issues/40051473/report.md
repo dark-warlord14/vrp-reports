@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051473](https://issues.chromium.org/issues/40051473) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Messaging, Blink>WebAudio |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "499587071",
   "url": "https://issues.chromium.org/issues/499587071",
   "title": "Chromium crashes during xdg-desktop-portal screencast on Wayland KDE (Slack screen share)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Media>ScreenCapture",
   "os_platforms": [

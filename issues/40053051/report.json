@@ -2,9 +2,9 @@
   "id": "40053051",
   "url": "https://issues.chromium.org/issues/40053051",
   "title": "CSP frame-src bypass using: window.open + javascript-url + about:srcdoc + doubly-nested-iframe.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Linux",

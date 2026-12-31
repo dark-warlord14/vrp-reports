@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [384033062](https://issues.chromium.org/issues/384033062) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Selection |
 | **Platforms** | Android |
 | **Reporter** | al...@alesandroortiz.com |

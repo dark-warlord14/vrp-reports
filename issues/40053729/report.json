@@ -2,9 +2,9 @@
   "id": "40053729",
   "url": "https://issues.chromium.org/issues/40053729",
   "title": "Security: WebUSB permission dialog can appear over the wrong tab ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>USB, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "346898524",
   "url": "https://issues.chromium.org/issues/346898524",
   "title": "AddressSanitizer: heap-use-after-free on ScreenCaptureKitDeviceMac::ResetStreamTo",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>ScreenCapture",
   "os_platforms": [

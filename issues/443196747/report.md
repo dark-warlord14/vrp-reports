@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [443196747](https://issues.chromium.org/issues/443196747) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Services (Use Subcomponents)>Sync |
 | **Platforms** | Linux, Mac, Windows, iOS, ChromeOS |

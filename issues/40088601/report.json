@@ -2,8 +2,8 @@
   "id": "40088601",
   "url": "https://issues.chromium.org/issues/40088601",
   "title": "[wasm] OOB access in v8 wasm after Symbol.toPrimitive overwrite",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

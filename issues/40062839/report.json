@@ -2,8 +2,8 @@
   "id": "40062839",
   "url": "https://issues.chromium.org/issues/40062839",
   "title": "Segv on unknown address in v8::internal::TracedHandlesImpl::Create",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>GarbageCollection, Blink>ViewTransitions",
   "os_platforms": [

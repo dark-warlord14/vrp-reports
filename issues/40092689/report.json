@@ -2,9 +2,9 @@
   "id": "40092689",
   "url": "https://issues.chromium.org/issues/40092689",
   "title": "Security: Markup injection is possible in the Preview feature in the Developer Tools due to mishandling of URI encoded strings",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",

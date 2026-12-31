@@ -2,9 +2,9 @@
   "id": "467270655",
   "url": "https://issues.chromium.org/issues/467270655",
   "title": "V8 SBX bypass: Perfetto Heap-Buffer-Overflow",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

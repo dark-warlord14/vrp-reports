@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083572](https://issues.chromium.org/issues/40083572) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Blink>SecurityFeature>ContentSecurityPolicy |
 | **Reporter** | x....@googlemail.com |
 | **Assignee** | mk...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "40052921",
   "url": "https://issues.chromium.org/issues/40052921",
   "title": "Security: UAF in ImageDecoderExternal due to iterator invalidation",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Bindings, Blink>Media>WebCodecs",
   "os_platforms": [

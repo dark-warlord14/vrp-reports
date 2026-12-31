@@ -2,8 +2,8 @@
   "id": "367755363",
   "url": "https://issues.chromium.org/issues/367755363",
   "title": "UAF in AIContextBoundObjectSet::GetFromContext",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>AI",
   "os_platforms": [

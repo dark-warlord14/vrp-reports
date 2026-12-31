@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41484271](https://issues.chromium.org/issues/41484271) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>WebSQL, Internals>Storage>SQLite |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

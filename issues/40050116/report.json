@@ -2,9 +2,9 @@
   "id": "40050116",
   "url": "https://issues.chromium.org/issues/40050116",
   "title": "Security: heap overflow in radf4_ps",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>Audio, Blink>WebAudio",
   "os_platforms": [
     "Windows"

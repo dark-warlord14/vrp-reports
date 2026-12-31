@@ -2,9 +2,9 @@
   "id": "363640098",
   "url": "https://issues.chromium.org/issues/363640098",
   "title": "Security: Download notification can hide 'Press Esc to exit fullscreen and see download' warning",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>Bubbles>Download",
   "os_platforms": [
     "Mac"

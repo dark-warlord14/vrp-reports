@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091690](https://issues.chromium.org/issues/40091690) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Internals>Network>Cookies |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pr...@gmail.com |

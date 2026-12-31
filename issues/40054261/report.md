@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054261](https://issues.chromium.org/issues/40054261) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser, UI>Browser>Omnibox |
 | **Platforms** | Linux |

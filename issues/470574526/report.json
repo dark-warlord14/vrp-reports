@@ -2,9 +2,9 @@
   "id": "470574526",
   "url": "https://issues.chromium.org/issues/470574526",
   "title": "DevTools Sources panel with Service Worker causes POST to be resent bypassing SameSite=Strict",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>Cookies, Platform>DevTools>Sources",
   "os_platforms": [
     "Linux",

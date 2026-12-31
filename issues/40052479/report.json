@@ -2,9 +2,9 @@
   "id": "40052479",
   "url": "https://issues.chromium.org/issues/40052479",
   "title": "Security: Full screen notification overlap on Windows and Linux (take two)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Linux",

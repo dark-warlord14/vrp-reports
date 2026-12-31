@@ -2,9 +2,9 @@
   "id": "495864169",
   "url": "https://issues.chromium.org/issues/495864169",
   "title": "heap-use-after-free in XNNPACK widen_fp16_accumulators",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

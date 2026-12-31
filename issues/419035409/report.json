@@ -2,9 +2,9 @@
   "id": "419035409",
   "url": "https://issues.chromium.org/issues/419035409",
   "title": "Malicious Site can Steal Other Site's Downloads",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Mac",

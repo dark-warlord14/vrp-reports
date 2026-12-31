@@ -2,8 +2,8 @@
   "id": "40059251",
   "url": "https://issues.chromium.org/issues/40059251",
   "title": "Security: Browser-side origin confusion for javascript/data URLs opened in a new window/tab by cross-origin iframe",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Navigation, UI>Browser>Permissions",
   "os_platforms": [

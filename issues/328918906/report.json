@@ -2,8 +2,8 @@
   "id": "328918906",
   "url": "https://issues.chromium.org/issues/328918906",
   "title": "heap-use-after-free heap-use-after-free media\\audio\\audio_renderer_mixer_manager.cc:228 in blink::AudioRendererMixerManager::ReturnMixer",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>Audio, Blink>WebAudio",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40057691",
   "url": "https://issues.chromium.org/issues/40057691",
   "title": "Security: Chrome for Android Prevent Back Button to Exit Fullscreen Mode using Text Selection",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen, UI>Browser>Selection",
   "os_platforms": [
     "Android"

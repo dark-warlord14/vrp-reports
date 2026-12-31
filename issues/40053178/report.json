@@ -2,9 +2,9 @@
   "id": "40053178",
   "url": "https://issues.chromium.org/issues/40053178",
   "title": "UAF in devtools",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux"

@@ -2,9 +2,9 @@
   "id": "40065759",
   "url": "https://issues.chromium.org/issues/40065759",
   "title": "Security: Cursor hijacking mitigation bypass if iframe's content area is outside the top-layer content area",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CSS, Blink>HTML>IFrame, Blink>Input",
   "os_platforms": [
     "Android",

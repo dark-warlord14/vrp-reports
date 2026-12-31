@@ -2,9 +2,9 @@
   "id": "40910758",
   "url": "https://issues.chromium.org/issues/40910758",
   "title": "Security: Chrome desktop on MacOS allows websites to access a folder contains system files",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Mac"

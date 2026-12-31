@@ -2,8 +2,8 @@
   "id": "40054989",
   "url": "https://issues.chromium.org/issues/40054989",
   "title": "Security: Use after free in V8",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>GarbageCollection",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40094293",
   "url": "https://issues.chromium.org/issues/40094293",
   "title": "DCHECK failure in 0 <= index && index < node->op()->ValueInputCount() in node-properties.cc",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

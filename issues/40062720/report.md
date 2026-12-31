@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062720](https://issues.chromium.org/issues/40062720) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>HTML>Parser |
 | **Platforms** | Linux, Mac |
 | **Reporter** | cl...@chromium.org |

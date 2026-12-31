@@ -2,9 +2,9 @@
   "id": "40054929",
   "url": "https://issues.chromium.org/issues/40054929",
   "title": "security: click-to-call across devices has inconsistent escaping & URL validation",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "UI>Browser>Sharing",
   "os_platforms": [
     "Android",

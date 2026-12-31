@@ -2,9 +2,9 @@
   "id": "350256139",
   "url": "https://issues.chromium.org/issues/350256139",
   "title": "Pip window can cover PWA Install Dialogue",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>WebAppInstalls",
   "os_platforms": [
     "Windows"

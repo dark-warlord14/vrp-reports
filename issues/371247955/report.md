@@ -1,14 +1,14 @@
-# GPU process crash via WebGPU shader - UAF in ProcessValue at DxilValueCache.cpp:555
+# crash in llvm::Value::getValueID
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [371247955](https://issues.chromium.org/issues/371247955) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>WebGPU, Dawn>Tint, Internals>GPU>Dawn, Internals>GPU>Tint |
 | **Platforms** | Windows |
-| **Reporter** | wg...@gmail.com |
+| **Reporter** | ha...@gmail.com |
 | **Assignee** | am...@google.com |
 | **Created** | 2024-10-04 |
 | **Bounty** | $10,000.00 |

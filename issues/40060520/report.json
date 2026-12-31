@@ -2,10 +2,10 @@
   "id": "40060520",
   "url": "https://issues.chromium.org/issues/40060520",
   "title": "Security:  access-violation on unknown address 0x12dfa490bbaa in dawn::native::TextureBase::TextureBase(browser process) ",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
-  "component": "Internals>GPU>Dawn, Internals>Skia>Compositing",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
+  "component": "Internals>Skia>Compositing",
   "os_platforms": [
     "Windows"
   ],

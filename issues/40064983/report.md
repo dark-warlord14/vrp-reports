@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40064983](https://issues.chromium.org/issues/40064983) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Compiler |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | be...@gmail.com |

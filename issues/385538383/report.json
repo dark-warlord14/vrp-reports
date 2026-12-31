@@ -2,8 +2,8 @@
   "id": "385538383",
   "url": "https://issues.chromium.org/issues/385538383",
   "title": "Hard coded storage bucket URL in Chrome allows for malicious Javascript / HTML to be run on numerous users without they knowledge",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>HaTS",
   "os_platforms": [

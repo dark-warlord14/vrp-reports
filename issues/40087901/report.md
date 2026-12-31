@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087901](https://issues.chromium.org/issues/40087901) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>XML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

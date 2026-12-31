@@ -1,15 +1,15 @@
-# Heap-use-after-free in VerticalTabDragHandlerImpl::ContinueDrag
+# Use-After-Free in VerticalTabDragHandlerImpl::ContinueDrag via nested message loop
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495973592](https://issues.chromium.org/issues/495973592) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | UI>Browser>TopChrome>TabStrip |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 147.0.7725.0 |
-| **Reporter** | ch...@gmail.com |
+| **Reporter** | vm...@google.com |
 | **Assignee** | al...@google.com |
 | **Created** | 2026-03-25 |
 | **Bounty** | $1,000.00 |

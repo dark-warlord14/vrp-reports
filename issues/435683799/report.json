@@ -2,8 +2,8 @@
   "id": "435683799",
   "url": "https://issues.chromium.org/issues/435683799",
   "title": "heap-buffer-overflow in ANGLE for Chromium on MacOS",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40060030",
   "url": "https://issues.chromium.org/issues/40060030",
   "title": "AddressSanitizer: heap-use-after-free html_element.cc:1802 in blink::HTMLElement::offsetTopForBindin",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DOM",
   "os_platforms": [

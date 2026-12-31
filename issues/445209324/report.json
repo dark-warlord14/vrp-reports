@@ -2,9 +2,9 @@
   "id": "445209324",
   "url": "https://issues.chromium.org/issues/445209324",
   "title": "V8 Sandbox Bypass: AAW/PC control by dispatching CEntry and CCall functions",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "40084343",
   "url": "https://issues.chromium.org/issues/40084343",
   "title": "Security: Cisco Talos Security Advisory for Google chrome product - TALOS-CAN-0174",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

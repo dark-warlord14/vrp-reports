@@ -2,8 +2,8 @@
   "id": "40076791",
   "url": "https://issues.chromium.org/issues/40076791",
   "title": "Security: memory corruption with webgl on linux intel driver",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals, Internals>GPU",
   "os_platforms": [

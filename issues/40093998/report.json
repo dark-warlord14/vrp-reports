@@ -2,9 +2,9 @@
   "id": "40093998",
   "url": "https://issues.chromium.org/issues/40093998",
   "title": "Security: Possible to override browser-initiated navigation using WindowClient.navigate",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>ServiceWorker, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

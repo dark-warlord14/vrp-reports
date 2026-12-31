@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [367764861](https://issues.chromium.org/issues/367764861) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Layout>Ruby |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

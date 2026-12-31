@@ -2,8 +2,8 @@
   "id": "40082159",
   "url": "https://issues.chromium.org/issues/40082159",
   "title": "Heap-buffer-overflow in SI8_opaque_D32_nofilter_DX",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

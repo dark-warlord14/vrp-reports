@@ -1,14 +1,14 @@
-# V8 Sandbox Bypass: Attacker manipulation of ArrayBufferSweeper linked lists results in dangling ArrayBufferExtension pointers
+# V8 Liftoff EPT extension handle swap: same-type substitution in sandbox heap causes DetachInternal to free wrong BackingStore. UAF on native heap outside V8 sandbox. 3/3 runs confirmed.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [497442789](https://issues.chromium.org/issues/497442789) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>Bindings, Blink>JavaScript>GarbageCollection, Infra>Client>V8 |
 | **Platforms** | Linux |
-| **Reporter** | ma...@popax21.dev |
+| **Reporter** | je...@gmail.com |
 | **Assignee** | ml...@chromium.org |
 | **Created** | 2026-03-29 |
 | **Bounty** | $20,000.00 |

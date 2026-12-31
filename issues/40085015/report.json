@@ -2,9 +2,9 @@
   "id": "40085015",
   "url": "https://issues.chromium.org/issues/40085015",
   "title": "Security: Hijack navigation and spoofed alert dialog via. unbeforeload ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

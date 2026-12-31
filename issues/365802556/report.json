@@ -2,9 +2,9 @@
   "id": "365802556",
   "url": "https://issues.chromium.org/issues/365802556",
   "title": "Security: Potential Use-After-Free in GetAttrSubstitutionValue\n",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>CSS",
   "os_platforms": [
     "Linux",

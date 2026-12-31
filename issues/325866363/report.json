@@ -2,8 +2,8 @@
   "id": "325866363",
   "url": "https://issues.chromium.org/issues/325866363",
   "title": "Security: Signal SIGSEGV in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

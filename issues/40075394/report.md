@@ -1,15 +1,15 @@
-# Security: Google Chrome MetalCompiler OOB Access Vulnerability
+# Security: WebGL ANGLE MTLCompilerService OOB Write
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40075394](https://issues.chromium.org/issues/40075394) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebGL, Internals>GPU, Internals>GPU>ANGLE |
 | **Platforms** | Mac |
 | **Reporter** | pw...@gmail.com |
-| **Assignee** | ge...@chromium.org |
+| **Assignee** | kb...@chromium.org |
 | **Created** | 2023-10-22 |
 | **Bounty** | $7,000.00 |
 

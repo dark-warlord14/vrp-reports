@@ -2,8 +2,8 @@
   "id": "40094318",
   "url": "https://issues.chromium.org/issues/40094318",
   "title": "Integer overflow in libANGLE that results in memory corruption in GPU process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

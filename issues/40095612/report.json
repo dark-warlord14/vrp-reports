@@ -2,8 +2,8 @@
   "id": "40095612",
   "url": "https://issues.chromium.org/issues/40095612",
   "title": "UAP in SetDispatchContext",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo>Bindings",
   "os_platforms": [

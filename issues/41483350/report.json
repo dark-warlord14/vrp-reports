@@ -2,9 +2,9 @@
   "id": "41483350",
   "url": "https://issues.chromium.org/issues/41483350",
   "title": "Security: Heap-use-after-free in Accessibility",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Accessibility",
   "os_platforms": [
     "Android",

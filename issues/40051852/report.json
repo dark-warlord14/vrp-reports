@@ -2,8 +2,8 @@
   "id": "40051852",
   "url": "https://issues.chromium.org/issues/40051852",
   "title": "use after free in mojom::ClipboardHost",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DataTransfer, Internals>Core, Internals>TaskScheduling",
   "os_platforms": [

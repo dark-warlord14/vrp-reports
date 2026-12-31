@@ -2,8 +2,8 @@
   "id": "426480606",
   "url": "https://issues.chromium.org/issues/426480606",
   "title": "open link in split view view leads to the origin of an external protocol handler prompt obscured (Windows)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>SplitView",
   "os_platforms": [

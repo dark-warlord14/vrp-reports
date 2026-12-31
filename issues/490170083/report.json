@@ -2,8 +2,8 @@
   "id": "490170083",
   "url": "https://issues.chromium.org/issues/490170083",
   "title": "ANGLE BlitGL copySubTextureCPUReadback Controlled Heap Overflow via Unsynchronized PACK_ROW_LENGTH",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

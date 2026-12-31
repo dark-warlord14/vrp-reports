@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087567](https://issues.chromium.org/issues/40087567) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Internationalization |
 | **CVE IDs** | CVE-2017-5076, CVE-2017-7764 |
 | **Reporter** | sa...@erbbysam.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089312](https://issues.chromium.org/issues/40089312) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox, UI>Internationalization |
 | **Platforms** | Mac, Windows |
 | **Reporter** | jf...@gmail.com |

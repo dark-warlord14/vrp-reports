@@ -2,9 +2,9 @@
   "id": "40059762",
   "url": "https://issues.chromium.org/issues/40059762",
   "title": "'unsafe-inline' is not ignored even though 'strict-dynamic' is specified in dafault-src.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Windows"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40078225](https://issues.chromium.org/issues/40078225) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>SSL |
 | **Reporter** | ka...@gmail.com |
 | **Assignee** | ag...@chromium.org |

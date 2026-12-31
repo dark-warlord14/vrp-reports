@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092636](https://issues.chromium.org/issues/40092636) |
-| **Status** | Assigned |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P1 |
 | **Component** | OS>Systems |
 | **Platforms** | ChromeOS |
 | **Reporter** | al...@gmail.com |

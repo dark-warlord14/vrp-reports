@@ -2,8 +2,8 @@
   "id": "397720949",
   "url": "https://issues.chromium.org/issues/397720949",
   "title": "Some Float16Array Built-ins Fail to Account for Side Effects Causing Array OOB Access",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

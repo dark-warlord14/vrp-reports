@@ -2,8 +2,8 @@
   "id": "40092911",
   "url": "https://issues.chromium.org/issues/40092911",
   "title": "Heap-use-after-free in CPDF_OCContext::CheckOCGVisible",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

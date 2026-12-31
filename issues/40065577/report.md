@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065577](https://issues.chromium.org/issues/40065577) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
-| **Component** | Enterprise>Connectors |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
+| **Component** | Enterprise>Threat protection |
 | **Platforms** | Mac |
 | **Reporter** | me...@gmail.com |
 | **Assignee** | se...@chromium.org |

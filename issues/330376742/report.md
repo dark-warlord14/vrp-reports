@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [330376742](https://issues.chromium.org/issues/330376742) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Enterprise>BrowserSwitcher |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | ol...@gmail.com |

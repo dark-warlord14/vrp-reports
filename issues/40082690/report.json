@@ -2,8 +2,8 @@
   "id": "40082690",
   "url": "https://issues.chromium.org/issues/40082690",
   "title": "UNKNOWN in _CMapLookupCallback",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

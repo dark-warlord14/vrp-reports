@@ -2,8 +2,8 @@
   "id": "492735369",
   "url": "https://issues.chromium.org/issues/492735369",
   "title": "Use-After-Free in AsyncTaskManager::WaitAllPendingTasks Due to Early Task Destruction in GPU Process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

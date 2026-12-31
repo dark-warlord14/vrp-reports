@@ -2,9 +2,9 @@
   "id": "347588491",
   "url": "https://issues.chromium.org/issues/347588491",
   "title": "Permission Element overlay and tapjacking",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Geometry, Blink>PermissionsAPI, Internals>Permissions>PermissionElement, UI>Browser>Permissions, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

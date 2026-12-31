@@ -2,9 +2,9 @@
   "id": "464173573",
   "url": "https://issues.chromium.org/issues/464173573",
   "title": "KeyframeEffect constructor leaks UA shadow root.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Animation",
   "os_platforms": [
     "Android",

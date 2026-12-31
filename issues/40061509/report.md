@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061509](https://issues.chromium.org/issues/40061509) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Platforms** | Mac |
 | **CVE IDs** | CVE-2021-1810, CVE-2021-30657, CVE-2022-22616, CVE-2022-32910 |

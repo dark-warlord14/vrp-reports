@@ -2,8 +2,8 @@
   "id": "487444459",
   "url": "https://issues.chromium.org/issues/487444459",
   "title": "OOB Write in CalculateNPOTTwiddleSparsePageMap3D cause android chrome gpu crash",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

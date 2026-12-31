@@ -2,8 +2,8 @@
   "id": "40062829",
   "url": "https://issues.chromium.org/issues/40062829",
   "title": "Security: Debug check failed: kCanBeWeak || (!IsSmi() == HAS_STRONG_HEAP_OBJECT_TAG(ptr_))",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S3-Low",
   "priority": "P3",
   "component": "Blink>JavaScript",
   "os_platforms": [

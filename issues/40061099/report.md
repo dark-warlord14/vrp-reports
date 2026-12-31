@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061099](https://issues.chromium.org/issues/40061099) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Linux |
 | **Reporter** | em...@gmail.com |

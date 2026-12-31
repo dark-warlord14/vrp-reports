@@ -2,8 +2,8 @@
   "id": "40052054",
   "url": "https://issues.chromium.org/issues/40052054",
   "title": "Security: missing the -0 case when intersecting and computing the Type::Range in NumberMax",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

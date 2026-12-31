@@ -2,9 +2,9 @@
   "id": "40053323",
   "url": "https://issues.chromium.org/issues/40053323",
   "title": "Security: Debug check failed: IrOpcode::IsInlineeOpcode(node->opcode()).",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Android",

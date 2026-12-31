@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [477876507](https://issues.chromium.org/issues/477876507) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Services (Use Subcomponents)>Chromoting |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |

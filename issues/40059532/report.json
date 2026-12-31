@@ -2,9 +2,9 @@
   "id": "40059532",
   "url": "https://issues.chromium.org/issues/40059532",
   "title": "Security: Keystroke side-channel leakage ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "IO>Keyboard",
   "os_platforms": [
     "Android",

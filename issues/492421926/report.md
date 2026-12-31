@@ -1,15 +1,15 @@
-# OOB read in TFLite TransposeConvV2
+# OOB Write in the TFLite Concatenation
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492421926](https://issues.chromium.org/issues/492421926) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | Blink>WebML |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |
-| **Assignee** | ju...@intel.com |
+| **Assignee** | ph...@chromium.org |
 | **Created** | 2026-03-13 |
 | **Bounty** | $3,000.00 |
 

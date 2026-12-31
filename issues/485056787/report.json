@@ -2,9 +2,9 @@
   "id": "485056787",
   "url": "https://issues.chromium.org/issues/485056787",
   "title": "UAF in RouteMatching",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Images>Codecs",
   "os_platforms": [
     "Linux",

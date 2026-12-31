@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [370069678](https://issues.chromium.org/issues/370069678) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>CacheStorage |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |

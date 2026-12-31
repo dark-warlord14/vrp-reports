@@ -2,9 +2,9 @@
   "id": "480122167",
   "url": "https://issues.chromium.org/issues/480122167",
   "title": "V8 Sandbox Bypass: UAF in Temporal.PlainDate.prototype.with",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

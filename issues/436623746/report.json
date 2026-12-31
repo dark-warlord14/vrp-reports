@@ -2,9 +2,9 @@
   "id": "436623746",
   "url": "https://issues.chromium.org/issues/436623746",
   "title": "Signal SIGABRT in v8",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

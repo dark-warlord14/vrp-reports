@@ -2,9 +2,9 @@
   "id": "40086896",
   "url": "https://issues.chromium.org/issues/40086896",
   "title": "Security: Chrome extension is disabled by crafted chrome-extension:// URL",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Windows"

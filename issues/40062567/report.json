@@ -2,9 +2,9 @@
   "id": "40062567",
   "url": "https://issues.chromium.org/issues/40062567",
   "title": "Security: Android Text Selection Menu Able to Overlap Fullscreen Notification Toast",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Android"

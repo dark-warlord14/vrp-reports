@@ -1,14 +1,14 @@
-# Improper handling of side-effects of CopyFastSmiOrObjectElements in LateLoadElimination leads to a fake object / arbitrary write primitive
+# V8 TurboShaft LateLoadElimination: AllocateOp and JSStackCheck Bypass Map Invalidation Fix
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513060309](https://issues.chromium.org/issues/513060309) |
-| **Status** | Assigned |
+| **Status** | Not Reproducible |
 | **Severity** | S4-Minimal |
-| **Priority** | P1 |
-| **Component** | Blink>JavaScript>Compiler>Maglev |
+| **Priority** | P4 |
+| **Component** | Blink>JavaScript>Compiler>Turboshaft |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | bj...@neodyme.io |
+| **Reporter** | tr...@gmail.com |
 | **Assignee** | ni...@chromium.org |
 | **Created** | 2026-05-14 |
 | **Bounty** | $11,000.00 |

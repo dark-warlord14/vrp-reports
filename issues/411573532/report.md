@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [411573532](https://issues.chromium.org/issues/411573532) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Animation, Internals>Services>Viz |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

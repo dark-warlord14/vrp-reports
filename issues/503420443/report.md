@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503420443](https://issues.chromium.org/issues/503420443) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Network>HTTP2 |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

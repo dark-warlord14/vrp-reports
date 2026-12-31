@@ -2,9 +2,9 @@
   "id": "40093477",
   "url": "https://issues.chromium.org/issues/40093477",
   "title": "Security: Origin header-based CSRF protection bypass",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>Submission, Blink>SecurityFeature, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

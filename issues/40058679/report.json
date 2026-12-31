@@ -2,8 +2,8 @@
   "id": "40058679",
   "url": "https://issues.chromium.org/issues/40058679",
   "title": "Security: Heap-use-after-free in NearbyShareAction::HandleKeyboardEvent",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebShare",
   "os_platforms": [
