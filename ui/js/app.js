@@ -21,6 +21,11 @@ const App = {
     async init() {
         this.md = window.markdownit({ html: false, linkify: true, breaks: true });
         this.deployMode = document.querySelector('meta[name="vrp-deploy-mode"]')?.content || 'local';
+        // The build stamps the data with a version, so a browser never reuses data from an older deploy.
+        const dv = document.querySelector('meta[name="vrp-data-version"]')?.content;
+        this.dataVersion = dv ? `?v=${encodeURIComponent(dv)}` : '';
+        const year = document.querySelector('[data-year]');
+        if (year) year.textContent = new Date().getFullYear();
 
         // Show skeleton while loading
         document.getElementById('app').innerHTML = Components.listSkeleton();
@@ -33,8 +38,8 @@ const App = {
     async loadData() {
         try {
             const [indexRes, statsRes] = await Promise.all([
-                fetch('/data/index.json'),
-                fetch('/data/stats.json'),
+                fetch('/data/index.json' + this.dataVersion),
+                fetch('/data/stats.json' + this.dataVersion),
             ]);
             if (!indexRes.ok) throw new Error(`Failed to load index (HTTP ${indexRes.status})`);
             this.data = await indexRes.json();
@@ -72,13 +77,13 @@ const App = {
         const isListView = hash === '#/' || hash.startsWith('#/?');
 
         // Update nav active state
-        document.querySelectorAll('.nav-link').forEach(el => {
-            el.classList.toggle('active',
-                (hash.startsWith('#/stats') && el.dataset.nav === 'stats') ||
+        document.querySelectorAll('.sd-tabs a[data-nav]').forEach(el => {
+            const on = (hash.startsWith('#/stats') && el.dataset.nav === 'stats') ||
                 (isListView && el.dataset.nav === 'list') ||
-                (hash.startsWith('#/report/') && el.dataset.nav === 'list')
-            );
+                (hash.startsWith('#/report/') && el.dataset.nav === 'list');
+            if (on) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
         });
+        this.setTitle(hash.startsWith('#/stats') ? 'Stats' : '');
 
         if (hash.startsWith('#/report/')) {
             const id = hash.split('/')[2];
@@ -90,6 +95,18 @@ const App = {
             this.parseState(hash);
             this.showList();
         }
+    },
+
+    // Browser tab title: "<page> · Chromium VRP archive", or the site title on the list.
+    setTitle(page) {
+        const site = 'Chromium VRP archive';
+        document.title = page ? `${page} · ${site}` : `${site} · Shantanu Ghumade`;
+    },
+
+    // A click anywhere on a row opens it. A click on the link itself, or with a modifier key, is left to the browser.
+    rowClick(event, href) {
+        if (event.target.closest('a') || event.metaKey || event.ctrlKey || event.shiftKey) return;
+        location.hash = href;
     },
 
     // Parse filter/sort/page from URL hash: #/?q=v8&year=2024&sort=bounty_amount:desc&page=2
@@ -176,7 +193,7 @@ const App = {
             : 'No reports match your filters.';
 
         app.innerHTML = `
-            <h1>Reports</h1>
+            <h1 class="sd-h1">Reports</h1>
             <div class="stats-bar sd-stats">
                 ${Components.statCard('Total Reports', filtered.length)}
                 ${Components.statCard('Total Bounty', '$' + Math.round(totalBounty).toLocaleString())}
@@ -208,8 +225,8 @@ const App = {
                     <option value="">All Statuses</option>
                     ${statuses.map(s => `<option value="${s}" ${this.filters.status === s ? 'selected' : ''}>${Components.escapeHtml(s)} (${statusCounts.get(s) || 0})</option>`).join('')}
                 </select>
-                ${hasActiveFilters ? `<button class="outline small clear-btn sd-btn-quiet" onclick="App.clearFilters()">Clear filters</button>` : ''}
-                <button class="outline small sd-btn-quiet" onclick="App.exportCSV()" title="Export filtered results as CSV">Export CSV</button>
+                ${hasActiveFilters ? `<button class="sd-btn-quiet" onclick="App.clearFilters()">Clear filters</button>` : ''}
+                <button class="sd-btn-quiet" onclick="App.exportCSV()" title="Export filtered results as CSV">Export CSV</button>
             </div>
 
             <div class="result-count">${resultCount}</div>
@@ -231,12 +248,9 @@ const App = {
                             ? '<tr><td colspan="6" style="text-align:center;padding:3rem 0;color:var(--fg-muted);font-family:var(--mono);letter-spacing:.08em;">No reports match your filters.</td></tr>'
                             : ''}
                         ${pageData.map(r => `
-                            <tr onclick="location.hash='#/report/${r.id}'"
-                                tabindex="0"
-                                onkeydown="if(event.key==='Enter')location.hash='#/report/${r.id}'"
-                                aria-label="Report ${r.id}: ${Components.escapeHtml(r.title || 'Untitled')}">
+                            <tr data-href="#/report/${r.id}" onclick="App.rowClick(event, '#/report/${r.id}')">
                                 <td class="col-id sd-num"><code>${this.highlight(r.id || '', terms)}</code></td>
-                                <td class="col-title">${this.highlight(r.title || 'Untitled', terms)}</td>
+                                <td class="col-title"><a class="sd-rowlink" href="#/report/${r.id}">${this.highlight(r.title || 'Untitled', terms)}</a></td>
                                 <td class="col-severity">${Components.severityBadge(r.severity)}</td>
                                 <td class="col-bounty">${Components.bountyBadge(r.bounty_amount)}</td>
                                 <td class="col-status">${Components.statusBadge(r.status)}</td>
@@ -275,7 +289,7 @@ const App = {
         const sorted = this.currentSort.field === field;
         const arrow = sorted ? (this.currentSort.dir === 'asc' ? '&#9650;' : '&#9660;') : '&#8597;';
         const ariaSort = sorted ? (this.currentSort.dir === 'asc' ? 'ascending' : 'descending') : 'none';
-        return `<th class="${cls} ${sorted ? 'sorted' : ''}"
+        return `<th class="sortable ${cls} ${sorted ? 'sorted' : ''}"
             onclick="App.onSort('${field}')"
             aria-sort="${ariaSort}">
             ${label}<span class="sort-arrow">${arrow}</span>
@@ -468,8 +482,8 @@ const App = {
 
         try {
             const fetches = [
-                fetch(`/data/issues/${id}/report.json`),
-                fetch(`/data/issues/${id}/report.md`),
+                fetch(`/data/issues/${id}/report.json${this.dataVersion}`),
+                fetch(`/data/issues/${id}/report.md${this.dataVersion}`),
             ];
             // raw_updates.json is not deployed in static mode (Cloudflare Pages)
             if (this.deployMode !== 'static') {
@@ -526,8 +540,23 @@ const App = {
         }
     },
 
+    // report.md starts with the title and a table of the same fields shown above the report.
+    // Drop both, so the page does not say everything twice.
+    stripReportHeader(md) {
+        const lines = md.replace(/\r\n/g, '\n').split('\n');
+        let i = 0;
+        while (i < lines.length && !lines[i].trim()) i++;
+        if (!/^#\s/.test(lines[i] || '')) return md;
+        i++;
+        while (i < lines.length && !lines[i].trim()) i++;
+        if (!/^\|/.test(lines[i] || '')) return lines.slice(i).join('\n');
+        while (i < lines.length && /^\|/.test(lines[i])) i++;
+        return lines.slice(i).join('\n');
+    },
+
     renderReport(report, mdContent, updates) {
         const app = document.getElementById('app');
+        this.setTitle(report.title || `Report ${report.id}`);
         const attachments = report.attachments || [];
         const isStatic = this.deployMode === 'static';
 
@@ -548,7 +577,7 @@ const App = {
 
         let descriptionHtml = '';
         if (mdContent) {
-            descriptionHtml = this.md.render(mdContent);
+            descriptionHtml = this.md.render(this.stripReportHeader(mdContent));
         } else {
             descriptionHtml = `<pre>${Components.escapeHtml(report.description_snippet || 'No description available.')}</pre>`;
         }
@@ -568,20 +597,17 @@ const App = {
             : '';
 
         app.innerHTML = `
-            <div class="report-detail">
-                <a href="#/" class="back-link">&larr; Back to reports</a>
+            <div class="report-detail sd-detail">
+                <a href="#/" class="sd-back">Back to reports</a>
 
                 <div class="report-header">
-                    <h1>${Components.escapeHtml(report.title || 'Untitled')}</h1>
-                    <a href="${Components.safeUrl(report.url)}" target="_blank" rel="noopener">
-                        View on Chromium Issue Tracker &rarr;
-                    </a>
+                    <h1 class="sd-h1">${Components.escapeHtml(report.title || 'Untitled')}</h1>
+                    <a class="sd-link" href="${Components.safeUrl(report.url)}" target="_blank" rel="noopener">View on the Chromium issue tracker</a>
                 </div>
 
-                <div class="metadata-grid">${metaItems.join('')}</div>
+                <dl class="sd-meta">${metaItems.join('')}</dl>
 
-                <h2>${mdContent ? 'Report' : 'Description'}</h2>
-                <div class="markdown-content">${descriptionHtml}</div>
+                                <div class="markdown-content sd-prose">${descriptionHtml}</div>
 
                 ${previews ? `<h2>Previews</h2>${previews}` : ''}
 
@@ -598,10 +624,10 @@ const App = {
                 ` : ''}
 
                 <hr>
-                <div style="display:flex;gap:1rem;margin:1rem 0;flex-wrap:wrap;">
-                    <a href="/data/issues/${report.id}/report.json" target="_blank" class="outline small">report.json</a>
-                    ${report.has_markdown !== false ? `<a href="/data/issues/${report.id}/report.md" target="_blank" class="outline small">report.md</a>` : ''}
-                    ${!isStatic ? `<a href="/data/issues/${report.id}/raw_updates.json" target="_blank" class="outline small">raw_updates.json</a>` : ''}
+                <div class="detail-files">
+                    <a href="/data/issues/${report.id}/report.json" class="sd-btn-quiet">report.json</a>
+                    ${report.has_markdown !== false ? `<a href="/data/issues/${report.id}/report.md" class="sd-btn-quiet">report.md</a>` : ''}
+                    ${!isStatic ? `<a href="/data/issues/${report.id}/raw_updates.json" class="sd-btn-quiet">raw_updates.json</a>` : ''}
                 </div>
             </div>
         `;
@@ -619,43 +645,25 @@ const App = {
         const s = this.stats;
 
         app.innerHTML = `
-            <h1>Statistics</h1>
+            <h1 class="sd-h1">Stats</h1>
             <div class="stats-bar sd-stats">
                 ${Components.statCard('Total Reports', s.total_reports)}
                 ${Components.statCard('Total Bounty', '$' + Math.round(s.total_bounty || 0).toLocaleString())}
                 ${Components.statCard('Avg Bounty', '$' + Math.round(s.avg_bounty || 0).toLocaleString())}
             </div>
 
-            <div class="stats-grid">
-                <div class="chart-card">
-                    <h3>Reports by Year</h3>
-                    <canvas id="chartYear"></canvas>
-                </div>
-                <div class="chart-card">
-                    <h3>Bounty by Year ($)</h3>
-                    <canvas id="chartBountyYear"></canvas>
-                </div>
-                <div class="chart-card">
-                    <h3>Severity Distribution</h3>
-                    <canvas id="chartSeverity"></canvas>
-                </div>
-                <div class="chart-card">
-                    <h3>Bounty Distribution</h3>
-                    <canvas id="chartBountyHist"></canvas>
-                </div>
-                <div class="chart-card">
-                    <h3>Top Components</h3>
-                    <canvas id="chartComponents"></canvas>
-                </div>
-                <div class="chart-card">
-                    <h3>Status Distribution</h3>
-                    <canvas id="chartStatus"></canvas>
-                </div>
+            <div class="sd-charts">
+                <section class="sd-chart"><h2 class="sd-chart-title">Reports by Year</h2><div class="sd-chart-body"><canvas id="chartYear"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Bounty by Year ($)</h2><div class="sd-chart-body"><canvas id="chartBountyYear"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Severity Distribution</h2><div class="sd-chart-body"><canvas id="chartSeverity"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Bounty Distribution</h2><div class="sd-chart-body"><canvas id="chartBountyHist"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Top Components</h2><div class="sd-chart-body"><canvas id="chartComponents"></canvas></div></section>
+                <section class="sd-chart"><h2 class="sd-chart-title">Status Distribution</h2><div class="sd-chart-body"><canvas id="chartStatus"></canvas></div></section>
             </div>
 
             ${s.top_bounties?.length ? `
-                <h2 style="margin-top:2rem;">Top Bounties</h2>
-                <table class="top-bounties-table">
+                <h2 class="section-title">Top bounties</h2>
+                <div class="sd-table-wrap"><table class="sd-table">
                     <thead>
                         <tr>
                             <th class="rank">#</th>
@@ -667,19 +675,16 @@ const App = {
                     </thead>
                     <tbody>
                         ${s.top_bounties.map((b, i) => `
-                            <tr onclick="location.hash='#/report/${b.id}'"
-                                tabindex="0"
-                                onkeydown="if(event.key==='Enter')location.hash='#/report/${b.id}'"
-                                style="cursor:pointer">
-                                <td class="rank">${i + 1}</td>
-                                <td>${Components.escapeHtml(b.title || '')}</td>
+                            <tr data-href="#/report/${b.id}" onclick="App.rowClick(event, '#/report/${b.id}')">
+                                <td class="rank sd-num">${i + 1}</td>
+                                <td><a class="sd-rowlink" href="#/report/${b.id}">${Components.escapeHtml(b.title || '')}</a></td>
                                 <td>${Components.severityBadge(b.severity)}</td>
                                 <td>${Components.bountyBadge(b.bounty_amount)}</td>
-                                <td>${b.year || 'N/A'}</td>
+                                <td class="sd-num">${b.year || 'N/A'}</td>
                             </tr>
                         `).join('')}
                     </tbody>
-                </table>
+                </table></div>
             ` : ''}
         `;
 
@@ -690,27 +695,26 @@ const App = {
         Object.values(this.chartInstances).forEach(c => c.destroy());
         this.chartInstances = {};
 
-        const root = document.documentElement;
-        const isDark = (root.dataset.mode || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')) === 'dark';
-        const textColor = isDark ? '#a1a1a1' : '#525252';
-        const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
-
-        Chart.defaults.color = textColor;
-        Chart.defaults.borderColor = gridColor;
+        // Colors come from the shared design tokens, so the charts follow the theme.
+        const c = (name) => getComputedStyle(document.documentElement).getPropertyValue('--sd-' + name).trim();
+        Chart.defaults.color = c('muted');
+        Chart.defaults.borderColor = c('border');
         Chart.defaults.font.family = "'Geist', -apple-system, sans-serif";
         Chart.defaults.font.size = 11;
+        Chart.defaults.maintainAspectRatio = false;
+        Chart.defaults.plugins.legend.position = 'bottom';
+        Chart.defaults.plugins.legend.labels.boxWidth = 10;
+        Chart.defaults.plugins.legend.labels.boxHeight = 10;
 
-        // v0-style: primary bars near-monochrome, categorical uses distinct hues.
-        const barColor = isDark ? '#ededed' : '#0a0a0a';
         const palette = {
-            primary: barColor,
-            red:     '#e5484d',
-            orange:  '#ff8a3d',
-            amber:   '#f1a10d',
-            blue:    '#3b82f6',
-            green:   '#30a46c',
-            violet:  '#8b5cf6',
-            gray:    isDark ? '#525252' : '#a3a3a3',
+            primary: c('accent'),
+            red:     c('sev-critical'),
+            orange:  c('sev-high'),
+            blue:    c('sev-medium'),
+            green:   c('sev-low'),
+            gray:    c('border-strong'),
+            text:    c('text'),
+            muted:   c('muted'),
         };
 
         if (s.by_year) {
@@ -760,16 +764,15 @@ const App = {
             const sevColors = sevLabels.map(l => {
                 if (l.includes('Critical')) return palette.red;
                 if (l.includes('High'))     return palette.orange;
-                if (l.includes('Medium'))   return palette.amber;
-                if (l.includes('Low'))      return palette.blue;
-                if (l.includes('Minimal'))  return palette.green;
+                if (l.includes('Medium'))   return palette.blue;
+                if (l.includes('Low'))      return palette.green;
                 return palette.gray;
             });
             this.chartInstances.severity = new Chart(document.getElementById('chartSeverity'), {
                 type: 'doughnut',
                 data: {
                     labels: sevLabels,
-                    datasets: [{ data: Object.values(s.by_severity), backgroundColor: sevColors }]
+                    datasets: [{ data: Object.values(s.by_severity), backgroundColor: sevColors, borderColor: c('bg'), borderWidth: 2 }]
                 },
                 options: { responsive: true },
             });
@@ -823,8 +826,8 @@ const App = {
                     datasets: [{
                         data: Object.values(s.by_status),
                         backgroundColor: [
-                            palette.primary, palette.blue, palette.green, palette.red,
-                            palette.orange, palette.amber, palette.violet, palette.gray,
+                            palette.primary, palette.blue, palette.green, palette.orange,
+                            palette.red, palette.muted, palette.text, palette.gray,
                         ],
                     }]
                 },
@@ -836,11 +839,8 @@ const App = {
 
 // The theme picker lives in the shared header (/design/theme.js). Redraw the charts
 // when the theme or mode changes, because Chart.js reads its colors once.
-document.addEventListener('click', (e) => {
-    if (!e.target.closest || !e.target.closest('[data-sd-theme], [data-sd-mode-toggle]')) return;
-    setTimeout(() => {
-        if (location.hash.startsWith('#/stats') && App.stats) App.renderCharts(App.stats);
-    }, 0);
+document.addEventListener('sd:themechange', () => {
+    if (location.hash.startsWith('#/stats') && App.stats) App.renderCharts(App.stats);
 });
 
 document.addEventListener('DOMContentLoaded', () => App.init());
