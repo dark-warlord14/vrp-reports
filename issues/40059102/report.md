@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40059102](https://issues.chromium.org/issues/40059102) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Blink>SecurityFeature>SanitizerAPI |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | mi...@bentkowski.info |

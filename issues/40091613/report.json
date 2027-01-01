@@ -2,8 +2,8 @@
   "id": "40091613",
   "url": "https://issues.chromium.org/issues/40091613",
   "title": "UI/URL Spoofing by opening popups and putting the background page into fullscreen",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Fullscreen, UI>Browser>FullScreen",
   "os_platforms": [

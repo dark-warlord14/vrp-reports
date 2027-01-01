@@ -2,9 +2,9 @@
   "id": "40057314",
   "url": "https://issues.chromium.org/issues/40057314",
   "title": "Security: URL spoofing using LATIN SMALL LETTER L WITH STROKE",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Security (Use Subcomponent)>UrlFormatting",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060700](https://issues.chromium.org/issues/40060700) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Printing |
 | **Platforms** | ChromeOS |
 | **Reporter** | zh...@gmail.com |

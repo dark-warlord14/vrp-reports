@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [339169163](https://issues.chromium.org/issues/339169163) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Dawn>Tint |
 | **Platforms** | Windows |

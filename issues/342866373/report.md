@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [342866373](https://issues.chromium.org/issues/342866373) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Reporter** | cl...@gmail.com |

@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [331383939](https://issues.chromium.org/issues/331383939) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | m-...@github.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | ah...@chromium.org |
 | **Created** | 2024-03-27 |
 | **Bounty** | $10,000.00 |

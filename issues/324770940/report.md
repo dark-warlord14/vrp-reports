@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [324770940](https://issues.chromium.org/issues/324770940) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Installer |
 | **Platforms** | Windows |
 | **CVE IDs** | CVE-2020-1170 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059268](https://issues.chromium.org/issues/40059268) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Mac, Windows |
 | **Reporter** | xp...@gmail.com |

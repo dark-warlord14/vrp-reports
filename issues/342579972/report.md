@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [342579972](https://issues.chromium.org/issues/342579972) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>DataTransfer, UI>Browser>Navigation, UI>Browser>TopChrome>TabStrip |
 | **Platforms** | Windows |
 | **Reporter** | fa...@gmail.com |

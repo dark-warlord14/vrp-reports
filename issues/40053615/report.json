@@ -2,8 +2,8 @@
   "id": "40053615",
   "url": "https://issues.chromium.org/issues/40053615",
   "title": "Security: webrtc container-overflow in the browser process",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>WebRTC",
   "os_platforms": [

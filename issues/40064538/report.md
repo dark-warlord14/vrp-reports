@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064538](https://issues.chromium.org/issues/40064538) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Network, Internals>Network, UI>Security (Use Subcomponent)>UrlFormatting |
 | **Platforms** | Linux, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "488268854",
   "url": "https://issues.chromium.org/issues/488268854",
   "title": "Stack out-of-bounds write in CreateBufferFromHandle: unchecked DMA-BUF plane count from compromised renderer overflows fixed-size gbm_import_fd_modifier_data arrays in GPU process.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

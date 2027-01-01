@@ -2,8 +2,8 @@
   "id": "40090939",
   "url": "https://issues.chromium.org/issues/40090939",
   "title": "Security: Blockfile Media Cache UaF",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>Cache",
   "os_platforms": [

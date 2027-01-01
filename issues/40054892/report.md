@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054892](https://issues.chromium.org/issues/40054892) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Internals>Aura |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | me...@gmail.com |

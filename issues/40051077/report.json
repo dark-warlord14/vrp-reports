@@ -2,9 +2,9 @@
   "id": "40051077",
   "url": "https://issues.chromium.org/issues/40051077",
   "title": "Security: Cross-Origin (Partial) Status Code Leakage ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Android",

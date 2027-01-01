@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40091180",
   "title": "pdfium: stack-buffer-overflow in IntersectSides",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P3",
   "component": "Internals>Plugins>PDF, Internals>Skia",
   "os_platforms": [
     "Linux"

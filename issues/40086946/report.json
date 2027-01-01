@@ -2,8 +2,8 @@
   "id": "40086946",
   "url": "https://issues.chromium.org/issues/40086946",
   "title": "Security: heap-buffer-overflow in FlateUncompress",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

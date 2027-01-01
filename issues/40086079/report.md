@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086079](https://issues.chromium.org/issues/40086079) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Downloads |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | ro...@robwu.nl |

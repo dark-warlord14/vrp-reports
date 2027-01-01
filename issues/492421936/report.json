@@ -2,9 +2,9 @@
   "id": "492421936",
   "url": "https://issues.chromium.org/issues/492421936",
   "title": "Use-after-free in shared WordBreakIteratorPool via Proofreader API",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>AI",
   "os_platforms": [
     "Android",

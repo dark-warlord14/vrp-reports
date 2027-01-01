@@ -2,9 +2,9 @@
   "id": "40088591",
   "url": "https://issues.chromium.org/issues/40088591",
   "title": "Security: URL spoofing via crafted flash file and UI overlay",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen, Internals>Plugins>Flash, UI>Browser>Navigation, UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

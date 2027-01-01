@@ -2,8 +2,8 @@
   "id": "491516670",
   "url": "https://issues.chromium.org/issues/491516670",
   "title": "Integer overflow in HarfBuzz apply_stch() causes heap OOB write via crafted font + Arabic text",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Fonts",
   "os_platforms": [

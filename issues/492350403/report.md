@@ -1,14 +1,14 @@
-# Heap Buffer Overflow in TFLite + XNNPack via WebNN
+# Heap-buffer-overflow in XNNPACK
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492350403](https://issues.chromium.org/issues/492350403) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P0 |
 | **Component** | Blink>WebML |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | to...@gmail.com |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Reporter** | he...@gmail.com |
 | **Assignee** | re...@chromium.org |
 | **Created** | 2026-03-13 |
 | **Bounty** | $33,000.00 |

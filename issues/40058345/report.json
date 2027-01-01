@@ -2,8 +2,8 @@
   "id": "40058345",
   "url": "https://issues.chromium.org/issues/40058345",
   "title": "Type Confuse Security DCHECK failed: !node || IsTextControl(*node) text_control_element.h(268) ",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Forms>Text, Blink>Layout",
   "os_platforms": [

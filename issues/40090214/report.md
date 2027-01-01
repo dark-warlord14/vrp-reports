@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090214](https://issues.chromium.org/issues/40090214) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Compiler |
 | **Platforms** | Linux |

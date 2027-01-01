@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083010](https://issues.chromium.org/issues/40083010) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Views, UI |
 | **CVE IDs** | CVE-2016-1616 |

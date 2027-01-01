@@ -2,9 +2,9 @@
   "id": "40056198",
   "url": "https://issues.chromium.org/issues/40056198",
   "title": "URL spoofing using tel:",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser",
   "os_platforms": [
     "Windows"

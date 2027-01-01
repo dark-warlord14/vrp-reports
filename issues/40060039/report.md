@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060039](https://issues.chromium.org/issues/40060039) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Shell |
 | **Platforms** | ChromeOS |
 | **Reporter** | et...@gmail.com |

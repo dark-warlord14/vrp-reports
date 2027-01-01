@@ -2,8 +2,8 @@
   "id": "40064615",
   "url": "https://issues.chromium.org/issues/40064615",
   "title": "Security: UAF in webrtc::PeerConnection::ReportTransportStats()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

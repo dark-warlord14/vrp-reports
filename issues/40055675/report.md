@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055675](https://issues.chromium.org/issues/40055675) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Printing |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

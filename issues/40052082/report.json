@@ -2,8 +2,8 @@
   "id": "40052082",
   "url": "https://issues.chromium.org/issues/40052082",
   "title": "use-after-free in BlobRegistryImpl(browser process)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage",
   "os_platforms": [

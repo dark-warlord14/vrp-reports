@@ -2,8 +2,8 @@
   "id": "366056651",
   "url": "https://issues.chromium.org/issues/366056651",
   "title": "Unintended File Upload via `webkitdirectory` triggered by Keyboard interactions on macOS Chrome",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Forms>File>Directory",
   "os_platforms": [

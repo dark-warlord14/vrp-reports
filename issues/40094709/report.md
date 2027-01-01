@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094709](https://issues.chromium.org/issues/40094709) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ma...@gmail.com |

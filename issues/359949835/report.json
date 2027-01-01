@@ -2,9 +2,9 @@
   "id": "359949835",
   "url": "https://issues.chromium.org/issues/359949835",
   "title": "Unexpected instance type encountered",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

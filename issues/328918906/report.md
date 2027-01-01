@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [328918906](https://issues.chromium.org/issues/328918906) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Media>Audio, Blink>WebAudio |
 | **Platforms** | Linux, Mac, Windows |

@@ -2,8 +2,8 @@
   "id": "40054571",
   "url": "https://issues.chromium.org/issues/40054571",
   "title": "Talos Security Advisory for Google Chrome browser (TALOS-2021-1235)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

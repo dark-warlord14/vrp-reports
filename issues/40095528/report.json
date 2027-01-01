@@ -2,8 +2,8 @@
   "id": "40095528",
   "url": "https://issues.chromium.org/issues/40095528",
   "title": "Bad-cast to net::URLRequestFtpJob from invalid vptr in net::URLRequestFtpJob::OnStartCompleted",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Network",
   "os_platforms": [

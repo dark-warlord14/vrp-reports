@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062206](https://issues.chromium.org/issues/40062206) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals>Compositing |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | st...@gmail.com |

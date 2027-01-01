@@ -2,8 +2,8 @@
   "id": "40061476",
   "url": "https://issues.chromium.org/issues/40061476",
   "title": "Out of bound write in GPU",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE, Internals>GPU>SwiftShader, Internals>GPU>Testing",
   "os_platforms": [

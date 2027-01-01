@@ -2,8 +2,8 @@
   "id": "424760433",
   "url": "https://issues.chromium.org/issues/424760433",
   "title": "GPU process crash via WebGPU shader - heap-use-after-free in Mesa brw_live_variables::setup_one_read",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

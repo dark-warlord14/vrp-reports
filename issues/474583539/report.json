@@ -2,9 +2,9 @@
   "id": "474583539",
   "url": "https://issues.chromium.org/issues/474583539",
   "title": "Regression 440523110: User Activation Bypass via showOpenFilePicker and contextmenu delay",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>SplitView",
   "os_platforms": [
     "Linux",

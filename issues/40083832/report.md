@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083832](https://issues.chromium.org/issues/40083832) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Enterprise, Internals>Network>Proxy |
 | **Reporter** | st...@gmail.com |
 | **Assignee** | er...@chromium.org |

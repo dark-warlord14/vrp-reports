@@ -2,9 +2,9 @@
   "id": "490533968",
   "url": "https://issues.chromium.org/issues/490533968",
   "title": "NaN poisoning in k-rate SetValueCurve leads to out-of-bounds read in DelayNode",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "Linux",

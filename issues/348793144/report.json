@@ -2,8 +2,8 @@
   "id": "348793144",
   "url": "https://issues.chromium.org/issues/348793144",
   "title": "Abrt in Builtins_CEntry_Return1_ArgvOnStack_NoBuiltinExit",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
   "os_platforms": [

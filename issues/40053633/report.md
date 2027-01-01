@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053633](https://issues.chromium.org/issues/40053633) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebRTC |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | kk...@gmail.com |

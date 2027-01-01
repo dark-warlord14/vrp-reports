@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089992](https://issues.chromium.org/issues/40089992) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools, Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

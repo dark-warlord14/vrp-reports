@@ -2,8 +2,8 @@
   "id": "40096155",
   "url": "https://issues.chromium.org/issues/40096155",
   "title": "Security: Tab sharing UI crash",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia, UI>Browser>Permissions>Prompts",
   "os_platforms": [

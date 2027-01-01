@@ -2,8 +2,8 @@
   "id": "411598604",
   "url": "https://issues.chromium.org/issues/411598604",
   "title": "V8 Sandbox Bypass: UAF during LargeObjectSpace tear down",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

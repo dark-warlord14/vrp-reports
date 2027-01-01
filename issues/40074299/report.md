@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40074299](https://issues.chromium.org/issues/40074299) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | nd...@protonmail.com |

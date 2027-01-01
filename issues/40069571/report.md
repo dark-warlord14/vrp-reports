@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40069571](https://issues.chromium.org/issues/40069571) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions>API |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ma...@gmail.com |

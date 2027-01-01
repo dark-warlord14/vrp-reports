@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058448](https://issues.chromium.org/issues/40058448) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Core, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation, UI>Browser>TopChrome>TabStrip |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

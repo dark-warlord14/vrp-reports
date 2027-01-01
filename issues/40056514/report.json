@@ -2,9 +2,9 @@
   "id": "40056514",
   "url": "https://issues.chromium.org/issues/40056514",
   "title": "Security: UaF in TabGroupEditorBubbleView::UpdateGroup()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API, UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [
     "Fuchsia",

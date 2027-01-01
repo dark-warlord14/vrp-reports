@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060358](https://issues.chromium.org/issues/40060358) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>DataTransfer, UI>Browser>Downloads |
 | **Platforms** | Mac, Windows |
 | **Reporter** | nd...@protonmail.com |

@@ -2,9 +2,9 @@
   "id": "40091172",
   "url": "https://issues.chromium.org/issues/40091172",
   "title": "Security: CSS Paint API leaks visited status of links (up to ~3k/sec)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Paint, Privacy",
   "os_platforms": [
     "Linux",

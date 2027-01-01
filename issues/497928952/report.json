@@ -2,8 +2,8 @@
   "id": "497928952",
   "url": "https://issues.chromium.org/issues/497928952",
   "title": "Heap-buffer-overflow in VertexArrayGL::streamAttributes via shiftInstancedArrayDataWithOffset",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

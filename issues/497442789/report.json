@@ -1,17 +1,17 @@
 {
   "id": "497442789",
   "url": "https://issues.chromium.org/issues/497442789",
-  "title": "V8 Sandbox Bypass: Attacker manipulation of ArrayBufferSweeper linked lists results in dangling ArrayBufferExtension pointers",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "title": "V8 Liftoff EPT extension handle swap: same-type substitution in sandbox heap causes DetachInternal to free wrong BackingStore. UAF on native heap outside V8 sandbox. 3/3 runs confirmed.",
+  "status": "Not Reproducible",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Blink>Bindings, Blink>JavaScript>GarbageCollection, Infra>Client>V8",
   "os_platforms": [
     "Linux"
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "ma...@popax21.dev",
+  "reporter": "je...@gmail.com",
   "assignee": "ml...@chromium.org",
   "created_date": "2026-03-29T13:19:25+00:00",
   "modified_date": "2026-07-07T07:59:43+00:00",

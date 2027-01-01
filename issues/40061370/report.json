@@ -2,8 +2,8 @@
   "id": "40061370",
   "url": "https://issues.chromium.org/issues/40061370",
   "title": "Security: UAF in webgpu\\gpu.cc in blink::`anonymous namespace'::CreateContextProviderOnMainThread",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

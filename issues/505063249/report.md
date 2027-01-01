@@ -1,15 +1,15 @@
-# OOB read in TFLite TransposeConvV2
+# WebNN TFLite TransposeConv Col2im Signed Index Overflow leads to OOB access
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [505063249](https://issues.chromium.org/issues/505063249) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | Blink>WebML |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | he...@gmail.com |
-| **Assignee** | ju...@intel.com |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | ng...@gmail.com |
+| **Assignee** | we...@intel.com |
 | **Created** | 2026-04-22 |
 | **Bounty** | $3,000.00 |
 

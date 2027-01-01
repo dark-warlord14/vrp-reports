@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062163](https://issues.chromium.org/issues/40062163) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Runtime |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | ki...@gmail.com |

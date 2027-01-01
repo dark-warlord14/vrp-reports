@@ -2,9 +2,9 @@
   "id": "40057133",
   "url": "https://issues.chromium.org/issues/40057133",
   "title": "AddressSanitizer: use-after-poison execution_context_lifecycle_observer.cc:40 in blink::ExecutionContextLifecycleObserver::GetExecutionContext",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>GetDisplayMedia",
   "os_platforms": [
     "Android",

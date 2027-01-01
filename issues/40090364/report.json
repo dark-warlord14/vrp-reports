@@ -2,9 +2,9 @@
   "id": "40090364",
   "url": "https://issues.chromium.org/issues/40090364",
   "title": "Security: PDFium OOB Read in BMPDecompressor::ReadHeader",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

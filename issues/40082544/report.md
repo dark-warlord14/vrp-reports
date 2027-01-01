@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082544](https://issues.chromium.org/issues/40082544) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>WebFonts |
 | **Reporter** | sd...@gmail.com |
 | **Assignee** | ks...@chromium.org |

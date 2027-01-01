@@ -4,8 +4,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484547633](https://issues.chromium.org/issues/484547633) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Media |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

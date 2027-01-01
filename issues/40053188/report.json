@@ -2,9 +2,9 @@
   "id": "40053188",
   "url": "https://issues.chromium.org/issues/40053188",
   "title": "Web Audio DelayNode of an OfflineAudioContext adds one sample to the delay.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "Mac"

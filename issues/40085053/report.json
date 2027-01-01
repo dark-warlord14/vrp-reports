@@ -2,8 +2,8 @@
   "id": "40085053",
   "url": "https://issues.chromium.org/issues/40085053",
   "title": "Use-after-poison in blink::CrossThreadPersistentRegion::shouldTracePersistentNode",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

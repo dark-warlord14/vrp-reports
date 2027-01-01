@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40066828](https://issues.chromium.org/issues/40066828) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Incognito |
 | **Platforms** | Android |
 | **Reporter** | sh...@gmail.com |

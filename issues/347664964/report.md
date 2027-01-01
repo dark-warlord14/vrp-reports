@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [347664964](https://issues.chromium.org/issues/347664964) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | st...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40060695",
   "url": "https://issues.chromium.org/issues/40060695",
   "title": "Sandbox bypass \"allow-downloads\"",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

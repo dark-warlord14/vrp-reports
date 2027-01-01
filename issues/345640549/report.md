@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [345640549](https://issues.chromium.org/issues/345640549) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Navigation, UI>Browser>WebUI |
 | **Platforms** | Windows |

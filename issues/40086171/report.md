@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086171](https://issues.chromium.org/issues/40086171) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Cast |
 | **Reporter** | [Deleted User] |
 | **Assignee** | mf...@chromium.org |

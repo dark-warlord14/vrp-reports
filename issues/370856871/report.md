@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [370856871](https://issues.chromium.org/issues/370856871) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Views |
 | **Platforms** | Windows |
 | **Chrome Version** | 129.0.0.0 |

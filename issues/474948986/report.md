@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474948986](https://issues.chromium.org/issues/474948986) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>PictureInPicture |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |

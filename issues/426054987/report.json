@@ -2,9 +2,9 @@
   "id": "426054987",
   "url": "https://issues.chromium.org/issues/426054987",
   "title": "use-after-poison in blink::MediaStreamAudioTrack::StopAndNotify(class base::OnceCallback<(void)>)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>MediaStream",
   "os_platforms": [
     "Android",

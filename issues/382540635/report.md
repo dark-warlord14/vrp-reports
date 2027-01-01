@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [382540635](https://issues.chromium.org/issues/382540635) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 133.0.6879.0 (Official Build) canary (64-bit) (cohort: Clang-64)  |

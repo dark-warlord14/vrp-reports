@@ -2,9 +2,9 @@
   "id": "40054670",
   "url": "https://issues.chromium.org/issues/40054670",
   "title": "CSS 3D transform intersection glitch in Chrome / Windows",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Compositing",
   "os_platforms": [
     "Linux",

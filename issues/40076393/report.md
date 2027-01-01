@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40076393](https://issues.chromium.org/issues/40076393) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink, Internals>Media>Video, Internals>Skia |
 | **Reporter** | at...@gmail.com |

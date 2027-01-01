@@ -2,8 +2,8 @@
   "id": "441668149",
   "url": "https://issues.chromium.org/issues/441668149",
   "title": "Maglev type confusion via corrupted Phi node metadata",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

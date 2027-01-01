@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054845](https://issues.chromium.org/issues/40054845) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Layout>Table |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | cl...@chromium.org |

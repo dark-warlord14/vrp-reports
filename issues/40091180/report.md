@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40091180](https://issues.chromium.org/issues/40091180) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Internals>Plugins>PDF, Internals>Skia |
 | **Platforms** | Linux |
 | **Reporter** | pd...@gmail.com |

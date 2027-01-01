@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [333313912](https://issues.chromium.org/issues/333313912) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>FullScreen |
 | **Platforms** | Android |
 | **Chrome Version** | 125.0.6402.0 - Pixel 7 Pro |

@@ -2,8 +2,8 @@
   "id": "497588858",
   "url": "https://issues.chromium.org/issues/497588858",
   "title": "Heap-Use-After-Free via stale set iterator dereference in HostResolverDnsTask::OnTransactionSorted",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Network>DoH",
   "os_platforms": [

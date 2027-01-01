@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082800](https://issues.chromium.org/issues/40082800) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Internals>Plugins>PDF, Platform>Apps>BrowserTag, UI>Browser>Navigation |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Internals>Plugins>PDF, UI>Browser>Navigation |
 | **CVE IDs** | CVE-2015-6779 |
 | **Reporter** | [Deleted User] |
 | **Assignee** | pa...@chromium.org |

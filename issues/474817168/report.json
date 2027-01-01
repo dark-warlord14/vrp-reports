@@ -2,9 +2,9 @@
   "id": "474817168",
   "url": "https://issues.chromium.org/issues/474817168",
   "title": "Unviersal CSP Bypass/XSS & Privileged chrome:// page XSS via Browser History Sidebar navigation",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "Linux",

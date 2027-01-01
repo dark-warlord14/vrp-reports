@@ -2,9 +2,9 @@
   "id": "40092024",
   "url": "https://issues.chromium.org/issues/40092024",
   "title": "Security: Talos Security Advisory for Google PDFium (TALOS-2018-0639)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

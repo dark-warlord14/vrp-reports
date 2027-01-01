@@ -2,9 +2,9 @@
   "id": "40053653",
   "url": "https://issues.chromium.org/issues/40053653",
   "title": "Security: Crash - Signal 11 SEGV_ACCERR ",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P4",
+  "status": "Duplicate",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

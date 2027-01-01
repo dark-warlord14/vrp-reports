@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052566](https://issues.chromium.org/issues/40052566) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>TaskManager |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | cd...@gmail.com |

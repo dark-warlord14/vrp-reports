@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492131521](https://issues.chromium.org/issues/492131521) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Linux, Windows, ChromeOS |
 | **Reporter** | sw...@gmail.com |

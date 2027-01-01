@@ -2,9 +2,9 @@
   "id": "40086594",
   "url": "https://issues.chromium.org/issues/40086594",
   "title": "Use-of-uninitialized-value in SkOpAngle::insert",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Linux"

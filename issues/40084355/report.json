@@ -2,9 +2,9 @@
   "id": "40084355",
   "url": "https://issues.chromium.org/issues/40084355",
   "title": "Credential Phishing via Transparent Authenticating Proxy Vector",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>Auth, Internals>Network>Proxy",
   "os_platforms": [
     "Android",

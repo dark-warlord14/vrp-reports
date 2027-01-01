@@ -2,9 +2,9 @@
   "id": "40085151",
   "url": "https://issues.chromium.org/issues/40085151",
   "title": "ignored TLS errors propagate from webview to main browser",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>SSL, UI>Browser>Interstitials",
   "os_platforms": [
     "Android",

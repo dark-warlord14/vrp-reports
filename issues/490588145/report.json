@@ -2,9 +2,9 @@
   "id": "490588145",
   "url": "https://issues.chromium.org/issues/490588145",
   "title": "Heap-use-after-free in VerticalTabDragHandlerImpl::ContinueDrag",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "UI>Browser>TopChrome>TabStrip",
   "os_platforms": [
     "Linux",

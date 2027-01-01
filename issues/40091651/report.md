@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091651](https://issues.chromium.org/issues/40091651) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Fullscreen, Blink>Input |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

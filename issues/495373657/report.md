@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495373657](https://issues.chromium.org/issues/495373657) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

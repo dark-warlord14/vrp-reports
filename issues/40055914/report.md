@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055914](https://issues.chromium.org/issues/40055914) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Loader |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

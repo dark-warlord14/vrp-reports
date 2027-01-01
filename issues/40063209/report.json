@@ -2,8 +2,8 @@
   "id": "40063209",
   "url": "https://issues.chromium.org/issues/40063209",
   "title": "Security: heap-use-after-free worker_thread.cc:671 in blink::WorkerThread::InitializeOnWorkerThread",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Workers",
   "os_platforms": [

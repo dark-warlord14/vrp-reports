@@ -2,9 +2,9 @@
   "id": "488072253",
   "url": "https://issues.chromium.org/issues/488072253",
   "title": "V8 Sandbox escape via String::Value::Value unsigned overflow",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

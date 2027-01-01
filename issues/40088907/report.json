@@ -2,9 +2,9 @@
   "id": "40088907",
   "url": "https://issues.chromium.org/issues/40088907",
   "title": "Security: Video streams sourced from cross-origin videos aren't tainted\t",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CaptureFromElement, Blink>Media>Video, Blink>SecurityFeature>SameOriginPolicy",
   "os_platforms": [
     "Android",

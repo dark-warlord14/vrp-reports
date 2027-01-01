@@ -2,8 +2,8 @@
   "id": "464459404",
   "url": "https://issues.chromium.org/issues/464459404",
   "title": "V8: OOB memmove in FixedArray::MoveElements triggered via Array.shift leads to negative-size copy",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

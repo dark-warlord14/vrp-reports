@@ -2,9 +2,9 @@
   "id": "41486208",
   "url": "https://issues.chromium.org/issues/41486208",
   "title": "Security: Downloading .scf files possible with a drag and drop, stealing NTLM hashes",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>DataTransfer",
   "os_platforms": [
     "Mac",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084163](https://issues.chromium.org/issues/40084163) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Canvas |
 | **CVE IDs** | CVE-2016-1689 |
 | **Reporter** | at...@gmail.com |

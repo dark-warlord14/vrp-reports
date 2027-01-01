@@ -2,8 +2,8 @@
   "id": "349788229",
   "url": "https://issues.chromium.org/issues/349788229",
   "title": "Fatal error in ../../src/heap/mark-compact.cc, line 3665",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>GarbageCollection",
   "os_platforms": [

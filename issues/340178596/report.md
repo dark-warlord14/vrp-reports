@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [340178596](https://issues.chromium.org/issues/340178596) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Mac |
 | **Reporter** | ha...@gmail.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40096030](https://issues.chromium.org/issues/40096030) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [428397712](https://issues.chromium.org/issues/428397712) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 138.0.0.0 |

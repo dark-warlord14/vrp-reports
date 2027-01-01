@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/341208341",
   "title": "UAF in OnTaskFinished",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "severity": "S4-Minimal",
+  "priority": "P3",
   "component": "Mobile>WebAPKs",
   "os_platforms": [
     "Android"

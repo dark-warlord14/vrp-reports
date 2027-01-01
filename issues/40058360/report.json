@@ -2,8 +2,8 @@
   "id": "40058360",
   "url": "https://issues.chromium.org/issues/40058360",
   "title": "AddressSanitizer: use-after-poison cc\\layers\\texture_layer.cc:169 in cc::TextureLayer::Update",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Compositing",
   "os_platforms": [

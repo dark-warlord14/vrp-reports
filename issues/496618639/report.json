@@ -2,9 +2,9 @@
   "id": "496618639",
   "url": "https://issues.chromium.org/issues/496618639",
   "title": "Heap-buffer-overflow in PDFium via integer overflow in bundled lcms2 ICC CLUT allocation",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "PDFium",
   "os_platforms": [
     "Android",

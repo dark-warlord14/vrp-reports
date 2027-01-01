@@ -2,8 +2,8 @@
   "id": "40058931",
   "url": "https://issues.chromium.org/issues/40058931",
   "title": "Security: Web Share API allows to write in UNC paths and/or in C:/Users/<username>/AppData/Local/Temp/ on Windows ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebShare",
   "os_platforms": [

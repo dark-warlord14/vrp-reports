@@ -2,9 +2,9 @@
   "id": "40052323",
   "url": "https://issues.chromium.org/issues/40052323",
   "title": "Security: DNS Cache Poisoning through resource exhaustion in Chrome.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC>Network, Internals>Network>DNS, Internals>Network>QUIC",
   "os_platforms": [
     "Android",

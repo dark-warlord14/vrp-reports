@@ -2,9 +2,9 @@
   "id": "40059299",
   "url": "https://issues.chromium.org/issues/40059299",
   "title": "Security: heap-buffer-overflow on components/ui_devtools/views/devtools_server_util.cc",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",

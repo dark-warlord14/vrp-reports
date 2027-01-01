@@ -2,9 +2,9 @@
   "id": "490769268",
   "url": "https://issues.chromium.org/issues/490769268",
   "title": "V8 Sandbox Bypass: BigInt CachedMod Heap-Buffer-Overflow on C++ Heap",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

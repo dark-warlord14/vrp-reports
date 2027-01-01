@@ -2,8 +2,8 @@
   "id": "485622239",
   "url": "https://issues.chromium.org/issues/485622239",
   "title": "ANGLE Vulkan reinitImageAsRenderable uint32 Overflow causes GPU OOB Write",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

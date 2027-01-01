@@ -2,8 +2,8 @@
   "id": "354847246",
   "url": "https://issues.chromium.org/issues/354847246",
   "title": "UAF in blink::AudioBus::Zero()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>Audio, Blink>WebAudio",
   "os_platforms": [

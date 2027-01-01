@@ -1,15 +1,15 @@
-# GPU passthrough decoder UAF: DoBufferData GL error path skips mapped_buffer_map.erase()
+# ANGLE Vulkan ContextVk::flushAndSubmitCommands error paths leak mForeignImagesInUse stale-set causing heap-use-after-free (incomplete fix of CL 7801425)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [513069625](https://issues.chromium.org/issues/513069625) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Not Reproducible |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Internals>GPU>Internals |
-| **Platforms** | Android, Linux, ChromeOS |
+| **Component** | Internals>GPU>ANGLE |
+| **Platforms** | Android, Linux, Windows, ChromeOS |
 | **Reporter** | pa...@gmail.com |
-| **Assignee** | sh...@google.com |
+| **Assignee** | zo...@google.com |
 | **Created** | 2026-05-14 |
 | **Bounty** | $25,000.00 |
 

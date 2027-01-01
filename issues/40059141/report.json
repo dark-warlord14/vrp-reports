@@ -2,9 +2,9 @@
   "id": "40059141",
   "url": "https://issues.chromium.org/issues/40059141",
   "title": "Security: .url files can redirect showSaveFilePicker into an arbitrary file",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Windows"

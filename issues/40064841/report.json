@@ -2,9 +2,9 @@
   "id": "40064841",
   "url": "https://issues.chromium.org/issues/40064841",
   "title": "Security: Forced user interaction for Hidden permission prompts by freezing/resizing the browser Bypass of 1371215 ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

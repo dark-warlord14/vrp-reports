@@ -2,9 +2,9 @@
   "id": "40090786",
   "url": "https://issues.chromium.org/issues/40090786",
   "title": "CSP form-action seems to be ignored if target=\"_blank\"",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "iOS"

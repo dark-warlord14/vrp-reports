@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052529](https://issues.chromium.org/issues/40052529) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Windows |
 | **Reporter** | sa...@gmail.com |

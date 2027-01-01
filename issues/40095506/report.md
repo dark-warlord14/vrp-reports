@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095506](https://issues.chromium.org/issues/40095506) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Android, Linux, ChromeOS |

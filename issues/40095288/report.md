@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095288](https://issues.chromium.org/issues/40095288) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads, UI>Browser>Navigation |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | de...@gmail.com |

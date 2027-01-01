@@ -2,8 +2,8 @@
   "id": "40064061",
   "url": "https://issues.chromium.org/issues/40064061",
   "title": "Security: Chrome OS i915 drm gpu driver create_clone UAF",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

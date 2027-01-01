@@ -2,9 +2,9 @@
   "id": "40065022",
   "url": "https://issues.chromium.org/issues/40065022",
   "title": "Security: heap-use-after-free on AudioManagerWin",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media>Audio",
   "os_platforms": [
     "Mac",

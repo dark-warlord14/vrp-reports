@@ -2,9 +2,9 @@
   "id": "40089992",
   "url": "https://issues.chromium.org/issues/40089992",
   "title": "Security: chrome-devtools://devtools/remote/ can be modified by extensions",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [
     "Linux",

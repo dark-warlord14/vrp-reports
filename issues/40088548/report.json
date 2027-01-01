@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40088548",
   "title": "Heap-buffer-overflow in ClipRestore",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

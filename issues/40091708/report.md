@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091708](https://issues.chromium.org/issues/40091708) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Internals>Network>Cookies, UI>Browser>Downloads |
 | **Platforms** | Mac |
 | **Reporter** | s....@gmail.com |

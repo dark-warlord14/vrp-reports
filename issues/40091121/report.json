@@ -2,8 +2,8 @@
   "id": "40091121",
   "url": "https://issues.chromium.org/issues/40091121",
   "title": "Security: PDFium heap-buffer-overflow WRITE  in CPDF_ExpIntFunc::v_Call",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

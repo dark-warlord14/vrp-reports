@@ -2,9 +2,9 @@
   "id": "40090385",
   "url": "https://issues.chromium.org/issues/40090385",
   "title": "WebVTT CORS bypass using ServiceWorker",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>Video, Blink>ServiceWorker",
   "os_platforms": [
     "Mac"

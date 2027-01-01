@@ -2,9 +2,9 @@
   "id": "40050744",
   "url": "https://issues.chromium.org/issues/40050744",
   "title": "Security: Steal any local picture when open a local html file",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Loader, Blink>SecurityFeature, Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Android",

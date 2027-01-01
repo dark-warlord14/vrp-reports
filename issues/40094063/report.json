@@ -2,9 +2,9 @@
   "id": "40094063",
   "url": "https://issues.chromium.org/issues/40094063",
   "title": "Security: command line injection in Windows (--user-data-dir)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P1",
   "component": "Internals",
   "os_platforms": [
     "Windows"

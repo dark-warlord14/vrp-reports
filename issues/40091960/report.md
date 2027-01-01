@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091960](https://issues.chromium.org/issues/40091960) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>HTML>CustomHandlers, UI |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | gr...@hotmail.com |

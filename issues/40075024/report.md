@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40075024](https://issues.chromium.org/issues/40075024) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>TopChrome>TabStrip>HoverCards |
 | **Platforms** | Fuchsia, Linux, Mac, Windows |
 | **Reporter** | ch...@gmail.com |

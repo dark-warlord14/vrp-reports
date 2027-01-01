@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [337222641](https://issues.chromium.org/issues/337222641) |
-| **Status** | Accepted |
-| **Severity** | S2-Medium |
-| **Priority** | P3 |
-| **Component** | UI>Browser>Autofill |
+| **Status** | New |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
+| **Component** | UI>Browser>Autofill>Transactions Platform |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 124.0.6367.78 |
 | **Reporter** | le...@gmail.com |

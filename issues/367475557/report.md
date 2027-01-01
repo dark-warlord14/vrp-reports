@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [367475557](https://issues.chromium.org/issues/367475557) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Media>PictureInPicture |
 | **Platforms** | Windows |
 | **Reporter** | sa...@gmail.com |

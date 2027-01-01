@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092387](https://issues.chromium.org/issues/40092387) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Internals>Network, UI>Browser>Downloads, UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | Linux, Mac, ChromeOS |
 | **Reporter** | ev...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081236](https://issues.chromium.org/issues/40081236) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Reporter** | cl...@gmail.com |
 | **Assignee** | jo...@chromium.org |

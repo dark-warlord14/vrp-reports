@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [501646327](https://issues.chromium.org/issues/501646327) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>Canvas |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | qw...@gmail.com |

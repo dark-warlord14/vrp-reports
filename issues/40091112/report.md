@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091112](https://issues.chromium.org/issues/40091112) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | zx...@gmail.com |

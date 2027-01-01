@@ -2,9 +2,9 @@
   "id": "40067401",
   "url": "https://issues.chromium.org/issues/40067401",
   "title": "Security: PiP window can obscure sensitive UI: External protocol dialog",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Linux",

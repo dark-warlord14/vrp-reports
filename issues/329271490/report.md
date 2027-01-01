@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [329271490](https://issues.chromium.org/issues/329271490) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebGL, Internals>GPU, Internals>GPU>ANGLE |
 | **Platforms** | Linux |
 | **Reporter** | wg...@gmail.com |

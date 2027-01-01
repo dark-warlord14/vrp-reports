@@ -2,8 +2,8 @@
   "id": "495273999",
   "url": "https://issues.chromium.org/issues/495273999",
   "title": "V8 TurboFan contextAccess depth truncation cause type confusion in Module Variable Access",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

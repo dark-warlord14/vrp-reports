@@ -2,9 +2,9 @@
   "id": "40059019",
   "url": "https://issues.chromium.org/issues/40059019",
   "title": "Security: UAF in ui/ozone/platform/wayland/host/wayland_window.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Ozone",
   "os_platforms": [
     "Linux"

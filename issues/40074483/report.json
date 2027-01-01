@@ -2,9 +2,9 @@
   "id": "40074483",
   "url": "https://issues.chromium.org/issues/40074483",
   "title": "Security: Inappropriate implementation in Fullscreen API",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen, UI>Browser>Mobile>EdgeToEdge",
   "os_platforms": [
     "Android"

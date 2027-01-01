@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [336399251](https://issues.chromium.org/issues/336399251) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ki...@gmail.com |

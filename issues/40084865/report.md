@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084865](https://issues.chromium.org/issues/40084865) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Internals>Sandbox>SiteIsolation |
 | **Reporter** | se...@gmail.com |

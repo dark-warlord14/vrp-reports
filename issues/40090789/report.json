@@ -2,9 +2,9 @@
   "id": "40090789",
   "url": "https://issues.chromium.org/issues/40090789",
   "title": "CSP bypass by navigating same-origin page to JavaScript URI",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "iOS"

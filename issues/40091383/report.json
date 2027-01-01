@@ -2,9 +2,9 @@
   "id": "40091383",
   "url": "https://issues.chromium.org/issues/40091383",
   "title": "use-after-poison in  operator-> (from HTMLImportsController::Dispose)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>GarbageCollection, Blink>HTML>Modules",
   "os_platforms": [
     "Linux"

@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061620](https://issues.chromium.org/issues/40061620) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>Internals>Frames, Platform>DevTools, UI>Browser>Navigation |
+| **Component** | Platform>DevTools, UI>Browser>Navigation |
 | **Platforms** | Linux |
 | **Reporter** | em...@gmail.com |
 | **Assignee** | ja...@chromium.org |

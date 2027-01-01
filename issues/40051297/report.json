@@ -2,8 +2,8 @@
   "id": "40051297",
   "url": "https://issues.chromium.org/issues/40051297",
   "title": "pdfium (XFA): wild-addr-read in GetWordBreakProperty",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40070055](https://issues.chromium.org/issues/40070055) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>GarbageCollection |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

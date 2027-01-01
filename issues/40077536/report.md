@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077536](https://issues.chromium.org/issues/40077536) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Reporter** | ku...@gmail.com |
 | **Assignee** | ms...@chromium.org |

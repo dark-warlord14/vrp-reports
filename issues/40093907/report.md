@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093907](https://issues.chromium.org/issues/40093907) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Blink>SecurityFeature>ORB, Internals>Sandbox>SiteIsolation |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "361116749",
   "url": "https://issues.chromium.org/issues/361116749",
   "title": "CSP doesn't block sourceMappingURL",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Sources",
   "os_platforms": [
     "Linux",

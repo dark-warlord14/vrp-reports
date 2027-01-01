@@ -2,8 +2,8 @@
   "id": "40085822",
   "url": "https://issues.chromium.org/issues/40085822",
   "title": "expose() leaks privateClass via Object[@@hasInstance]",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [

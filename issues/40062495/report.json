@@ -2,9 +2,9 @@
   "id": "40062495",
   "url": "https://issues.chromium.org/issues/40062495",
   "title": "Security:  Integer overflows in CountPages",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

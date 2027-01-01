@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067195](https://issues.chromium.org/issues/40067195) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | ChromeOS |
 | **Reporter** | mg...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [382190924](https://issues.chromium.org/issues/382190924) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Windows |
 | **Chrome Version** | 131.0.0.0 |

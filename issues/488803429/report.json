@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/488803429",
   "title": "Heap OOB read in RTCRtpTransport",
   "status": "Verified",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>WebRTC>RtpTransport",
   "os_platforms": [
     "Linux",

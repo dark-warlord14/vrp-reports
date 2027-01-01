@@ -2,8 +2,8 @@
   "id": "40075829",
   "url": "https://issues.chromium.org/issues/40075829",
   "title": "Security: integer overflow in webgl on osx",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals, Internals>GPU",
   "os_platforms": [

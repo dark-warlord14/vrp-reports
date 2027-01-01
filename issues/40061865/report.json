@@ -2,9 +2,9 @@
   "id": "40061865",
   "url": "https://issues.chromium.org/issues/40061865",
   "title": "Security: Security DCHECK failed: IsA<Derived>(from) blink::CSSPrimitiveValue::ConvertToLength",
-  "status": "Fixed",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P3",
   "component": "Blink>Animation, Blink>CSS",
   "os_platforms": [
     "Linux",

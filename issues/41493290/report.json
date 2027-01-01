@@ -2,9 +2,9 @@
   "id": "41493290",
   "url": "https://issues.chromium.org/issues/41493290",
   "title": "Security: UAF IN BaseRenderingContext2D::ResetInternal",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Canvas",
   "os_platforms": [
     "Android",

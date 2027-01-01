@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [445966259](https://issues.chromium.org/issues/445966259) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | kr...@gmail.com |

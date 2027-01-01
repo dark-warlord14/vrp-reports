@@ -2,9 +2,9 @@
   "id": "40052389",
   "url": "https://issues.chromium.org/issues/40052389",
   "title": "Security: Improper Theme name sanitization in theme manager.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

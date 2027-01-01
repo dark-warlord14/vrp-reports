@@ -2,8 +2,8 @@
   "id": "461532432",
   "url": "https://issues.chromium.org/issues/461532432",
   "title": "Bottom Minibar Fails to Display URL – Potential Phishing via Spoof Bar",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Mobile>Toolbar",
   "os_platforms": [

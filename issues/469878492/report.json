@@ -2,9 +2,9 @@
   "id": "469878492",
   "url": "https://issues.chromium.org/issues/469878492",
   "title": "V8 sandbox bypass: arbitrary bytecode execution with replaced bytecode array in lazy deoptimization throw",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

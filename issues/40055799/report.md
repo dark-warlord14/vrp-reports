@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055799](https://issues.chromium.org/issues/40055799) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions>API, UI>Browser>TopChrome>TabStrip |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | vm...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40060875",
   "url": "https://issues.chromium.org/issues/40060875",
   "title": "Security: heap-buffer-overflow components/ui_devtools/ui_element.cc:112:5",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Views>UIDevtools",
   "os_platforms": [

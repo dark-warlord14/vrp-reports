@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062021](https://issues.chromium.org/issues/40062021) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>Input |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

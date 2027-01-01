@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054299](https://issues.chromium.org/issues/40054299) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | ar...@gmail.com |

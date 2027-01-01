@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493628982](https://issues.chromium.org/issues/493628982) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Network>Proxy |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

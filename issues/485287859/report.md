@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485287859](https://issues.chromium.org/issues/485287859) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | oj...@gmail.com |

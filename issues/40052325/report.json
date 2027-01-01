@@ -2,9 +2,9 @@
   "id": "40052325",
   "url": "https://issues.chromium.org/issues/40052325",
   "title": "URL spoofing on iOS by repeatedly navigating a new window",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>PageLoad, Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

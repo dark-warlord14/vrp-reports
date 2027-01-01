@@ -2,9 +2,9 @@
   "id": "40060531",
   "url": "https://issues.chromium.org/issues/40060531",
   "title": "Security: Potential UAF in WebstoreInstallWithPrompt",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

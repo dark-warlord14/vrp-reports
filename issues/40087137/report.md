@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087137](https://issues.chromium.org/issues/40087137) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Forms>Validation |
 | **Platforms** | Mac, Windows |
 | **Reporter** | ch...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40062618",
   "url": "https://issues.chromium.org/issues/40062618",
   "title": "Security: FedCM should have clickjacking protection",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Android",

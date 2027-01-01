@@ -2,9 +2,9 @@
   "id": "40065952",
   "url": "https://issues.chromium.org/issues/40065952",
   "title": "Security: Local privilege escalation & sandbox escaping via chromeos-6.1 kernel BUG (DirtyVMA)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

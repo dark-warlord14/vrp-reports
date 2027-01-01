@@ -2,8 +2,8 @@
   "id": "446124892",
   "url": "https://issues.chromium.org/issues/446124892",
   "title": "Wasm type confusion due to missing exactness check on JS-Wasm boundary",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

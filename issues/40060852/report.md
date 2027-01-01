@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40060852](https://issues.chromium.org/issues/40060852) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals>Skia |
 | **Platforms** | Mac |
 | **Reporter** | 0x...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "394997959",
   "url": "https://issues.chromium.org/issues/394997959",
   "title": " iOS Chrome download origin spoof: spoofing downloaded file as it's from any legitimate site via data: URI",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [

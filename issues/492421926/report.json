@@ -1,10 +1,10 @@
 {
   "id": "492421926",
   "url": "https://issues.chromium.org/issues/492421926",
-  "title": "OOB read in TFLite TransposeConvV2",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "title": "OOB Write in the TFLite Concatenation",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [
     "Linux",
@@ -15,7 +15,7 @@
   "chrome_version": null,
   "cve_ids": [],
   "reporter": "he...@gmail.com",
-  "assignee": "ju...@intel.com",
+  "assignee": "ph...@chromium.org",
   "created_date": "2026-03-13T12:56:11+00:00",
   "modified_date": "2026-06-26T07:59:18+00:00",
   "public_issue": true,

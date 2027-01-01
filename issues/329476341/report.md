@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [329476341](https://issues.chromium.org/issues/329476341) |
-| **Status** | Assigned |
-| **Severity** | S1-High |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | UI>Browser, UI>Browser>Mobile>ContextMenu, UI>Browser>Selection |
 | **Platforms** | Android |

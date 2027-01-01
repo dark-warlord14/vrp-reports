@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [491766258](https://issues.chromium.org/issues/491766258) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools, Platform>Extensions>API |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@gmail.com |

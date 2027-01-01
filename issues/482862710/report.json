@@ -2,8 +2,8 @@
   "id": "482862710",
   "url": "https://issues.chromium.org/issues/482862710",
   "title": "Missing range validation on second_chroma_qp_index_offset in H.264 PPS parser (h264_parser.cc:1151) allows out-of-spec values to reach kernel GPU drivers",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

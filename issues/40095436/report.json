@@ -2,8 +2,8 @@
   "id": "40095436",
   "url": "https://issues.chromium.org/issues/40095436",
   "title": "v8 crash on regexp length check",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

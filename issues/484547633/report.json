@@ -2,8 +2,8 @@
   "id": "484547633",
   "url": "https://issues.chromium.org/issues/484547633",
   "title": "VideoFrame Mojo deserialization accepts negative stride → OOB read in video encoders \n",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Media",
   "os_platforms": [

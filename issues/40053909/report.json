@@ -2,9 +2,9 @@
   "id": "40053909",
   "url": "https://issues.chromium.org/issues/40053909",
   "title": "Security: UAF in ReaderMode",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P1",
+  "status": "Duplicate",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Browser>ReaderMode",
   "os_platforms": [
     "Android",

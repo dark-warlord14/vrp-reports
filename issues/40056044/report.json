@@ -2,9 +2,9 @@
   "id": "40056044",
   "url": "https://issues.chromium.org/issues/40056044",
   "title": "(Chrome & Chromium Browsers) Blank Address Bar Temporary Spoof",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Loader, UI>Browser>Navigation, UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

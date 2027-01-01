@@ -2,8 +2,8 @@
   "id": "40061097",
   "url": "https://issues.chromium.org/issues/40061097",
   "title": "Security: custom_element_registry use-after-poison",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>HTML>CustomElements",
   "os_platforms": [

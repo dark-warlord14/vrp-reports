@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052260](https://issues.chromium.org/issues/40052260) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink, Blink>Storage>IndexedDB, Internals |
 | **Reporter** | ao...@gmail.com |

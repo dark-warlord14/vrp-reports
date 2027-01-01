@@ -2,8 +2,8 @@
   "id": "40070513",
   "url": "https://issues.chromium.org/issues/40070513",
   "title": "Security: heap-use-after-free in mojo::StringDataSource::Read",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [

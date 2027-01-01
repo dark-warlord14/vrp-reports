@@ -2,9 +2,9 @@
   "id": "339654392",
   "url": "https://issues.chromium.org/issues/339654392",
   "title": "Security: FedCM prompt bubble can be obscured by Video/Document PiP window, allow for hidden login",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Android",

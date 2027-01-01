@@ -2,8 +2,8 @@
   "id": "327807820",
   "url": "https://issues.chromium.org/issues/327807820",
   "title": "UAF in vk::Buffer::getOffsetPointer",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>ANGLE, Internals>GPU>SwiftShader",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [414831374](https://issues.chromium.org/issues/414831374) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | v8...@gmail.com |

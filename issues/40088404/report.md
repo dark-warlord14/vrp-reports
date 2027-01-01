@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088404](https://issues.chromium.org/issues/40088404) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Linux |
 | **Reporter** | an...@gmail.com |

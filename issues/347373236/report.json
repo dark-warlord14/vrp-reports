@@ -2,8 +2,8 @@
   "id": "347373236",
   "url": "https://issues.chromium.org/issues/347373236",
   "title": "heap-use-after-free in MediaStreamManager::GetRawDeviceIdsOpenedForFrame",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia",
   "os_platforms": [

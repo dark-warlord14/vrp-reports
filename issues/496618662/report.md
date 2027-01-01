@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [496618662](https://issues.chromium.org/issues/496618662) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

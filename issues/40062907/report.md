@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062907](https://issues.chromium.org/issues/40062907) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | UI>Browser>Omnibox |
 | **Reporter** | m....@gmail.com |
 | **Assignee** | or...@chromium.org |

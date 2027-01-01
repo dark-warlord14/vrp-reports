@@ -1,13 +1,13 @@
-# SpdyStream Use-After-Free in QueueNextDataFrame via PrefacePing drain
+# WebSocket-over-H2 Adapter Use-After-Free in SpdyReadQueue::Dequeue
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [507920777](https://issues.chromium.org/issues/507920777) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P2 |
 | **Component** | Internals>Network>HTTP2 |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ci...@gmail.com |
 | **Assignee** | ba...@chromium.org |
 | **Created** | 2026-04-29 |

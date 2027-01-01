@@ -2,8 +2,8 @@
   "id": "489109716",
   "url": "https://issues.chromium.org/issues/489109716",
   "title": "Wasm Liftoff stack corruption on eager compilation + JS interop prototype setup optimization",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

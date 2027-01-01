@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [355870166](https://issues.chromium.org/issues/355870166) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Regexp |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

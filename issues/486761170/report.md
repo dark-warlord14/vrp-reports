@@ -1,13 +1,15 @@
-# `WindowOpenDisposition` should use mojo enum
+# FrameHost::OpenURL allows renderer-supplied SWITCH_TO_TAB disposition, enabling cross-origin tab detection across all browser windows
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486761170](https://issues.chromium.org/issues/486761170) |
-| **Status** | Accepted |
-| **Severity** | S0-Critical |
-| **Priority** | P2 |
-| **Component** | Internals |
-| **Reporter** | ha...@gmail.com |
+| **Status** | Fixed |
+| **Severity** | S3-Low |
+| **Priority** | P3 |
+| **Component** | UI>Browser>Navigation |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | yu...@gmail.com |
+| **Assignee** | al...@chromium.org |
 | **Created** | 2026-02-23 |
 | **Bounty** | $1,000.00 |
 

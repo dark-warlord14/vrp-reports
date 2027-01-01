@@ -2,8 +2,8 @@
   "id": "40069340",
   "url": "https://issues.chromium.org/issues/40069340",
   "title": "Security: UAF in SimpleHostResolverImpl::ResolveHost with chrome",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Network, Internals>Services>Network",
   "os_platforms": [

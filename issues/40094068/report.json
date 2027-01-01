@@ -2,8 +2,8 @@
   "id": "40094068",
   "url": "https://issues.chromium.org/issues/40094068",
   "title": "pdfium XFA CXFA_FFDocView::RunValidate Use After Free",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

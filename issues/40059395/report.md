@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059395](https://issues.chromium.org/issues/40059395) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Windows |
 | **Reporter** | xp...@gmail.com |

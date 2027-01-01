@@ -2,9 +2,9 @@
   "id": "40050811",
   "url": "https://issues.chromium.org/issues/40050811",
   "title": "v8: Wrong JIT code that triggers SIGTRAP at runtime",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Android",

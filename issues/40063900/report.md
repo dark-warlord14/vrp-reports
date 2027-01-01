@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063900](https://issues.chromium.org/issues/40063900) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Storage |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | et...@gmail.com |

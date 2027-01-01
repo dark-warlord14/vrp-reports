@@ -1,14 +1,14 @@
-# V8 Sandbox Bypass: OOB Write using %TypedArray%.prototype.set due to element type/size TOCTOU
+# The SBXCHECK that today guards TypedArrayPrototype::set() against an ElementsKind-switcheroo write allows for a v8 sandbox escape
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [508789134](https://issues.chromium.org/issues/508789134) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Intended Behavior |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | kr...@gmail.com |
+| **Reporter** | ti...@gmail.com |
 | **Assignee** | ma...@chromium.org |
 | **Created** | 2026-05-02 |
 | **Bounty** | $7,000.00 |

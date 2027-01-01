@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40059038](https://issues.chromium.org/issues/40059038) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Internals>Printing |
 | **Platforms** | ChromeOS |
 | **Reporter** | ch...@gmail.com |

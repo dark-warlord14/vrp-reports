@@ -2,8 +2,8 @@
   "id": "40060395",
   "url": "https://issues.chromium.org/issues/40060395",
   "title": "Security: UAF in HidService::GetDevices",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>HID",
   "os_platforms": [

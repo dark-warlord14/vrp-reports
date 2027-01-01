@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [327807820](https://issues.chromium.org/issues/327807820) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>GPU>ANGLE, Internals>GPU>SwiftShader |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

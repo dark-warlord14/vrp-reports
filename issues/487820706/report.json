@@ -1,18 +1,24 @@
 {
   "id": "487820706",
   "url": "https://issues.chromium.org/issues/487820706",
-  "title": "crypto/x509's URI name constraints parser is too permissive",
-  "status": "Accepted",
+  "title": "[HIGH] legacy nameConstraints nc\\_uri misparses userinfo/port and can bypass permitted URI subtree",
+  "status": "Fixed",
   "severity": "S3-Low",
   "priority": "P2",
-  "component": "BoringSSL>Crypto>X509",
-  "os_platforms": [],
+  "component": "BoringSSL",
+  "os_platforms": [
+    "Android",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
+  ],
   "chrome_version": null,
   "cve_ids": [
     "CVE-2024-45341"
   ],
-  "reporter": "da...@google.com",
-  "assignee": "ch...@google.com",
+  "reporter": "ko...@gmail.com",
+  "assignee": "ch...@chromium.org",
   "created_date": "2026-02-26T02:50:33+00:00",
   "modified_date": "2026-08-13T22:06:45+00:00",
   "public_issue": true,

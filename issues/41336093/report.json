@@ -2,9 +2,9 @@
   "id": "41336093",
   "url": "https://issues.chromium.org/issues/41336093",
   "title": "Email with multiple attribute and datalist may scramble field values on autocomplete",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Forms>Datalist, UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

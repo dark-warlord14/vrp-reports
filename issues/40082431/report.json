@@ -2,9 +2,9 @@
   "id": "40082431",
   "url": "https://issues.chromium.org/issues/40082431",
   "title": "stack-use-after-return in opj_pi_next_rpcl",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

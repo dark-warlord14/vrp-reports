@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092040](https://issues.chromium.org/issues/40092040) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Media>Video, Internals>Media>Network, UI>Browser>Omnibox>SecurityIndicators |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | re...@gmail.com |

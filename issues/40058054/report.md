@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058054](https://issues.chromium.org/issues/40058054) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Skia |
 | **Platforms** | Mac |
 | **Reporter** | cl...@chromium.org |

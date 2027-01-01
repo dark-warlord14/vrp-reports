@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [343352552](https://issues.chromium.org/issues/343352552) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Fullscreen |
 | **Platforms** | Windows |
 | **Reporter** | a....@certitude.consulting |

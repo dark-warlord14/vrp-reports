@@ -2,8 +2,8 @@
   "id": "40060508",
   "url": "https://issues.chromium.org/issues/40060508",
   "title": "Security: UAF in BackForwardCache",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Navigation>BFCache",
   "os_platforms": [

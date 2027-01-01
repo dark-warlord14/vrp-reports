@@ -2,8 +2,8 @@
   "id": "477180001",
   "url": "https://issues.chromium.org/issues/477180001",
   "title": "Service Worker subresource responses expose detailed resource timing information for cross-origin resources that are normally restricted, leading to an information leak in the Resource Timing API",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>PerformanceAPIs>ResourceTiming",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051307](https://issues.chromium.org/issues/40051307) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Mojo, Internals>SpeechSynthesis |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

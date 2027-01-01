@@ -2,8 +2,8 @@
   "id": "40070685",
   "url": "https://issues.chromium.org/issues/40070685",
   "title": "Security: UXSS/SOP bypass with document.write (Chrome on iOS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals",
   "os_platforms": [

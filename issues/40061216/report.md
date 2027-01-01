@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061216](https://issues.chromium.org/issues/40061216) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Accessibility, UI>Accessibility |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | em...@gmail.com |

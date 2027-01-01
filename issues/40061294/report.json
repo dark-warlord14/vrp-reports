@@ -2,8 +2,8 @@
   "id": "40061294",
   "url": "https://issues.chromium.org/issues/40061294",
   "title": "Security: Heap-use-after-free in SpeechRecognitionRecognizerImpl::ChangeLanguage",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Speech",
   "os_platforms": [

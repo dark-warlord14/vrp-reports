@@ -2,9 +2,9 @@
   "id": "333414305",
   "url": "https://issues.chromium.org/issues/333414305",
   "title": "Security: heap-buffer-overflow while opening pdf and search box",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

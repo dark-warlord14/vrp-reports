@@ -2,9 +2,9 @@
   "id": "40058786",
   "url": "https://issues.chromium.org/issues/40058786",
   "title": "Security: heap-use-after-free ash/drag_drop/drag_drop_tracker.cc:109",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Shell>UIFoundations",
   "os_platforms": [
     "ChromeOS"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059207](https://issues.chromium.org/issues/40059207) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions>API |
 | **Platforms** | Windows |
 | **Reporter** | zh...@gmail.com |

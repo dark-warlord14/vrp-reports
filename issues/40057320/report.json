@@ -2,9 +2,9 @@
   "id": "40057320",
   "url": "https://issues.chromium.org/issues/40057320",
   "title": "Chrome downgrades long-running requests from HTTPS to HTTP after 3 s.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network, UI>Browser>Omnibox",
   "os_platforms": [
     "Android",

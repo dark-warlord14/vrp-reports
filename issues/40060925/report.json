@@ -2,9 +2,9 @@
   "id": "40060925",
   "url": "https://issues.chromium.org/issues/40060925",
   "title": "Generic CORS bypass that enables Cross-Site-Tracing (XST)",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Android",

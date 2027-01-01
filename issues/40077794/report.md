@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077794](https://issues.chromium.org/issues/40077794) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **Reporter** | [Deleted User] |
 | **Assignee** | mo...@google.com |

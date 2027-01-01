@@ -2,9 +2,9 @@
   "id": "40058896",
   "url": "https://issues.chromium.org/issues/40058896",
   "title": "Security: Url Hijacking using intent:// when onload  web page using bookmark (Google Chrome Android)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, Mobile>Intents, UI>Browser>Bookmarks",
   "os_platforms": [
     "Android"

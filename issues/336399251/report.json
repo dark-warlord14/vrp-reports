@@ -2,9 +2,9 @@
   "id": "336399251",
   "url": "https://issues.chromium.org/issues/336399251",
   "title": "Check failed: !v8::internal::v8_flags.enable_slow_asserts.value() || (IsWasmExportedFunction(*this))",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

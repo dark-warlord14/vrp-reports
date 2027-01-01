@@ -2,9 +2,9 @@
   "id": "40056848",
   "url": "https://issues.chromium.org/issues/40056848",
   "title": "Security: Share dialog on Windows can render over address bar, window controls",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>WebShare",
   "os_platforms": [
     "Windows"

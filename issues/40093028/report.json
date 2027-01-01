@@ -2,9 +2,9 @@
   "id": "40093028",
   "url": "https://issues.chromium.org/issues/40093028",
   "title": "Security: Sites can open extension pages using WindowClient.navigate",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>ServiceWorker, Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

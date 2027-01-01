@@ -2,9 +2,9 @@
   "id": "40083963",
   "url": "https://issues.chromium.org/issues/40083963",
   "title": "kMainSRTDownloadURL is HTTP",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Windows"

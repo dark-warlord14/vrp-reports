@@ -2,9 +2,9 @@
   "id": "40060437",
   "url": "https://issues.chromium.org/issues/40060437",
   "title": "UAP style_invalidator.cc:192 in blink::StyleInvalidator::PushInvalidationSetsForContainerNode",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [
     "Windows"

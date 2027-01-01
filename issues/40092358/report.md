@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092358](https://issues.chromium.org/issues/40092358) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | zh...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [468027781](https://issues.chromium.org/issues/468027781) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools>Sources |
 | **Platforms** | Windows |
 | **Reporter** | o....@gmail.com |

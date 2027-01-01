@@ -1,15 +1,15 @@
-# Android Chrome External Navigation Bubble Tapjacking
+# Hello team, I found that Chrome's Web OTP API is vulnerable to bubble tap jacking attack.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [480730094](https://issues.chromium.org/issues/480730094) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Infeasible |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>Intents |
 | **Platforms** | Android |
-| **Chrome Version** | 127.0.6533.65 |
-| **Reporter** | sh...@gmail.com |
+| **Chrome Version** | 144.0.0.0 |
+| **Reporter** | su...@gmail.com |
 | **Assignee** | la...@chromium.org |
 | **Created** | 2026-02-02 |
 | **Bounty** | $1,000.00 |

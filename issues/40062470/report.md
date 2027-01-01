@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062470](https://issues.chromium.org/issues/40062470) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>Intents, UI>Browser>Incognito |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |

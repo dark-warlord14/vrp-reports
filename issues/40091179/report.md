@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091179](https://issues.chromium.org/issues/40091179) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>FileAPI |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093288](https://issues.chromium.org/issues/40093288) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>XSSAuditor, UI>Browser>Navigation |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | th...@gmail.com |

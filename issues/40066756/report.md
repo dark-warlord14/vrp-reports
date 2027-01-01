@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40066756](https://issues.chromium.org/issues/40066756) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals>Media>Feeds, UI>Browser>ContentSuggestions>Feed |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

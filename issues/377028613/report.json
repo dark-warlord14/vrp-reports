@@ -2,9 +2,9 @@
   "id": "377028613",
   "url": "https://issues.chromium.org/issues/377028613",
   "title": "Drag link 🔗 to Tab leads to the origin of an external protocol handler prompt could have been obscured with spoofing ",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Blink>DataTransfer, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

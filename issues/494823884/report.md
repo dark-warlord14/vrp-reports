@@ -1,14 +1,14 @@
-# Disable WebNN Origin Trial for M147
+# Clamp-merge optimization corrupts maxPool2d padding via union aliasing, causing heap OOB write in GPU process
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [494823884](https://issues.chromium.org/issues/494823884) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P0 |
 | **Component** | Blink>WebML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ph...@chromium.org |
+| **Reporter** | je...@gmail.com |
 | **Assignee** | ph...@chromium.org |
 | **Created** | 2026-03-22 |
 | **Bounty** | $43,000.00 |

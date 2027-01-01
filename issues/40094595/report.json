@@ -2,8 +2,8 @@
   "id": "40094595",
   "url": "https://issues.chromium.org/issues/40094595",
   "title": "Security: Possible OOB related to chrome_sqlite3_malloc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Storage",
   "os_platforms": [

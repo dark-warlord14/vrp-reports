@@ -2,9 +2,9 @@
   "id": "40945077",
   "url": "https://issues.chromium.org/issues/40945077",
   "title": "Security: Fullscreen Quickly Hide \"Press and hold Esc to exit fullscreen and see download\" Notification",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Linux",

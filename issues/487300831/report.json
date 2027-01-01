@@ -2,9 +2,9 @@
   "id": "487300831",
   "url": "https://issues.chromium.org/issues/487300831",
   "title": "VerifyInitiatorOrigin() skips HostsOrigin() process lock check for opaque origins in error documents and MHTML subframes",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "40064476",
   "url": "https://issues.chromium.org/issues/40064476",
   "title": "Security: UAF in CommitErrorPage",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Navigation",
   "os_platforms": [

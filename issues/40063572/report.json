@@ -2,9 +2,9 @@
   "id": "40063572",
   "url": "https://issues.chromium.org/issues/40063572",
   "title": "LAN9500, LAN75xx driver information leak",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Core",
   "os_platforms": [
     "ChromeOS"

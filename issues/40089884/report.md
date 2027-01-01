@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089884](https://issues.chromium.org/issues/40089884) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Accessibility, UI>Accessibility |
 | **Platforms** | Windows |
 | **Reporter** | j0...@gmail.com |

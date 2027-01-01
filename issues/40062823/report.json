@@ -2,9 +2,9 @@
   "id": "40062823",
   "url": "https://issues.chromium.org/issues/40062823",
   "title": "Security: Android - Bypass the Protection of input fields cache (Autofill) Bypass 1398579",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Android"

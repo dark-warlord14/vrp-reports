@@ -2,9 +2,9 @@
   "id": "40800189",
   "url": "https://issues.chromium.org/issues/40800189",
   "title": "Non-positive-vla-bound-value in blink::CanvasPath::roundRect",
-  "status": "Assigned",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P1",
   "component": "Blink>Canvas, Blink>JavaScript>API",
   "os_platforms": [
     "Linux"

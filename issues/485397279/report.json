@@ -2,9 +2,9 @@
   "id": "485397279",
   "url": "https://issues.chromium.org/issues/485397279",
   "title": "Security: Heap-use-after-free in SecureChannelImpl::OnDecryptedResponse",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Privacy",
   "os_platforms": [
     "Linux",

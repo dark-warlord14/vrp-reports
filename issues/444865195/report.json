@@ -2,9 +2,9 @@
   "id": "444865195",
   "url": "https://issues.chromium.org/issues/444865195",
   "title": "V8 Sandbox Bypass: Referencing non-shared heap data across isolates leads to UAF -> AAW/PC control",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

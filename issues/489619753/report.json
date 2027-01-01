@@ -2,9 +2,9 @@
   "id": "489619753",
   "url": "https://issues.chromium.org/issues/489619753",
   "title": "heap-use-after-free in extensions::ChromeContentRulesRegistry::RemoveRulesImpl",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40066643",
   "url": "https://issues.chromium.org/issues/40066643",
   "title": "Security: about:blank origin shown in Bluetooth and other permission dialogs",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bluetooth, Blink>HID, Blink>Serial, Blink>USB, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Android",

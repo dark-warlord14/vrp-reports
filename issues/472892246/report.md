@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [472892246](https://issues.chromium.org/issues/472892246) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Android |
 | **Chrome Version** | 145.0.7608.0 |

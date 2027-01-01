@@ -2,8 +2,8 @@
   "id": "40062320",
   "url": "https://issues.chromium.org/issues/40062320",
   "title": "Debug check failed: value.IsForeign().",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>WebAssembly",
   "os_platforms": [

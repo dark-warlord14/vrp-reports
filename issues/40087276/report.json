@@ -2,8 +2,8 @@
   "id": "40087276",
   "url": "https://issues.chromium.org/issues/40087276",
   "title": "Security: RTL character in URL flips domain and path (Android 4.2 and earlier)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Omnibox, UI>Internationalization>RTL",
   "os_platforms": [

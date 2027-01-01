@@ -2,8 +2,8 @@
   "id": "40053875",
   "url": "https://issues.chromium.org/issues/40053875",
   "title": "Security: Some WebUI pages enable MojoJS bindings for the subsequently-navigated site",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>WebUI",
   "os_platforms": [

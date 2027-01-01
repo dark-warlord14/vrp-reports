@@ -2,9 +2,9 @@
   "id": "428397712",
   "url": "https://issues.chromium.org/issues/428397712",
   "title": "Files of extensions with developer tools page are exposed to other extensions",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

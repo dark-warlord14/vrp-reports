@@ -2,9 +2,9 @@
   "id": "40054845",
   "url": "https://issues.chromium.org/issues/40054845",
   "title": "Heap-buffer-overflow in blink::LayoutTable::AddColumn",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Layout>Table",
   "os_platforms": [
     "Linux",

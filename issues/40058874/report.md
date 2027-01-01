@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058874](https://issues.chromium.org/issues/40058874) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>CORS>PrivateNetworkAccess |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

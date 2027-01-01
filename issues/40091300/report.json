@@ -2,9 +2,9 @@
   "id": "40091300",
   "url": "https://issues.chromium.org/issues/40091300",
   "title": "Cross-origin audio leak using Web Audio API",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [
     "iOS"

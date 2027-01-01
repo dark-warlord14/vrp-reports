@@ -2,9 +2,9 @@
   "id": "40053625",
   "url": "https://issues.chromium.org/issues/40053625",
   "title": "Security: heap-buffer-overflow in window.find",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Editing",
   "os_platforms": [
     "Android",

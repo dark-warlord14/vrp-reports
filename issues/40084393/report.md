@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084393](https://issues.chromium.org/issues/40084393) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Fonts, Internals>Skia>PDF |
 | **Reporter** | ch...@topsec.com.cn |

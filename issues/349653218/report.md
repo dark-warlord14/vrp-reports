@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [349653218](https://issues.chromium.org/issues/349653218) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>Logging |
 | **Platforms** | iOS |
 | **Chrome Version** | 126.0.0.0 |

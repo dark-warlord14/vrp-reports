@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089011](https://issues.chromium.org/issues/40089011) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | OS>Systems |
 | **Platforms** | ChromeOS |
 | **Reporter** | vi...@microsoft.com |

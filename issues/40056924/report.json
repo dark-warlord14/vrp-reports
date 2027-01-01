@@ -2,9 +2,9 @@
   "id": "40056924",
   "url": "https://issues.chromium.org/issues/40056924",
   "title": "Security: \"Origin\" header incorrectly set for cross-site request via service worker",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>ServiceWorker, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

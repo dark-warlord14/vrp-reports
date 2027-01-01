@@ -2,9 +2,9 @@
   "id": "513893425",
   "url": "https://issues.chromium.org/issues/513893425",
   "title": "Windows PWA handler launcher filename can smuggle --utility-cmd-prefix from manifest name, causing Chrome to execute attacker-chosen wrapper on utility process launch.",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "UI>Browser>WebAppInstalls",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "40090361",
   "url": "https://issues.chromium.org/issues/40090361",
   "title": "Security: PDFium UAF in CXFA_Document::DoProtoMerge",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

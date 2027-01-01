@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091523](https://issues.chromium.org/issues/40091523) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink, Internals, Internals>GPU, Internals>Plugins>Flash |
 | **Reporter** | ku...@gmail.com |
 | **Assignee** | zm...@chromium.org |

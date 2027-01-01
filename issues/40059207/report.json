@@ -2,9 +2,9 @@
   "id": "40059207",
   "url": "https://issues.chromium.org/issues/40059207",
   "title": "Security: chrome.downloads.download could be abused to steal user's environment variables like secrets, tokens or keys on windows.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "331237485",
   "url": "https://issues.chromium.org/issues/331237485",
   "title": "OOB Access in mojo SkBitmap StructTraits",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Services>Viz",
   "os_platforms": [

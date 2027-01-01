@@ -2,8 +2,8 @@
   "id": "40092582",
   "url": "https://issues.chromium.org/issues/40092582",
   "title": "heap buffer overflow in skia::SkTDPQueue::insert",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Canvas, Internals>Skia",
   "os_platforms": [

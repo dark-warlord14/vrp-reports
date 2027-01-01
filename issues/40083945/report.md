@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083945](https://issues.chromium.org/issues/40083945) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature, Blink>ServiceWorker |
 | **CVE IDs** | CVE-2016-1692 |
 | **Reporter** | [Deleted User] |

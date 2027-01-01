@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064442](https://issues.chromium.org/issues/40064442) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>Intents, UI>Browser>Navigation |
 | **Platforms** | iOS |
 | **Reporter** | zy...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "495864183",
   "url": "https://issues.chromium.org/issues/495864183",
   "title": "Integer overflow in TFLite StridedSlice output dimension computation leads to heap buffer overflow in the GPU process",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P2",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

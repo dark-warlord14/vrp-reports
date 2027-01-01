@@ -2,9 +2,9 @@
   "id": "40065384",
   "url": "https://issues.chromium.org/issues/40065384",
   "title": "Security: Spoof empty titlebar via javascript: URI in Document PIP",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Fuchsia",

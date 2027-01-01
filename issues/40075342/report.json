@@ -2,8 +2,8 @@
   "id": "40075342",
   "url": "https://issues.chromium.org/issues/40075342",
   "title": "Security: UAF in MojoPipe",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo, Internals>Mojo>Bindings",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063673](https://issues.chromium.org/issues/40063673) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>GarbageCollection, Blink>JavaScript>Runtime |
 | **Platforms** | Linux |

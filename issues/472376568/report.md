@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [472376568](https://issues.chromium.org/issues/472376568) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Blink>WebGPU |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |

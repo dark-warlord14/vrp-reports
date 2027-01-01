@@ -2,9 +2,9 @@
   "id": "359729268",
   "url": "https://issues.chromium.org/issues/359729268",
   "title": "Signal SIGSEGV in v",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux"

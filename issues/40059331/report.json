@@ -2,8 +2,8 @@
   "id": "40059331",
   "url": "https://issues.chromium.org/issues/40059331",
   "title": "Security: UAF in SegmentationPlatformServiceImpl",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>SegmentationPlatform",
   "os_platforms": [

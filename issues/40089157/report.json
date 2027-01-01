@@ -2,8 +2,8 @@
   "id": "40089157",
   "url": "https://issues.chromium.org/issues/40089157",
   "title": "Security: UAF in CPWL_ComboBox::KillFocus",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40052216",
   "url": "https://issues.chromium.org/issues/40052216",
   "title": "Security: UAF in CaptionHostImpl",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Accessibility",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40062646",
   "url": "https://issues.chromium.org/issues/40062646",
   "title": "Security: Debug check failed: !IsBound() || (Predecessors().size() == 1 && kind_ == Kind::kLoopHeader).",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

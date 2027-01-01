@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [343801366](https://issues.chromium.org/issues/343801366) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Severity** | S3-Low |
+| **Priority** | P4 |
 | **Component** | Unknown |
 | **Reporter** | as...@gmail.com |
 | **Assignee** | pt...@chromium.org |

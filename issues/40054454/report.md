@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054454](https://issues.chromium.org/issues/40054454) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Obsolete |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Internals |
 | **Reporter** | sc...@gmail.com |
 | **Assignee** | [Deleted User] |

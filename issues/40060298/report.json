@@ -2,10 +2,10 @@
   "id": "40060298",
   "url": "https://issues.chromium.org/issues/40060298",
   "title": "use-after-free in Serial",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
-  "component": "Blink>Serial, Platform>Apps>API>Serial",
+  "priority": "P2",
+  "component": "Blink>Serial",
   "os_platforms": [
     "Linux",
     "Mac",

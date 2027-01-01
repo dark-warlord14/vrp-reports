@@ -2,8 +2,8 @@
   "id": "40057631",
   "url": "https://issues.chromium.org/issues/40057631",
   "title": "Use after free in gl::VertexArray::setDependentDirtyBit",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

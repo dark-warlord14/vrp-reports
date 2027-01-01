@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082069](https://issues.chromium.org/issues/40082069) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P2 |
 | **Component** | Internals |
 | **Platforms** | Linux |
 | **Reporter** | ls...@gmail.com |

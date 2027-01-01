@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057691](https://issues.chromium.org/issues/40057691) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen, UI>Browser>Selection |
 | **Platforms** | Android |
 | **CVE IDs** | CVE-2021-29983 |

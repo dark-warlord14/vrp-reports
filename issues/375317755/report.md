@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [375317755](https://issues.chromium.org/issues/375317755) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage |
 | **Platforms** | Linux, Windows |

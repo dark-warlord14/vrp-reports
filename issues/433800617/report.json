@@ -2,9 +2,9 @@
   "id": "433800617",
   "url": "https://issues.chromium.org/issues/433800617",
   "title": "Security: Compromised renderer can steal cross-site data with minimal user interaction",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

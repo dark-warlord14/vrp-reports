@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40062430",
   "title": "Security: Debug check failed: ReadOnlyHeap::Contains(object) || heap_->Contains(object)",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

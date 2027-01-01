@@ -2,9 +2,9 @@
   "id": "40089095",
   "url": "https://issues.chromium.org/issues/40089095",
   "title": "CSP inheritance to cross-origin navigated data URL allows cross-origin info leak",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Privacy",
   "os_platforms": [
     "Android",

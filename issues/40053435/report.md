@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053435](https://issues.chromium.org/issues/40053435) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Loader, Blink>PerformanceAPIs |
 | **Platforms** | Mac, Windows |
 | **Reporter** | fa...@gmail.com |

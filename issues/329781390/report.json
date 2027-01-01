@@ -2,8 +2,8 @@
   "id": "329781390",
   "url": "https://issues.chromium.org/issues/329781390",
   "title": "security: Type confusion lead to use-after-poison in AuthenticationCredentialsContainer::store",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Identity>DigitalCredentials",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062541](https://issues.chromium.org/issues/40062541) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Obsolete |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | Internals>GPU>VendorSpecific |
 | **Platforms** | ChromeOS |
 | **Reporter** | lm...@gmail.com |

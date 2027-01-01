@@ -2,9 +2,9 @@
   "id": "40057062",
   "url": "https://issues.chromium.org/issues/40057062",
   "title": "Security: SameSite Cookie Bypass via BackgroundFetch",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>BackgroundFetch, Internals>Network>Cookies",
   "os_platforms": [
     "Android",

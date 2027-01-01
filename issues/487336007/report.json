@@ -2,8 +2,8 @@
   "id": "487336007",
   "url": "https://issues.chromium.org/issues/487336007",
   "title": "Detached ArrayBuffer UAF after AB view tracking was enabled",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

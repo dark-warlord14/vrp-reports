@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058049](https://issues.chromium.org/issues/40058049) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Interstitials, UI>Browser>Navigation>BFCache |
 | **Platforms** | Windows |
 | **Reporter** | re...@gmail.com |

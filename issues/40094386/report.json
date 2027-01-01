@@ -2,9 +2,9 @@
   "id": "40094386",
   "url": "https://issues.chromium.org/issues/40094386",
   "title": "Using Flash's ProgressEvent to extract the length of cross-site responses",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>Flash",
   "os_platforms": [
     "Windows"

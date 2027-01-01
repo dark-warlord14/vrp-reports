@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055419](https://issues.chromium.org/issues/40055419) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Bookmarks |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | su...@gmail.com |

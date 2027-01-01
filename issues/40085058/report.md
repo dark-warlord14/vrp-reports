@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085058](https://issues.chromium.org/issues/40085058) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals |
 | **Platforms** | ChromeOS |
 | **Reporter** | [Deleted User] |

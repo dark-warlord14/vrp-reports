@@ -2,9 +2,9 @@
   "id": "40063372",
   "url": "https://issues.chromium.org/issues/40063372",
   "title": "Crash in Builtins_StoreTypedElementJSAny_Int16Elements_0",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux"

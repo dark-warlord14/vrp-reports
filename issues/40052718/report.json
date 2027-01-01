@@ -2,9 +2,9 @@
   "id": "40052718",
   "url": "https://issues.chromium.org/issues/40052718",
   "title": "Security: Possible to download files from sandboxed frames",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "41486859",
   "url": "https://issues.chromium.org/issues/41486859",
   "title": "Security: container-overflow in FileSystemAccessManagerImpl::DidCleanupAccessHandleCapacityAllocation",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [

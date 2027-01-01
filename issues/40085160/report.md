@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085160](https://issues.chromium.org/issues/40085160) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | iOS |
 | **Reporter** | ma...@gmail.com |

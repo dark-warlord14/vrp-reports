@@ -2,8 +2,8 @@
   "id": "40064697",
   "url": "https://issues.chromium.org/issues/40064697",
   "title": "Integer overflow in vkr_cs_encoder_set_stream",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

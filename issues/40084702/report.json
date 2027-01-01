@@ -2,8 +2,8 @@
   "id": "40084702",
   "url": "https://issues.chromium.org/issues/40084702",
   "title": "Security: UAF related to XPointer range-to function",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [

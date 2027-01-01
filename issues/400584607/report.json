@@ -2,8 +2,8 @@
   "id": "400584607",
   "url": "https://issues.chromium.org/issues/400584607",
   "title": "The maglev-pretenure-store-values feature leads to bypass of write barrier check",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [

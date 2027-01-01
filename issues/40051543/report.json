@@ -2,9 +2,9 @@
   "id": "40051543",
   "url": "https://issues.chromium.org/issues/40051543",
   "title": "Security: PDFium heap-use-after-free in CFWL_DateTimePicker::SetEditText (XFA)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Fuchsia",

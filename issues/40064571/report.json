@@ -2,8 +2,8 @@
   "id": "40064571",
   "url": "https://issues.chromium.org/issues/40064571",
   "title": "Security: Heap-use-after-free in AboutThisSiteSidePanelView::HandleKeyboardEvent",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Bubbles>PageInfo",
   "os_platforms": [

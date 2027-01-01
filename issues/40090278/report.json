@@ -2,9 +2,9 @@
   "id": "40090278",
   "url": "https://issues.chromium.org/issues/40090278",
   "title": "Security: chrome.debugger can attach to any target",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions>API",
   "os_platforms": [
     "Linux",

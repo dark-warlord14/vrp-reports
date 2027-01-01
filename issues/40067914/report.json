@@ -2,9 +2,9 @@
   "id": "40067914",
   "url": "https://issues.chromium.org/issues/40067914",
   "title": "Security: [Esc] KeyPress Does Not Work in FullScreen While navigator.share Is Active",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebShare, UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

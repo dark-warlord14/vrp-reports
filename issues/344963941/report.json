@@ -2,9 +2,9 @@
   "id": "344963941",
   "url": "https://issues.chromium.org/issues/344963941",
   "title": "V8 Sandbox Bypass: Irregexp engine bytecode modification leads to arbitrary read/write outside the sandbox",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

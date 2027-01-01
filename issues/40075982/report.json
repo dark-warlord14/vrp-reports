@@ -2,8 +2,8 @@
   "id": "40075982",
   "url": "https://issues.chromium.org/issues/40075982",
   "title": "Security: heap-use-after-free in blink::FormData::append form_data.cc:151",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection, Blink>Network>FetchAPI",
   "os_platforms": [

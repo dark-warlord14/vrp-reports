@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087990](https://issues.chromium.org/issues/40087990) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Internationalization |
 | **Reporter** | ra...@gmail.com |
 | **Assignee** | js...@chromium.org |

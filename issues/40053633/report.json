@@ -2,9 +2,9 @@
   "id": "40053633",
   "url": "https://issues.chromium.org/issues/40053633",
   "title": "Security: Heap-use-after-free in WebRTC",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Android",

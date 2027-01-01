@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055233](https://issues.chromium.org/issues/40055233) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Compositing |
 | **Platforms** | Android, Linux |

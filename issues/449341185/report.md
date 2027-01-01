@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [449341185](https://issues.chromium.org/issues/449341185) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Regexp |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

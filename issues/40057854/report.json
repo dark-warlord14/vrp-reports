@@ -2,12 +2,13 @@
   "id": "40057854",
   "url": "https://issues.chromium.org/issues/40057854",
   "title": "[ozone/wayland]use-after-free in WaylandWindow",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Ozone, UI>Browser>TopChrome>TabStrip",
   "os_platforms": [
-    "Linux"
+    "Linux",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

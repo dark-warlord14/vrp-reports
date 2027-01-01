@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [344081614](https://issues.chromium.org/issues/344081614) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Infra>LUCI |
 | **Platforms** | Windows |
 | **Chrome Version** | 125.0.0.0 |

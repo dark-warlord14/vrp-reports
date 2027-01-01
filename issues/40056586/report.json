@@ -2,8 +2,8 @@
   "id": "40056586",
   "url": "https://issues.chromium.org/issues/40056586",
   "title": "Security: heap-use-after-free in the PaymentCredential in the browser process",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Payments",
   "os_platforms": [

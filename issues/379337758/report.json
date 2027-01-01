@@ -2,9 +2,9 @@
   "id": "379337758",
   "url": "https://issues.chromium.org/issues/379337758",
   "title": "Service workers allowing redirects to data: URLs.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Android",

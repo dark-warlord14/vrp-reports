@@ -2,9 +2,9 @@
   "id": "40055100",
   "url": "https://issues.chromium.org/issues/40055100",
   "title": "UAF in indexeddb database",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [
     "Android",

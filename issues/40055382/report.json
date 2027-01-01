@@ -2,9 +2,9 @@
   "id": "40055382",
   "url": "https://issues.chromium.org/issues/40055382",
   "title": "Security:  heap-use-after-free in the payment dialog in the browser process ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Payments",
   "os_platforms": [
     "Linux",

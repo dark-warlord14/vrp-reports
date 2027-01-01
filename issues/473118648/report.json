@@ -2,9 +2,9 @@
   "id": "473118648",
   "url": "https://issues.chromium.org/issues/473118648",
   "title": "Download origin spoofing using hostname in data uri.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android"

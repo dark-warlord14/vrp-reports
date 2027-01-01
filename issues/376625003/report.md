@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [376625003](https://issues.chromium.org/issues/376625003) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools>Extensions |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 130.0.6723.0 |

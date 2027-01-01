@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051218](https://issues.chromium.org/issues/40051218) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P2 |
 | **Component** | Blink>Portals |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pa...@blackowlsec.com |

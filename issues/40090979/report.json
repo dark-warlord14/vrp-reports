@@ -2,9 +2,9 @@
   "id": "40090979",
   "url": "https://issues.chromium.org/issues/40090979",
   "title": "pdfium: oob array write in CPDF_StreamParser::ParseNextElement",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

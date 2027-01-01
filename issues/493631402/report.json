@@ -2,8 +2,8 @@
   "id": "493631402",
   "url": "https://issues.chromium.org/issues/493631402",
   "title": " heap-use-after-free in v8_inspector::V8DebuggerAgentImpl::setBreakpointByUrl",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [

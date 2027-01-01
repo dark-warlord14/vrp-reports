@@ -1,14 +1,14 @@
-# UAF in RenderFrameHostImpl::ExitFullscreen() — missing WeakPtr guard (variant of EnterFullscreen fix 91d5baaef742)
+# Heap UAF in WebContentsImpl::FullscreenStateChanged
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [507138723](https://issues.chromium.org/issues/507138723) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | UI>Browser>FullScreen |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | mi...@minico.ai |
+| **Reporter** | an...@gmail.com |
 | **Assignee** | jo...@chromium.org |
 | **Created** | 2026-04-27 |
 | **Bounty** | $2,000.00 |

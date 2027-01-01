@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [452209503](https://issues.chromium.org/issues/452209503) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | gl...@gmail.com |

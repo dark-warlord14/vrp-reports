@@ -2,9 +2,9 @@
   "id": "390459306",
   "url": "https://issues.chromium.org/issues/390459306",
   "title": " heap-use-after-free in PrintDialogGtk::~PrintDialogGtk()",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>Printing",
   "os_platforms": [
     "Linux",

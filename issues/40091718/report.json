@@ -2,8 +2,8 @@
   "id": "40091718",
   "url": "https://issues.chromium.org/issues/40091718",
   "title": "Security: Out-of-bound access in CFXJSE_FormCalcContext::Lower",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

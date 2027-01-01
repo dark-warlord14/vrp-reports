@@ -1,14 +1,14 @@
-# Out-of-bounds heap read in VP9 encoder via WebCodecs VideoEncoder dimension reconfiguration
+# Out-of-bounds heap read in VP9 encoder via WebCodecs VideoEncoder dimension reconfiguration -- VP9 merge
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [489755020](https://issues.chromium.org/issues/489755020) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Media>WebCodecs |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ca...@gmail.com |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | jz...@google.com |
 | **Assignee** | jz...@google.com |
 | **Created** | 2026-03-04 |
 | **Bounty** | $2,000.00 |

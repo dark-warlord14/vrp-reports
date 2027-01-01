@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [385355879](https://issues.chromium.org/issues/385355879) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | UI>Browser>Autofill>AddressesAndMore |
 | **Platforms** | Linux, Mac, Windows |
 | **Chrome Version** | 133.0.6907.0 |

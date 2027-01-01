@@ -2,12 +2,13 @@
   "id": "384186547",
   "url": "https://issues.chromium.org/issues/384186547",
   "title": "V8 Sandbox Bypass: Attacker manipulation of ArrayBufferSweeper linked lists results in dangling ArrayBufferExtension pointers",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bindings, Blink>JavaScript>GarbageCollection, Infra>Client>V8",
   "os_platforms": [
-    "Linux"
+    "Linux",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

@@ -2,9 +2,9 @@
   "id": "392375329",
   "url": "https://issues.chromium.org/issues/392375329",
   "title": "clickjacking (enterjacking) download notification when a pip window closes",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

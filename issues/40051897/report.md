@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051897](https://issues.chromium.org/issues/40051897) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Loader, Mobile, UI>Browser>Navigation |
 | **Platforms** | Android, Linux, Windows, ChromeOS |
 | **Reporter** | ri...@gmail.com |

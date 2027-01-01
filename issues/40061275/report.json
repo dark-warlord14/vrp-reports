@@ -2,8 +2,8 @@
   "id": "40061275",
   "url": "https://issues.chromium.org/issues/40061275",
   "title": "Security: heap-use-after-free third_party\\blink\\renderer\\core\\workers\\worker_thread.cc:905 in blink::WorkerThread::PauseOrFreezeOnWorkerThread",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection, Blink>WebAudio, Blink>Workers",
   "os_platforms": [

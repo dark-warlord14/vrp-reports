@@ -2,9 +2,9 @@
   "id": "40053161",
   "url": "https://issues.chromium.org/issues/40053161",
   "title": "Debug check failed: effect_edges > 0",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Linux"

@@ -2,9 +2,9 @@
   "id": "329130361",
   "url": "https://issues.chromium.org/issues/329130361",
   "title": "use-after-poison on blink::MIDIDispatcher::SessionStarted",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebMIDI",
   "os_platforms": [
     "Windows"

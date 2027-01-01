@@ -2,9 +2,9 @@
   "id": "40059009",
   "url": "https://issues.chromium.org/issues/40059009",
   "title": "uaf in FrameSinkVideoCaptureDevice::OnLog",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Media",
   "os_platforms": [
     "Android",

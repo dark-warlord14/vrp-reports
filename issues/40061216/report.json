@@ -2,9 +2,9 @@
   "id": "40061216",
   "url": "https://issues.chromium.org/issues/40061216",
   "title": "uaf in ui::PropertyHandler::GetPropertyInternal(with )",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Accessibility, UI>Accessibility",
   "os_platforms": [
     "Linux",

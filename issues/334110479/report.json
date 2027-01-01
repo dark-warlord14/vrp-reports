@@ -2,9 +2,9 @@
   "id": "334110479",
   "url": "https://issues.chromium.org/issues/334110479",
   "title": "Security: SidePanelContentSwappingContainer Heap-Use-After-Free Vulnerability",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "UI>Browser>TopChrome>SidePanel",
   "os_platforms": [
     "Windows"

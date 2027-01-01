@@ -2,8 +2,8 @@
   "id": "40057625",
   "url": "https://issues.chromium.org/issues/40057625",
   "title": "Security: PDFium Use-After-Free in v8::internal::ArrayBufferExtension::Mark",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>GarbageCollection, Internals>Plugins>PDF",
   "os_platforms": [

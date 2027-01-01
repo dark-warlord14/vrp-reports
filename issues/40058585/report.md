@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40058585](https://issues.chromium.org/issues/40058585) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | tt...@gmail.com |

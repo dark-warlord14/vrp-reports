@@ -2,8 +2,8 @@
   "id": "40058750",
   "url": "https://issues.chromium.org/issues/40058750",
   "title": "Security: [ANGLE] Heap use-after-free in BufferHelper::recordReadBarrier",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [

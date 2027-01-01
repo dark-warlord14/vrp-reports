@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057865](https://issues.chromium.org/issues/40057865) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions>API |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | jo...@pa.uc3m.es |

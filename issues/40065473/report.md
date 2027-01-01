@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065473](https://issues.chromium.org/issues/40065473) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Runtime |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | m-...@github.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | te...@chromium.org |
 | **Created** | 2023-06-07 |
 | **Bounty** | $20,000.00 |

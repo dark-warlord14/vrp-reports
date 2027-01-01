@@ -2,9 +2,9 @@
   "id": "40095526",
   "url": "https://issues.chromium.org/issues/40095526",
   "title": "Security: Navigating to \"chrome://\" URLs on Android ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Android"

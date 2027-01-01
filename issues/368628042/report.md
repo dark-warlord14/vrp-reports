@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [368628042](https://issues.chromium.org/issues/368628042) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>FencedFrames |
 | **Platforms** | Fuchsia, Linux, Mac, Windows |
 | **Chrome Version** | 129.0.0.0 |

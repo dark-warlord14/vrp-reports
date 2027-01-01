@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40075409](https://issues.chromium.org/issues/40075409) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Unknown |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

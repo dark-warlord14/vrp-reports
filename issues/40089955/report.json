@@ -2,9 +2,9 @@
   "id": "40089955",
   "url": "https://issues.chromium.org/issues/40089955",
   "title": "Heap-buffer-overflow in SkUTF8_NextUnichar",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [
     "Linux"

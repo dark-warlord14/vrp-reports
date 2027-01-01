@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40769704](https://issues.chromium.org/issues/40769704) |
-| **Status** | Accepted |
+| **Status** | Verified |
 | **Severity** | S4-Minimal |
-| **Priority** | P4 |
+| **Priority** | P2 |
 | **Component** | Internals>GPU>ANGLE, Internals>GPU>Internals |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | cl...@chromium.org |

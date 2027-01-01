@@ -2,10 +2,10 @@
   "id": "409911705",
   "url": "https://issues.chromium.org/issues/409911705",
   "title": "container-overflow in blink::CloseWatcher::WatcherStack::Signal() close_watcher.cc:170:10",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
-  "component": "Blink>HTML, IO>Keyboard",
+  "component": "Blink>HTML",
   "os_platforms": [
     "Android",
     "Fuchsia",

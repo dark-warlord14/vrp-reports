@@ -2,9 +2,9 @@
   "id": "40086530",
   "url": "https://issues.chromium.org/issues/40086530",
   "title": "Security: URL Spoofing (with HTTPS lock) by focusing the omnibox while changing the location hash and calling a modal dialog",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Navigation, UI>Browser>Omnibox, UI>Browser>Omnibox>SecurityIndicators",
   "os_platforms": [
     "Linux",

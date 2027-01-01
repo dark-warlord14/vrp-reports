@@ -2,9 +2,9 @@
   "id": "40089439",
   "url": "https://issues.chromium.org/issues/40089439",
   "title": "Security: global-buffer-overflow in SkBitmap IPC Deserialization",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Core, Internals>Skia",
   "os_platforms": [
     "Android",

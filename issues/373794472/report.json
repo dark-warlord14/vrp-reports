@@ -2,9 +2,9 @@
   "id": "373794472",
   "url": "https://issues.chromium.org/issues/373794472",
   "title": "User can still unknowingly allow Permission Prompt Hidden behind PiP during Interaction",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Permissions",
   "os_platforms": [
     "Linux",

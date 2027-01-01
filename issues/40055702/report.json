@@ -2,9 +2,9 @@
   "id": "40055702",
   "url": "https://issues.chromium.org/issues/40055702",
   "title": "Security: Heap-use-after-free in TabStripLayoutHelper::CalculateMinimumWidth",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Linux",

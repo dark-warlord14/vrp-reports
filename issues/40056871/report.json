@@ -2,9 +2,9 @@
   "id": "40056871",
   "url": "https://issues.chromium.org/issues/40056871",
   "title": "use after free in  sharing_hub::ScreenshotCapturedBubbleController::Capture",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Browser>Sharing",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058750](https://issues.chromium.org/issues/40058750) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>Vulkan |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

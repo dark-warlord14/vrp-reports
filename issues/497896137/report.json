@@ -2,9 +2,9 @@
   "id": "497896137",
   "url": "https://issues.chromium.org/issues/497896137",
   "title": "Integer overflow in ANGLE D3D11 compressed 3D texture deferred-init leads to heap OOB read in GPU process",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Windows"

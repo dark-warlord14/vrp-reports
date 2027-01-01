@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [449753178](https://issues.chromium.org/issues/449753178) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

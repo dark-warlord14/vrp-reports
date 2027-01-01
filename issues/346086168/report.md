@@ -1,11 +1,11 @@
-# Turbofan incorrectly optimizes 64 bit bigint shifts.
+# Debug check failed: shift_amount >= 0 (-9223372036854775808 vs. 0).
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [346086168](https://issues.chromium.org/issues/346086168) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | in...@gmail.com |

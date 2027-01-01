@@ -2,8 +2,8 @@
   "id": "40053456",
   "url": "https://issues.chromium.org/issues/40053456",
   "title": "Security: Root priv escalation through shill, arc-setup, and upstart",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "OS>Systems",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "393408586",
   "url": "https://issues.chromium.org/issues/393408586",
   "title": "Android Chrome Heap Corruption GPU Process",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [

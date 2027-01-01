@@ -2,8 +2,8 @@
   "id": "40064538",
   "url": "https://issues.chromium.org/issues/40064538",
   "title": "Security: Chrome German capital sharp s \"ẞ\"",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Network, Internals>Network, UI>Security (Use Subcomponent)>UrlFormatting",
   "os_platforms": [

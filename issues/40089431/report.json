@@ -2,9 +2,9 @@
   "id": "40089431",
   "url": "https://issues.chromium.org/issues/40089431",
   "title": "Security: OOB Read in BlobStorageContext::BlobFlattener::BlobFlattener",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage",
   "os_platforms": [
     "Android",

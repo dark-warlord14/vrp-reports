@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090846](https://issues.chromium.org/issues/40090846) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

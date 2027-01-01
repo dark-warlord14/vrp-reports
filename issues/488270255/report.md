@@ -7,6 +7,7 @@
 | **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>CSS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |
 | **Assignee** | se...@chromium.org |
 | **Created** | 2026-02-27 |

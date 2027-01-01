@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091613](https://issues.chromium.org/issues/40091613) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Fullscreen, UI>Browser>FullScreen |
 | **Platforms** | Linux, ChromeOS |

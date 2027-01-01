@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [391114799](https://issues.chromium.org/issues/391114799) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Windows |
 | **Chrome Version** | 132.0.6834.84 |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [400052777](https://issues.chromium.org/issues/400052777) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "40061026",
   "url": "https://issues.chromium.org/issues/40061026",
   "title": "Security: Extension can obscure active window with an unfocused window, allows interaction with permission API prompt dialog without awareness",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>Extensions>API",
   "os_platforms": [

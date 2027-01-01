@@ -2,9 +2,9 @@
   "id": "40074800",
   "url": "https://issues.chromium.org/issues/40074800",
   "title": "Security:  opens a new window at the same time as the previous window in fullscreen mode, (the window enters fullscreen mode which is closed by another new window) leads to spoof",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Fullscreen",
   "os_platforms": [
     "Fuchsia",

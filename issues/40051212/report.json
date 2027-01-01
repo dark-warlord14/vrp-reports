@@ -2,9 +2,9 @@
   "id": "40051212",
   "url": "https://issues.chromium.org/issues/40051212",
   "title": "pdfium (XFA): use-of-uninitialized-value in CFWL_DateTimePicker::DrawWidget",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

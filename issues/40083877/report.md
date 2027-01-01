@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083877](https://issues.chromium.org/issues/40083877) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF, UI>Browser>Navigation |
 | **Platforms** | iOS |
 | **Reporter** | ch...@gmail.com |

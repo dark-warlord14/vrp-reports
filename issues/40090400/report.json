@@ -2,9 +2,9 @@
   "id": "40090400",
   "url": "https://issues.chromium.org/issues/40090400",
   "title": "[v8] Uninitialized wasm_compiled_module for deserialized module",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Mac"

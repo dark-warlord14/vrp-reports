@@ -2,9 +2,9 @@
   "id": "40060492",
   "url": "https://issues.chromium.org/issues/40060492",
   "title": "Security: compromised renderer is able to send extension message to another tab",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Sandbox>SiteIsolation, Platform>Extensions",
   "os_platforms": [
     "Linux",

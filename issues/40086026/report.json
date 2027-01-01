@@ -2,8 +2,8 @@
   "id": "40086026",
   "url": "https://issues.chromium.org/issues/40086026",
   "title": "Security: Multiple issues in GTK+ file picker / gdk-pixbuf",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Images>Codecs",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486079015](https://issues.chromium.org/issues/486079015) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Downloads |
 | **Platforms** | Windows |
 | **Chrome Version** | 145.0.7632.110 |

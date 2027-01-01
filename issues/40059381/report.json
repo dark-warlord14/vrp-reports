@@ -2,9 +2,9 @@
   "id": "40059381",
   "url": "https://issues.chromium.org/issues/40059381",
   "title": "Security: Heap Buffer Overflow in mojo Message",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>API, Internals>Mojo>Bindings",
   "os_platforms": [
     "Android",

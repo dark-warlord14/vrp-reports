@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492139412](https://issues.chromium.org/issues/492139412) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Dawn>Wire |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

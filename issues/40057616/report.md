@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057616](https://issues.chromium.org/issues/40057616) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Paint |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ss...@snu.ac.kr |

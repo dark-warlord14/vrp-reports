@@ -2,8 +2,8 @@
   "id": "40057640",
   "url": "https://issues.chromium.org/issues/40057640",
   "title": "Security: TFC 2021 loader bug",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Loader",
   "os_platforms": [

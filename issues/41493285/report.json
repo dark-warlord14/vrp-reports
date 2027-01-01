@@ -2,8 +2,8 @@
   "id": "41493285",
   "url": "https://issues.chromium.org/issues/41493285",
   "title": "Security: Debug check failed: element_size_log2 == 0 (\\x2 vs. 0). in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

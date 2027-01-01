@@ -2,9 +2,9 @@
   "id": "443772809",
   "url": "https://issues.chromium.org/issues/443772809",
   "title": "V8 Sandbox Bypass: AAW/PC control via JSDispatchEntry UAF",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

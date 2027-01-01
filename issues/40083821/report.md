@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083821](https://issues.chromium.org/issues/40083821) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink |
 | **Platforms** | Linux |
 | **Reporter** | ao...@gmail.com |

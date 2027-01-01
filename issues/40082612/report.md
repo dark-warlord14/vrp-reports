@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082612](https://issues.chromium.org/issues/40082612) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>HTML, Blink>HTML>Parser |
 | **Reporter** | se...@gmail.com |

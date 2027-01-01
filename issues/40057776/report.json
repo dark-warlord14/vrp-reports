@@ -2,9 +2,9 @@
   "id": "40057776",
   "url": "https://issues.chromium.org/issues/40057776",
   "title": "Referrer leakage via object & embed tags despite setting referrer policy to no-referrer",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>Referrer",
   "os_platforms": [
     "iOS"

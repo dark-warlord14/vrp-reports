@@ -2,9 +2,9 @@
   "id": "40061190",
   "url": "https://issues.chromium.org/issues/40061190",
   "title": "Security:  Chrome on Android the Fullscreen Notification Toast Not shown when fullscreen (screen lock mode landscape)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fullscreen",
   "os_platforms": [
     "Android"

@@ -2,8 +2,8 @@
   "id": "40054585",
   "url": "https://issues.chromium.org/issues/40054585",
   "title": "Security: container-overflow in TabStrip::SetSelection",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

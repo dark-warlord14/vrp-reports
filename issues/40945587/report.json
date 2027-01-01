@@ -2,9 +2,9 @@
   "id": "40945587",
   "url": "https://issues.chromium.org/issues/40945587",
   "title": "Security: Heap-use-after-free in WebUIBubbleDialogView::ClearContentsWrapper",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>ContentSuggestions",
   "os_platforms": [
     "Linux",

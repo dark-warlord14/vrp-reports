@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052809](https://issues.chromium.org/issues/40052809) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Workers, Internals>TaskScheduling |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

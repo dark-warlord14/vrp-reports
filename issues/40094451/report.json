@@ -2,8 +2,8 @@
   "id": "40094451",
   "url": "https://issues.chromium.org/issues/40094451",
   "title": "pdfium (XFA): oob read in CFXJSE_FormCalcContext::WordNum",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

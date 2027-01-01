@@ -2,9 +2,9 @@
   "id": "40062778",
   "url": "https://issues.chromium.org/issues/40062778",
   "title": "Security: Race Condition Double Free in i915_gem_set_tiling_ioctl",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Internals>GPU>Internals",
   "os_platforms": [
     "ChromeOS"

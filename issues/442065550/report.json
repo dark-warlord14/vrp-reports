@@ -2,8 +2,8 @@
   "id": "442065550",
   "url": "https://issues.chromium.org/issues/442065550",
   "title": "libusc UAF via WebGPU shaders at MergeConsecutiveBarriersBP",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

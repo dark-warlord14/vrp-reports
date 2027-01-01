@@ -2,9 +2,9 @@
   "id": "40061781",
   "url": "https://issues.chromium.org/issues/40061781",
   "title": "Security: global-buffer-overflow css_property.cc:27 in blink::CSSProperty::Get",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>CSS",
   "os_platforms": [
     "Linux",

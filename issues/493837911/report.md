@@ -1,15 +1,15 @@
-# heap-use-after-free READ in ElementRuleCollector InputRules path, page load, MiraclePtr unprotected
+# Use-After-Free in ElementRuleCollector via input-type attribute reference invalidation
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493837911](https://issues.chromium.org/issues/493837911) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>CSS |
 | **Platforms** | Linux, ChromeOS |
 | **Chrome Version** | 146.0.7680.x |
-| **Reporter** | nn...@gmail.com |
+| **Reporter** | oj...@gmail.com |
 | **Assignee** | se...@chromium.org |
 | **Created** | 2026-03-18 |
 | **Bounty** | $5,000.00 |

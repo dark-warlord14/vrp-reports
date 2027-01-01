@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [494764370](https://issues.chromium.org/issues/494764370) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P0 |
 | **Component** | Blink>Identity>FedCM |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

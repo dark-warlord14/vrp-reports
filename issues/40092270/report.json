@@ -2,9 +2,9 @@
   "id": "40092270",
   "url": "https://issues.chromium.org/issues/40092270",
   "title": "Detecting if the XSS Auditor was triggered by changing the hash",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Obsolete",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature",
   "os_platforms": [
     "Android",

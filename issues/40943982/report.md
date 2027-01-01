@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40943982](https://issues.chromium.org/issues/40943982) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | in...@gmail.com |

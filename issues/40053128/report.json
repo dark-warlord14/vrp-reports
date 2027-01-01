@@ -2,9 +2,9 @@
   "id": "40053128",
   "url": "https://issues.chromium.org/issues/40053128",
   "title": "Security:  UAF in StopProfiler",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>PerformanceAPIs",
   "os_platforms": [
     "Android",

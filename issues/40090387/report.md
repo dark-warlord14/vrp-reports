@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090387](https://issues.chromium.org/issues/40090387) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>FetchAPI, Blink>ServiceWorker, Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

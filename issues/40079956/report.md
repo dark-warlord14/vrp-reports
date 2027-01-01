@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40079956](https://issues.chromium.org/issues/40079956) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Platform>Apps, Platform>Extensions |
+| **Component** | Platform>Extensions |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | yo...@chromium.org |

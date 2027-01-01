@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [382399969](https://issues.chromium.org/issues/382399969) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Identity>FedCM |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "40053248",
   "url": "https://issues.chromium.org/issues/40053248",
   "title": "Arbitrary file deletion in google chrome updater in master/chrome/updater/installer.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [

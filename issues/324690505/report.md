@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [324690505](https://issues.chromium.org/issues/324690505) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>WebAssembly |
 | **Platforms** | Linux |
 | **Reporter** | je...@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40090255",
   "url": "https://issues.chromium.org/issues/40090255",
   "title": "Security: Adobe Flash NetStream Object Use After Free",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>Flash",
   "os_platforms": [

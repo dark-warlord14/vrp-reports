@@ -2,8 +2,8 @@
   "id": "411802156",
   "url": "https://issues.chromium.org/issues/411802156",
   "title": "Security: Fatal error in src/compiler/turboshaft/operations.cc, line 152",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

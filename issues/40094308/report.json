@@ -2,9 +2,9 @@
   "id": "40094308",
   "url": "https://issues.chromium.org/issues/40094308",
   "title": "Security: tel: URL scheme reference origin spoof in chrome iOS (repro issue 674887) ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>Intents",
   "os_platforms": [
     "iOS"

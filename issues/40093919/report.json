@@ -2,8 +2,8 @@
   "id": "40093919",
   "url": "https://issues.chromium.org/issues/40093919",
   "title": "Security: heap-use-after-free in blink::LayoutObject::SetShouldCheckForPaintInvalidationWithoutGeometryChange",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Editing>Selection",
   "os_platforms": [

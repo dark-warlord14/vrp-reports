@@ -2,8 +2,8 @@
   "id": "40062572",
   "url": "https://issues.chromium.org/issues/40062572",
   "title": "v8 crash in maglev::UseMarkingProcessor::MarkUse with maglev compiler",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

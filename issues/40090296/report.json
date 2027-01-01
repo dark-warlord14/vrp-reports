@@ -2,9 +2,9 @@
   "id": "40090296",
   "url": "https://issues.chromium.org/issues/40090296",
   "title": "mXSS: Potential XSS via MathML gotten from innerHTML",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>HTML>Parser",
   "os_platforms": [
     "Android",

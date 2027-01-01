@@ -2,8 +2,8 @@
   "id": "40053041",
   "url": "https://issues.chromium.org/issues/40053041",
   "title": "Security: Possible for extension to escape sandbox via Target.setAutoAttach and Target.sendMessageToTarget",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>DevTools>Extensions",
   "os_platforms": [

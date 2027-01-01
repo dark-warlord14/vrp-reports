@@ -2,9 +2,9 @@
   "id": "395895382",
   "url": "https://issues.chromium.org/issues/395895382",
   "title": "V8 Sandbox Bypass: AAW via array length corruption in Turbofan spread call inlining",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

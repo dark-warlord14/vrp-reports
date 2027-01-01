@@ -2,8 +2,8 @@
   "id": "40058517",
   "url": "https://issues.chromium.org/issues/40058517",
   "title": "AddressSanitizer: heap-use-after-free asan-linux-release-960248 content::StoragePartitionImpl::GetLockManager() content/browser/storage_partition_impl.cc:1493",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Core",
   "os_platforms": [

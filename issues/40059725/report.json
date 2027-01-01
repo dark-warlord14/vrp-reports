@@ -2,8 +2,8 @@
   "id": "40059725",
   "url": "https://issues.chromium.org/issues/40059725",
   "title": "AddressSanitizer: heap-use-after-free in content::ScreenlockMonitor::RemoveObserver content/browser/",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia",
   "os_platforms": [

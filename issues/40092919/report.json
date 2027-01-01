@@ -2,8 +2,8 @@
   "id": "40092919",
   "url": "https://issues.chromium.org/issues/40092919",
   "title": "Multiple vulnerabilities in sqlite; Cast is 1 attack vector/target",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>WebSQL, Internals>Cast, Internals>Storage",
   "os_platforms": [

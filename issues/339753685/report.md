@@ -1,14 +1,14 @@
-# Type Confusion between WasmObject and JSObject in Array Concat
+# Check failed: !v8::internal::v8_flags.enable_slow_asserts.value() || (IsJSObject_NonInline(*this)).
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [339753685](https://issues.chromium.org/issues/339753685) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows |
-| **Reporter** | ki...@gmail.com |
+| **Component** | Blink>JavaScript, Blink>JavaScript>Runtime |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | jo...@gmail.com |
 | **Assignee** | ml...@chromium.org |
 | **Created** | 2024-05-10 |
 | **Bounty** | $10,000.00 |

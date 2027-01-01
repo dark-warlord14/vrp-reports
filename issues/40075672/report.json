@@ -2,9 +2,9 @@
   "id": "40075672",
   "url": "https://issues.chromium.org/issues/40075672",
   "title": "Security: chrome.debugger API can capture cookies of host blocked by Enterprise Policy",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise, Platform>Extensions",
   "os_platforms": [
     "Linux"

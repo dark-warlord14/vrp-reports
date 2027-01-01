@@ -2,10 +2,10 @@
   "id": "40055244",
   "url": "https://issues.chromium.org/issues/40055244",
   "title": "crash in VideoFrame",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
-  "component": "Blink>Internals>Modularization, Blink>JavaScript, Blink>Media>WebCodecs",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
+  "component": "Blink>JavaScript, Blink>Media>WebCodecs",
   "os_platforms": [
     "Linux",
     "Mac"

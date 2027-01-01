@@ -2,8 +2,8 @@
   "id": "493708171",
   "url": "https://issues.chromium.org/issues/493708171",
   "title": "Service-side UAF due to missing sync token update in C*RP:WillDrawInternal()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Canvas",
   "os_platforms": [

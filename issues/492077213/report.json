@@ -2,8 +2,8 @@
   "id": "492077213",
   "url": "https://issues.chromium.org/issues/492077213",
   "title": "V8 Sandbox Bypass: Fast API overload metadata corruption causes compiler-emitted mixed native call type confusion",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

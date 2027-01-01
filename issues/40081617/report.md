@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081617](https://issues.chromium.org/issues/40081617) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Aura |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | dy...@gmail.com |

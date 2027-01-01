@@ -2,9 +2,9 @@
   "id": "40053993",
   "url": "https://issues.chromium.org/issues/40053993",
   "title": "Security: Cast tab can appear after navigation to a different origin",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Cast>UI",
   "os_platforms": [
     "Linux",

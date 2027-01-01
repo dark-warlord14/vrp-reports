@@ -2,10 +2,10 @@
   "id": "40052030",
   "url": "https://issues.chromium.org/issues/40052030",
   "title": "Security DCHECK failure: IsA<Derived>(from) in casting.h",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
-  "component": "Blink>CSS, Blink>Internals>WTF",
+  "component": "Blink>CSS",
   "os_platforms": [
     "Android",
     "Linux",

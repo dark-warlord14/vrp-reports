@@ -2,9 +2,9 @@
   "id": "40062170",
   "url": "https://issues.chromium.org/issues/40062170",
   "title": "Security: Race Condition UAF in panfrost_ioctl_create_bo",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "OS>Packages",
   "os_platforms": [
     "ChromeOS"

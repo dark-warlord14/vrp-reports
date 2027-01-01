@@ -2,9 +2,9 @@
   "id": "40057215",
   "url": "https://issues.chromium.org/issues/40057215",
   "title": "Security:  Use After Free in FileSystemAccessManagerImpl",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Android",

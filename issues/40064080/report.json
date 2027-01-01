@@ -2,8 +2,8 @@
   "id": "40064080",
   "url": "https://issues.chromium.org/issues/40064080",
   "title": "Security: arbitrary address write in allocate_temp_range",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40071901",
   "url": "https://issues.chromium.org/issues/40071901",
   "title": "UAF in AutocompleteController::Observer",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [

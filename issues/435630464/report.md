@@ -1,13 +1,15 @@
-# VULNERABILITY DETAILS
+# V8 Sandbox Bypass: In-sandbox corruption allows execution of dangerous / experimental code
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [435630464](https://issues.chromium.org/issues/435630464) |
-| **Status** | Unknown |
-| **Severity** | Unknown |
-| **Priority** | Unknown |
-| **Component** | Unknown |
-| **Reporter** | Unknown |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>JavaScript>Runtime |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | se...@gmail.com |
+| **Assignee** | is...@chromium.org |
 | **Created** | 2025-08-02 |
 | **Bounty** | $20,000.00 |
 

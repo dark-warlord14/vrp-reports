@@ -2,9 +2,9 @@
   "id": "494644471",
   "url": "https://issues.chromium.org/issues/494644471",
   "title": "UAF in UpdateShapeActive of PDF Ink V2",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>Plugins>PDF>Ink Signatures",
   "os_platforms": [
     "Linux",

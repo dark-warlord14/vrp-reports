@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089010](https://issues.chromium.org/issues/40089010) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
-| **Reporter** | jo...@microsoft.com |
+| **Reporter** | [Deleted User] |
 | **Assignee** | ja...@chromium.org |
 | **Created** | 2017-09-14 |
 | **Bounty** | $7,500.00 |

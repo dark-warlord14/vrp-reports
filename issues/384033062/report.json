@@ -2,9 +2,9 @@
   "id": "384033062",
   "url": "https://issues.chromium.org/issues/384033062",
   "title": "Security: Android selection magnifier persists after navigation, can obscure/spoof browser UI or page content",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Selection",
   "os_platforms": [
     "Android"

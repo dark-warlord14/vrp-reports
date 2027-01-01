@@ -2,8 +2,8 @@
   "id": "329476341",
   "url": "https://issues.chromium.org/issues/329476341",
   "title": "Text Selection menu able to overlap URL bar  ",
-  "status": "Assigned",
-  "severity": "S1-High",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser, UI>Browser>Mobile>ContextMenu, UI>Browser>Selection",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [340122160](https://issues.chromium.org/issues/340122160) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
 | **Chrome Version** | 124.0.0.0 |

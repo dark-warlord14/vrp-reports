@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061948](https://issues.chromium.org/issues/40061948) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Windows |
 | **Reporter** | sm...@gmail.com |

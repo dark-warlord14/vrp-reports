@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058947](https://issues.chromium.org/issues/40058947) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **CVE IDs** | CVE-2012-2806 |
 | **Reporter** | at...@gmail.com |

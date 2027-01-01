@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [381216369](https://issues.chromium.org/issues/381216369) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Unknown |
 | **Reporter** | bi...@icloud.com |
 | **Assignee** | sa...@chromium.org |

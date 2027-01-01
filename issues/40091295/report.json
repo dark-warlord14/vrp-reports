@@ -2,9 +2,9 @@
   "id": "40091295",
   "url": "https://issues.chromium.org/issues/40091295",
   "title": "Chrome URL spoofing vulnerability on IOS",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Core",
   "os_platforms": [
     "iOS"

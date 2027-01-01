@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059247](https://issues.chromium.org/issues/40059247) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen, UI>Browser>Mobile>Messages |
 | **Platforms** | Android |
 | **Reporter** | sh...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40057460",
   "url": "https://issues.chromium.org/issues/40057460",
   "title": "SUMMARY: AddressSanitizer: stack-use-after-scope renderer11_utils.cpp:2299 in rx::d3d11::SetDebugName",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "40054999",
   "url": "https://issues.chromium.org/issues/40054999",
   "title": "Security: webgl2 BlitFramebuffer Stencil Attachment heap-overflow",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

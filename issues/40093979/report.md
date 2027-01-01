@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093979](https://issues.chromium.org/issues/40093979) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Windows |
 | **Reporter** | Ju...@microsoft.com |

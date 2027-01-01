@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40079976](https://issues.chromium.org/issues/40079976) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Skia |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | su...@chromium.org |

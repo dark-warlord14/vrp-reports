@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063748](https://issues.chromium.org/issues/40063748) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Android, Linux, Mac, Windows |

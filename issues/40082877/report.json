@@ -2,9 +2,9 @@
   "id": "40082877",
   "url": "https://issues.chromium.org/issues/40082877",
   "title": "UNKNOWN in vp8_read_mv_component",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [
     "Windows"

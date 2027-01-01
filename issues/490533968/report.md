@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490533968](https://issues.chromium.org/issues/490533968) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebAudio |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

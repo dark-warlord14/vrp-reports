@@ -2,8 +2,8 @@
   "id": "40072334",
   "url": "https://issues.chromium.org/issues/40072334",
   "title": "Security: SOP bypass: Portal activation bypasses same-page drag and drop source check",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>DataTransfer, Blink>Portals",
   "os_platforms": [

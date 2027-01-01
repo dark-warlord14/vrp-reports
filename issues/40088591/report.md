@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088591](https://issues.chromium.org/issues/40088591) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Fullscreen, Internals>Plugins>Flash, UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | Linux, Windows |
 | **Reporter** | ma...@gmail.com |

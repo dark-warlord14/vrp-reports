@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084206](https://issues.chromium.org/issues/40084206) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Autofill |
 | **Reporter** | ro...@robwu.nl |
 | **Assignee** | va...@chromium.org |

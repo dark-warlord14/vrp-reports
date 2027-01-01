@@ -2,8 +2,8 @@
   "id": "397731718",
   "url": "https://issues.chromium.org/issues/397731718",
   "title": "Debug check failed: index < length_ (2200 vs. 2200).",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [

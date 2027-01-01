@@ -2,8 +2,8 @@
   "id": "40090387",
   "url": "https://issues.chromium.org/issues/40090387",
   "title": "Security: Same origin bypass with Service Workers + PDF plugin",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>FetchAPI, Blink>ServiceWorker, Internals>Plugins>PDF",
   "os_platforms": [

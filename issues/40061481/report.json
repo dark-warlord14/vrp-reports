@@ -2,8 +2,8 @@
   "id": "40061481",
   "url": "https://issues.chromium.org/issues/40061481",
   "title": "Use-after-free in Mojo ChannelMac::SendMessageLocked",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo",
   "os_platforms": [

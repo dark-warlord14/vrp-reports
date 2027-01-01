@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40088548](https://issues.chromium.org/issues/40088548) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux |
 | **Reporter** | zh...@gmail.com |

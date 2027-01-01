@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050691](https://issues.chromium.org/issues/40050691) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>Bluetooth |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | if...@gmail.com |

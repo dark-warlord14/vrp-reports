@@ -2,9 +2,9 @@
   "id": "489633232",
   "url": "https://issues.chromium.org/issues/489633232",
   "title": "V8 Sandbox Bypass: AAW/PC Control via major GC between codegen and Code object creation",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "40055878",
   "url": "https://issues.chromium.org/issues/40055878",
   "title": "Security: OOB write after creating pinned tab that's also in a group",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

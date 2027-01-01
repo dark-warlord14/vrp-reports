@@ -2,9 +2,9 @@
   "id": "40062938",
   "url": "https://issues.chromium.org/issues/40062938",
   "title": "Security: Android permission prompt tapjacking",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Android"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [363640098](https://issues.chromium.org/issues/363640098) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Bubbles>Download |
 | **Platforms** | Mac |
 | **Reporter** | al...@gmail.com |

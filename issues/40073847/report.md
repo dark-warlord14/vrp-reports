@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40073847](https://issues.chromium.org/issues/40073847) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Mac |
 | **Reporter** | no...@ssd-disclosure.com |

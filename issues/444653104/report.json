@@ -2,9 +2,9 @@
   "id": "444653104",
   "url": "https://issues.chromium.org/issues/444653104",
   "title": "File picker dialog can be shown over on different tab when focused on it (on split view)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>SplitView",
   "os_platforms": [
     "Fuchsia",

@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [492450480](https://issues.chromium.org/issues/492450480) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Blink>WebML |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

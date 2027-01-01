@@ -2,8 +2,8 @@
   "id": "40064789",
   "url": "https://issues.chromium.org/issues/40064789",
   "title": "Security: UAF in AcquireFileAccessPermissionDoneForScheduleDownload",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Network, UI>Browser>Offline",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083448](https://issues.chromium.org/issues/40083448) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebRTC, Platform>Extensions, Platform>Extensions>API |
 | **CVE IDs** | CVE-2016-1639 |
 | **Reporter** | ch...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40091076",
   "url": "https://issues.chromium.org/issues/40091076",
   "title": "SameSite cookie bypass via Custom Scheme",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, Mobile>Intents, UI>Browser>Navigation",
   "os_platforms": [
     "Android"

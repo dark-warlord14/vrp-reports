@@ -2,9 +2,9 @@
   "id": "40095155",
   "url": "https://issues.chromium.org/issues/40095155",
   "title": "UAF in content::IndexedDBDatabase::ProcessRequestQueueAndMaybeRelease",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [
     "Linux"

@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055998](https://issues.chromium.org/issues/40055998) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Scheduling, Internals>Core, Internals>Skia |
-| **Platforms** | Linux, Windows |
+| **Platforms** | Linux, Windows, ChromeOS |
 | **Reporter** | m....@gmail.com |
 | **Assignee** | sh...@chromium.org |
 | **Created** | 2021-05-25 |

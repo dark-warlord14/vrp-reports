@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40075655](https://issues.chromium.org/issues/40075655) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Skia |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | em...@gmail.com |

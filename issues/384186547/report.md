@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [384186547](https://issues.chromium.org/issues/384186547) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Bindings, Blink>JavaScript>GarbageCollection, Infra>Client>V8 |
-| **Platforms** | Linux |
+| **Platforms** | Linux, ChromeOS |
 | **Reporter** | ma...@popax21.dev |
 | **Assignee** | ml...@chromium.org |
 | **Created** | 2024-12-16 |

@@ -2,9 +2,9 @@
   "id": "341353783",
   "url": "https://issues.chromium.org/issues/341353783",
   "title": "Chrome iOS is Vulnerable to Permission Tapjacking",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

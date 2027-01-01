@@ -2,9 +2,9 @@
   "id": "483445078",
   "url": "https://issues.chromium.org/issues/483445078",
   "title": "Heap Buffer Overflow in TFLite + XNNPack via WebNN",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

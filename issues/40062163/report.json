@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40062163",
   "title": "Security:  Debug check failed: string->InSharedHeap() in v8",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40059279",
   "url": "https://issues.chromium.org/issues/40059279",
   "title": "VideoTrackGenerator fails Security DCHECK(TypeConfuse) failure: IsA<Derived>(from) in casting.h",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>GetUserMedia",
   "os_platforms": [

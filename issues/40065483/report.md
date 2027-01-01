@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40065483](https://issues.chromium.org/issues/40065483) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Browser>WebAppInstalls>Android |
 | **Platforms** | Android |
 | **Reporter** | fa...@gmail.com |

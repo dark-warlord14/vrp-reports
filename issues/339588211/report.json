@@ -2,8 +2,8 @@
   "id": "339588211",
   "url": "https://issues.chromium.org/issues/339588211",
   "title": " Use After Free in PresentationConnectionCallbacks::OnSuccess",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>PresentationAPI",
   "os_platforms": [

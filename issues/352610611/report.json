@@ -2,8 +2,8 @@
   "id": "352610611",
   "url": "https://issues.chromium.org/issues/352610611",
   "title": "UAF in dawn::wire::client::Device::HandleError",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn, Dawn>Wire",
   "os_platforms": [

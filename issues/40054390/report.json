@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40054390",
   "title": "Security: PDFIum (XFA) Heap Overflow in RelocateTableRowCells",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P3",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40069458](https://issues.chromium.org/issues/40069458) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Installer |
 | **Platforms** | Windows |
 | **Reporter** | b....@gmail.com |

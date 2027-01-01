@@ -2,12 +2,17 @@
   "id": "480195317",
   "url": "https://issues.chromium.org/issues/480195317",
   "title": "WebGPU: Heap Use-After-Free in GPUShaderModule via OnCompilationInfoCallback",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [
-    "Windows"
+    "Android",
+    "Fuchsia",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

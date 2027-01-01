@@ -2,8 +2,8 @@
   "id": "491422244",
   "url": "https://issues.chromium.org/issues/491422244",
   "title": "GPU sandbox escape on macOS via lsd.modifydb > RCE",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Video",
   "os_platforms": [

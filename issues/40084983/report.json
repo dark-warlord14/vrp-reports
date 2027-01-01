@@ -2,8 +2,8 @@
   "id": "40084983",
   "url": "https://issues.chromium.org/issues/40084983",
   "title": "Oilpan reintroduced inline meta-data",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

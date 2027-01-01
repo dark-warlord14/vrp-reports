@@ -2,9 +2,9 @@
   "id": "330376742",
   "url": "https://issues.chromium.org/issues/330376742",
   "title": "Security: HTML injection in chrome://browser-switch/",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Enterprise>BrowserSwitcher",
   "os_platforms": [
     "Linux",

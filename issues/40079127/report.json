@@ -2,9 +2,9 @@
   "id": "40079127",
   "url": "https://issues.chromium.org/issues/40079127",
   "title": "Security: UaF in SpeechRecognitionBubbleImpl::~SpeechRecognitionBubbleImpl",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Speech",
   "os_platforms": [
     "Windows"

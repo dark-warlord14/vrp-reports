@@ -2,9 +2,9 @@
   "id": "40058314",
   "url": "https://issues.chromium.org/issues/40058314",
   "title": "Heap-use-after-free in extensions::ChromeExtensionsBrowserClient::GetOriginalContext",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Profiles",
   "os_platforms": [
     "Linux",

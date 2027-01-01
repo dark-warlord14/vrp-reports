@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063734](https://issues.chromium.org/issues/40063734) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Browser>TopChrome>TabStrip>TabGroups |
 | **Platforms** | Mac |
 | **Reporter** | me...@gmail.com |

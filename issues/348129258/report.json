@@ -2,8 +2,8 @@
   "id": "348129258",
   "url": "https://issues.chromium.org/issues/348129258",
   "title": "Pdfium Heap-buffer-overflow in in opj_t1_decode_cblk",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "PDFium",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "347509736",
   "url": "https://issues.chromium.org/issues/347509736",
   "title": "Clickjack <permission> element",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Geometry",
   "os_platforms": [
     "Linux",

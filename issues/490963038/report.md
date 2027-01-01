@@ -1,14 +1,14 @@
-# Missing validation of linear timing function point count in Viz process DeserializeTimingFunction leads to OOB read in GPU process
+# OOB in LinearTimingFunction::GetValue via Single-Point Linear Easing Deserialization in GPU Process
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490963038](https://issues.chromium.org/issues/490963038) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | Internals>Services>Viz |
-| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | je...@gmail.com |
+| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | se...@gmail.com |
 | **Assignee** | zm...@chromium.org |
 | **Created** | 2026-03-09 |
 | **Bounty** | $3,000.00 |

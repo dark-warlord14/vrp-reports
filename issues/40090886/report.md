@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090886](https://issues.chromium.org/issues/40090886) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Network>SSL |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2018-8970 |

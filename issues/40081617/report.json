@@ -2,9 +2,9 @@
   "id": "40081617",
   "url": "https://issues.chromium.org/issues/40081617",
   "title": "Popups can be moved below the taskbar in windows",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Aura",
   "os_platforms": [
     "Linux",

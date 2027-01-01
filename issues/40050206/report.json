@@ -2,9 +2,9 @@
   "id": "40050206",
   "url": "https://issues.chromium.org/issues/40050206",
   "title": "Sanitizer CHECK failure in \"((*(u8*)MemToShadow(a))) == ((0))\" (0x4, 0x0)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bindings, Blink>DOM, Blink>Geometry",
   "os_platforms": [
     "Android",

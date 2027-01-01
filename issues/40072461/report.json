@@ -2,8 +2,8 @@
   "id": "40072461",
   "url": "https://issues.chromium.org/issues/40072461",
   "title": "Security: heap-use-after-free on vrend_renderer_get_meminfo",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

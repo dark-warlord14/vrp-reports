@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056936](https://issues.chromium.org/issues/40056936) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Autofill |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

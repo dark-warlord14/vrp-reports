@@ -2,8 +2,8 @@
   "id": "368208152",
   "url": "https://issues.chromium.org/issues/368208152",
   "title": "Out-of-bounds write in ipcz while deserializing message",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Mojo>Core",
   "os_platforms": [

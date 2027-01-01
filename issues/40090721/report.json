@@ -2,9 +2,9 @@
   "id": "40090721",
   "url": "https://issues.chromium.org/issues/40090721",
   "title": "Security: SEE_MASK_FLAG_NO_UI behavior changes in Windows 10, allowing SmartScreen bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

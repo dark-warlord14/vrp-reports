@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088882](https://issues.chromium.org/issues/40088882) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox, UI>Internationalization>RTL |
 | **Platforms** | Mac, iOS |
 | **Reporter** | xi...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40055613",
   "url": "https://issues.chromium.org/issues/40055613",
   "title": "Security: Use-After-Free in SelectFileDialog",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Views",
   "os_platforms": [
     "Windows"

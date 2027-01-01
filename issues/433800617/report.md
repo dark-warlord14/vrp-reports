@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [433800617](https://issues.chromium.org/issues/433800617) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation, UI>Browser>Downloads |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

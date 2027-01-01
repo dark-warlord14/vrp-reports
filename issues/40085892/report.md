@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085892](https://issues.chromium.org/issues/40085892) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature |
 | **Reporter** | lu...@chromium.org |
 | **Assignee** | lu...@chromium.org |

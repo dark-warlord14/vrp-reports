@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40069440](https://issues.chromium.org/issues/40069440) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>MediaStream |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

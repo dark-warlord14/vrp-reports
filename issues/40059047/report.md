@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059047](https://issues.chromium.org/issues/40059047) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,8 +2,8 @@
   "id": "513756452",
   "url": "https://issues.chromium.org/issues/513756452",
   "title": "V8 Sandbox Escape via gin::PerContextData EmbedderDataTypeTag collision with Blink ScriptState",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Bindings",
   "os_platforms": [

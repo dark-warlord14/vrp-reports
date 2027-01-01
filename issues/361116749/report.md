@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [361116749](https://issues.chromium.org/issues/361116749) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Sources |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | no...@applitools.com |

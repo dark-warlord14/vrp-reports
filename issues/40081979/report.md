@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081979](https://issues.chromium.org/issues/40081979) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>Flash |
 | **CVE IDs** | CVE-2015-5129 |
 | **Reporter** | ke...@gmail.com |

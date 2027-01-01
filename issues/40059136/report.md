@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059136](https://issues.chromium.org/issues/40059136) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Layout |
 | **Platforms** | Android, Fuchsia, Linux, Windows, ChromeOS |

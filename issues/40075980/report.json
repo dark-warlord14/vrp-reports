@@ -2,9 +2,9 @@
   "id": "40075980",
   "url": "https://issues.chromium.org/issues/40075980",
   "title": "Security: Bypass and Semi Regression of Issue 1472404 fix  which Bypass the Protection of input fields cache (Autofill) ",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053555](https://issues.chromium.org/issues/40053555) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Enterprise |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | be...@gmail.com |

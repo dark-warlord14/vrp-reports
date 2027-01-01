@@ -2,8 +2,8 @@
   "id": "40052678",
   "url": "https://issues.chromium.org/issues/40052678",
   "title": "Security: heap-buffer-overflow in \"SkData::PrivateNewWithCopy\" function",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF, Internals>Skia",
   "os_platforms": [

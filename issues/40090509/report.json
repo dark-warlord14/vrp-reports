@@ -2,9 +2,9 @@
   "id": "40090509",
   "url": "https://issues.chromium.org/issues/40090509",
   "title": "Security: Cross-origin information leak via subresource integrity (SRI), fetch and Service Workers",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Network>FetchAPI, Blink>SecurityFeature, Blink>ServiceWorker",
   "os_platforms": [
     "Android",

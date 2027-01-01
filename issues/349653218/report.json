@@ -2,9 +2,9 @@
   "id": "349653218",
   "url": "https://issues.chromium.org/issues/349653218",
   "title": "AddressSanitizer: heap-use-after-free on NetExportMessageHandler::SendEmail",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>Logging",
   "os_platforms": [
     "iOS"

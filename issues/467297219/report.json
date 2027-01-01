@@ -2,9 +2,9 @@
   "id": "467297219",
   "url": "https://issues.chromium.org/issues/467297219",
   "title": "Use-After-Poison in RouteMap::UpdateActiveRoutes",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>CSS",
   "os_platforms": [
     "Android",

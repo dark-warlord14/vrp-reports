@@ -2,9 +2,9 @@
   "id": "483423893",
   "url": "https://issues.chromium.org/issues/483423893",
   "title": "WebSocketConnector.Connect() passes renderer-controlled site_for_cookies and storage_access_api_status unvalidated, enabling third-party cookie blocking bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Network>WebSockets",
   "os_platforms": [
     "Android",

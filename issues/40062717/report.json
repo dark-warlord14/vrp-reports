@@ -2,9 +2,9 @@
   "id": "40062717",
   "url": "https://issues.chromium.org/issues/40062717",
   "title": "Security: Debug check failed: pred_reverse_index != -1 (-1 vs. -1)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

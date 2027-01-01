@@ -2,9 +2,9 @@
   "id": "40091960",
   "url": "https://issues.chromium.org/issues/40091960",
   "title": "External protocl handler UI has focus on open by default",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>HTML>CustomHandlers, UI",
   "os_platforms": [
     "Linux",

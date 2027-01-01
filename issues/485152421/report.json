@@ -2,8 +2,8 @@
   "id": "485152421",
   "url": "https://issues.chromium.org/issues/485152421",
   "title": "use-after-poison write in WasmFunctionBuilder::WriteBody",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40058582",
   "url": "https://issues.chromium.org/issues/40058582",
   "title": "Security: Autofill prompt can be obscured by Picture-in-Picture overlay, allows stealthy autofill data theft",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40071126",
   "url": "https://issues.chromium.org/issues/40071126",
   "title": "Security: UAF in: gpu::raster::RasterDecoderImpl::Initialize",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Compositing>OOP-Raster",
   "os_platforms": [

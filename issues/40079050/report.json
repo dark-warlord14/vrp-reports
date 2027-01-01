@@ -2,8 +2,8 @@
   "id": "40079050",
   "url": "https://issues.chromium.org/issues/40079050",
   "title": "[LangFuzz] Crash with jump to invalid address",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

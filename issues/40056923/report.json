@@ -2,8 +2,8 @@
   "id": "40056923",
   "url": "https://issues.chromium.org/issues/40056923",
   "title": "Security: [ANGLE] Stack buffer overwrite in rx::StateManager11::syncVertexBuffersAndInputLayout",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

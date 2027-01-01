@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090516](https://issues.chromium.org/issues/40090516) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Cast>UI, UI>Browser |
 | **Platforms** | Mac |
 | **Reporter** | ch...@gmail.com |

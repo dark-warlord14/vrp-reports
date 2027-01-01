@@ -2,9 +2,9 @@
   "id": "40091344",
   "url": "https://issues.chromium.org/issues/40091344",
   "title": "heap-use-after-free in BlinkGC",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [
     "Linux"

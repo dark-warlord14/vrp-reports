@@ -2,9 +2,9 @@
   "id": "40088288",
   "url": "https://issues.chromium.org/issues/40088288",
   "title": "Crash in __crt_stdio_output::output_processor<wchar_t,class __crt_stdio_output::string_ou",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Windows"

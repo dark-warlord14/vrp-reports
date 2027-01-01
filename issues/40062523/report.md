@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062523](https://issues.chromium.org/issues/40062523) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Themes |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | fa...@gmail.com |

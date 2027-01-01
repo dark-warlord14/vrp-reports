@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089224](https://issues.chromium.org/issues/40089224) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF |
 | **Reporter** | hu...@gmail.com |
 | **Assignee** | rh...@chromium.org |

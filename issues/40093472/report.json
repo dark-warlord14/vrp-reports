@@ -2,9 +2,9 @@
   "id": "40093472",
   "url": "https://issues.chromium.org/issues/40093472",
   "title": "Security: Background fetch leaks cross-origin response size",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>BackgroundFetch",
   "os_platforms": [
     "Android",

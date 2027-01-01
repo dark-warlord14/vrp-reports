@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059319](https://issues.chromium.org/issues/40059319) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU, Internals>GPU>ANGLE, Internals>GPU>SwiftShader, Internals>GPU>Vulkan |
 | **Platforms** | Linux |

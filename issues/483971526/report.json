@@ -2,8 +2,8 @@
   "id": "483971526",
   "url": "https://issues.chromium.org/issues/483971526",
   "title": "Heap Buffer Overflow (READ) in TFLite + XNNPack via WebNN",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebML",
   "os_platforms": [

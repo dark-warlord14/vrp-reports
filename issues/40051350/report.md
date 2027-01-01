@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051350](https://issues.chromium.org/issues/40051350) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>PerformanceAPIs>ResourceTiming, Platform>Extensions, Privacy |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | so...@gmail.com |

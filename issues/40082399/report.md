@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082399](https://issues.chromium.org/issues/40082399) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Blink>Bindings, Blink>DOM |
 | **Reporter** | [Deleted User] |
 | **Assignee** | jo...@chromium.org |

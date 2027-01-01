@@ -2,8 +2,8 @@
   "id": "491191118",
   "url": "https://issues.chromium.org/issues/491191118",
   "title": "Heap OOB Write in Skia Ganesh Atlas Path Renderer via Signed Integer Overflow in PathStencilCoverOp",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Skia",
   "os_platforms": [

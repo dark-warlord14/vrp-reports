@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [375550814](https://issues.chromium.org/issues/375550814) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | du...@gmail.com |

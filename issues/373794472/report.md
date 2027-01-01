@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [373794472](https://issues.chromium.org/issues/373794472) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Permissions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | fa...@gmail.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055982](https://issues.chromium.org/issues/40055982) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>ServiceWorker, UI>Browser>Navigation>BFCache |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

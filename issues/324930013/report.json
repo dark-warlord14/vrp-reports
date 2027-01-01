@@ -2,9 +2,9 @@
   "id": "324930013",
   "url": "https://issues.chromium.org/issues/324930013",
   "title": "monorail: issue chart page leaks unredacted emails",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Issue Tracker, Platform>DevTools",
   "os_platforms": [
     "Windows"

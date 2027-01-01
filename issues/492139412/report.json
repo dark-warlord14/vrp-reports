@@ -2,8 +2,8 @@
   "id": "492139412",
   "url": "https://issues.chromium.org/issues/492139412",
   "title": "UAF write in Dawn wire server: BufferUpdateMappedData writes to freed GPU memory after DeviceDestroy",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Wire",
   "os_platforms": [

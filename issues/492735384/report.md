@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492735384](https://issues.chromium.org/issues/492735384) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>CSS |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

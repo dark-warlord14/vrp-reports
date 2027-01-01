@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061152](https://issues.chromium.org/issues/40061152) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>Cookies, Mobile>Intents |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |

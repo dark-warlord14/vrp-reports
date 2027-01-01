@@ -2,8 +2,8 @@
   "id": "40059774",
   "url": "https://issues.chromium.org/issues/40059774",
   "title": "Security: UAF in PermissionPromptBubbleView",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Views, UI>Browser>Permissions>Prompts",
   "os_platforms": [

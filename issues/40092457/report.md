@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092457](https://issues.chromium.org/issues/40092457) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>Auth, UI>Browser>Mobile, UI>Browser>Navigation |
 | **Platforms** | Android |
 | **Reporter** | ma...@gmail.com |

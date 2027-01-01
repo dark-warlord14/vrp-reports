@@ -2,9 +2,9 @@
   "id": "470928605",
   "url": "https://issues.chromium.org/issues/470928605",
   "title": "On Ubuntu (or other Linux-based systems) an attacker can steal files uploaded to other sites with little user interaction.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Linux Toolkit Theming",
   "os_platforms": [
     "Linux",

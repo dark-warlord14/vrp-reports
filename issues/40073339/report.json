@@ -2,8 +2,8 @@
   "id": "40073339",
   "url": "https://issues.chromium.org/issues/40073339",
   "title": "Security: Debug check failed: output_instr_index_ == definition_block->last_instruction_index() in v8/src/compiler/backend/mid-tier-register-allocator.cc:583",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>WebAssembly",
   "os_platforms": [

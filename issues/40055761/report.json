@@ -2,9 +2,9 @@
   "id": "40055761",
   "url": "https://issues.chromium.org/issues/40055761",
   "title": "Security: PresentationRequest dialog can appear over the wrong tab",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Cast>UI, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

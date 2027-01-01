@@ -2,8 +2,8 @@
   "id": "40065256",
   "url": "https://issues.chromium.org/issues/40065256",
   "title": "Heap-use-after-free in ui::AXTreeSerializer<blink::AXObject*>::AnyDescendantWasReparented",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Accessibility, Internals>Accessibility",
   "os_platforms": [

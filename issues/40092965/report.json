@@ -2,9 +2,9 @@
   "id": "40092965",
   "url": "https://issues.chromium.org/issues/40092965",
   "title": "Permissions request clickjacking flaw report:",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>WebAPKs, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Android"

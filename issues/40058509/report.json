@@ -2,8 +2,8 @@
   "id": "40058509",
   "url": "https://issues.chromium.org/issues/40058509",
   "title": "Security: [ANGLE] Heap-buffer-overflow in TextureVk::prepareForGenerateMipmap",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

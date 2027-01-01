@@ -2,9 +2,9 @@
   "id": "40089575",
   "url": "https://issues.chromium.org/issues/40089575",
   "title": "signed integer overflow in blink::WebGLRenderingContextBase::ValidateTexImageSubRectangle<blink::Image>",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [
     "Android",

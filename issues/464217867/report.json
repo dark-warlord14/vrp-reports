@@ -2,9 +2,9 @@
   "id": "464217867",
   "url": "https://issues.chromium.org/issues/464217867",
   "title": "Insufficient URL Scheme Validation in regex_rules_matcher.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Linux",

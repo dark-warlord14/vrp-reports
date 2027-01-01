@@ -2,9 +2,9 @@
   "id": "411544197",
   "url": "https://issues.chromium.org/issues/411544197",
   "title": "A vulnerability in FileSystemFileHandle.move bypasses download restrictions.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Android",

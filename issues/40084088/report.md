@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084088](https://issues.chromium.org/issues/40084088) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **CVE IDs** | CVE-2016-1686 |
 | **Reporter** | st...@gmail.com |

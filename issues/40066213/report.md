@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40066213](https://issues.chromium.org/issues/40066213) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | kv...@googlecontrib.kvakil.me |

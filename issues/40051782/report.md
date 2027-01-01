@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051782](https://issues.chromium.org/issues/40051782) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>AppManifest |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

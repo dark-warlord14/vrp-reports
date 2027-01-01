@@ -2,8 +2,8 @@
   "id": "442444724",
   "url": "https://issues.chromium.org/issues/442444724",
   "title": "Heap-buffer-overflow/wild-read in dawn::native::`anonymous namespace'::ReflectEntryPointUsingTint ",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

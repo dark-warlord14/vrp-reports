@@ -2,8 +2,8 @@
   "id": "506653647",
   "url": "https://issues.chromium.org/issues/506653647",
   "title": "WebGL Memory Corruption via Passthrough Decoder Bound Buffers Cache Desync",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

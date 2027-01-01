@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059875](https://issues.chromium.org/issues/40059875) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Platforms** | Windows |
 | **Reporter** | xp...@gmail.com |

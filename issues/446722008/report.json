@@ -2,8 +2,8 @@
   "id": "446722008",
   "url": "https://issues.chromium.org/issues/446722008",
   "title": "heap-use-after-free in content::indexed_db::Database::connections_ when force_closing_ is true",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

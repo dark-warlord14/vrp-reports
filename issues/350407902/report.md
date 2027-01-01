@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [350407902](https://issues.chromium.org/issues/350407902) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>ServiceWorker |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

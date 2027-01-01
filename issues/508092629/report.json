@@ -2,8 +2,8 @@
   "id": "508092629",
   "url": "https://issues.chromium.org/issues/508092629",
   "title": "V8 Sandbox Escape: Stale MicrotaskQueue cache leads to OOS write",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

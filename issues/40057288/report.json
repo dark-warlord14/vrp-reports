@@ -2,9 +2,9 @@
   "id": "40057288",
   "url": "https://issues.chromium.org/issues/40057288",
   "title": "SUMMARY: AddressSanitizer: heap-use-after-free web_view_impl.cc:1020 in blink::WebViewImpl::ClosePagePopup",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WindowDialog",
   "os_platforms": [
     "Android",

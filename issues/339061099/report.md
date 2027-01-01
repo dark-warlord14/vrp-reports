@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [339061099](https://issues.chromium.org/issues/339061099) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Input>KeyboardShortcuts |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

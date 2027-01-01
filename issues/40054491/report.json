@@ -2,9 +2,9 @@
   "id": "40054491",
   "url": "https://issues.chromium.org/issues/40054491",
   "title": "Security: Offline view bypasses Content-Security-Policy of the original page",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, UI>Browser>ReaderMode",
   "os_platforms": [
     "iOS"

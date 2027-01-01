@@ -2,9 +2,9 @@
   "id": "40096013",
   "url": "https://issues.chromium.org/issues/40096013",
   "title": "Security: PDFium (XFA) Use-after-free in CXFA_FFComboBox::OnKillFocus",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

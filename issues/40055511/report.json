@@ -2,8 +2,8 @@
   "id": "40055511",
   "url": "https://issues.chromium.org/issues/40055511",
   "title": "Security: OOB read when attempting to add tab to group after groups have changed",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40065154",
   "url": "https://issues.chromium.org/issues/40065154",
   "title": "Security: UAF in AutofillSnackbarController",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Autofill>Payments",
   "os_platforms": [

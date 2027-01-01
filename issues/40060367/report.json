@@ -2,9 +2,9 @@
   "id": "40060367",
   "url": "https://issues.chromium.org/issues/40060367",
   "title": "Security: UTF chartorune heap-buffer-overflow crash",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>OptimizationGuide",
   "os_platforms": [
     "Android",

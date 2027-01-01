@@ -2,8 +2,8 @@
   "id": "505823721",
   "url": "https://issues.chromium.org/issues/505823721",
   "title": "V8: Turboshaft miscompilation: Operand drop in TryReduceRorInTree allows potential sandbox bypass",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turboshaft",
   "os_platforms": [

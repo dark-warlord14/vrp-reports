@@ -2,8 +2,8 @@
   "id": "467474391",
   "url": "https://issues.chromium.org/issues/467474391",
   "title": "Use-after-poison in base::MemoryConsumer::UpdateMemoryLimit",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>MemoryCoordinator",
   "os_platforms": [

@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062042](https://issues.chromium.org/issues/40062042) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Enterprise, Enterprise>Connectors |
+| **Component** | Enterprise, Enterprise>Threat protection |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |
 | **Assignee** | ro...@chromium.org |

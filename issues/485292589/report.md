@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485292589](https://issues.chromium.org/issues/485292589) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebAudio |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |
 | **Assignee** | mj...@chromium.org |
 | **Created** | 2026-02-18 |

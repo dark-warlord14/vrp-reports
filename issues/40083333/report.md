@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083333](https://issues.chromium.org/issues/40083333) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Forms>Select, Blink>Input |
 | **Reporter** | he...@gmail.com |
 | **Assignee** | dt...@chromium.org |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059457](https://issues.chromium.org/issues/40059457) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Portals, Platform>DevTools |
 | **Platforms** | Windows |
 | **Reporter** | xp...@gmail.com |

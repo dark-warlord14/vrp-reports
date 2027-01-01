@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094866](https://issues.chromium.org/issues/40094866) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>PageSecurityState |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | de...@gmail.com |

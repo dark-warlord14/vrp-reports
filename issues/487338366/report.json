@@ -2,8 +2,8 @@
   "id": "487338366",
   "url": "https://issues.chromium.org/issues/487338366",
   "title": "Use-after-free in CreateNewWindow via SINGLETON_TAB disposition leads to sandbox escape",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WindowDialog",
   "os_platforms": [

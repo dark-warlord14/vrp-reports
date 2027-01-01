@@ -2,8 +2,8 @@
   "id": "40059400",
   "url": "https://issues.chromium.org/issues/40059400",
   "title": "[v8] Integer overflow leading to OOB/CHECK in icu_71::FormattedStringBuilder::prepareForInsertHelper",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Internationalization",
   "os_platforms": [

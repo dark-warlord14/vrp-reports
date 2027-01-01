@@ -2,9 +2,9 @@
   "id": "40056972",
   "url": "https://issues.chromium.org/issues/40056972",
   "title": "Security: Manifest.json can display overlay on non-origin tabs",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>WebAppInstalls>Android",
   "os_platforms": [
     "Android"

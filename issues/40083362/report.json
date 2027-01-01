@@ -2,8 +2,8 @@
   "id": "40083362",
   "url": "https://issues.chromium.org/issues/40083362",
   "title": "Heap-use-after-free in content::IndexedDBBackingStore::Transaction::ChainedBlobWriterImpl::ReportWriteC",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [

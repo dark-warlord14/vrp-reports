@@ -2,8 +2,8 @@
   "id": "40096130",
   "url": "https://issues.chromium.org/issues/40096130",
   "title": "Security: Crash in content::`anonymous namespace'::OnInstallPaymentApp",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Payments",
   "os_platforms": [

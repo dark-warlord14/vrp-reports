@@ -2,8 +2,8 @@
   "id": "40056774",
   "url": "https://issues.chromium.org/issues/40056774",
   "title": "AddressSanitizer: heap-buffer-overflow mojo::internal::Serializer<BigBufferDataView,BigBufferView>::Serialize",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ShapeDetection, Internals>Core, Internals>Mojo>Bindings",
   "os_platforms": [

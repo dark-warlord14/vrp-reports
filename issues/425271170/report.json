@@ -2,8 +2,8 @@
   "id": "425271170",
   "url": "https://issues.chromium.org/issues/425271170",
   "title": "GPU process crash via WebGPU shader - global-buffer-overflow in Mesa lower_mem_store",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

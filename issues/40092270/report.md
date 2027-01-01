@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092270](https://issues.chromium.org/issues/40092270) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

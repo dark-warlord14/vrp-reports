@@ -2,9 +2,9 @@
   "id": "40095928",
   "url": "https://issues.chromium.org/issues/40095928",
   "title": "Security: forced redirection from cross-origin iframe",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

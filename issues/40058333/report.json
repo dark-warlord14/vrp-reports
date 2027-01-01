@@ -2,9 +2,9 @@
   "id": "40058333",
   "url": "https://issues.chromium.org/issues/40058333",
   "title": "Security: AddressSanitizer: heap-use-after-free on drag_drop_controller.cc (chromeOS and Lacros)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>DataTransfer",
   "os_platforms": [
     "ChromeOS"

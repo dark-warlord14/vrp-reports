@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061894](https://issues.chromium.org/issues/40061894) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Runtime |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | wh...@gmail.com |

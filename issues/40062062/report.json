@@ -2,8 +2,8 @@
   "id": "40062062",
   "url": "https://issues.chromium.org/issues/40062062",
   "title": "Security: CVE-2022-3970 was fixed in libtiff and published but not propagated to Pdfium yet",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

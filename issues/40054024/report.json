@@ -2,8 +2,8 @@
   "id": "40054024",
   "url": "https://issues.chromium.org/issues/40054024",
   "title": " uaf in AudioNodeOutput::Pull",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "474948986",
   "url": "https://issues.chromium.org/issues/474948986",
   "title": "Chrome Windows - PIP Window Displays Incorrect Origin When Domain Uses RTL Characters",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Linux",

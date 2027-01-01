@@ -2,9 +2,9 @@
   "id": "40063731",
   "url": "https://issues.chromium.org/issues/40063731",
   "title": "Security: Race Condition UAF in l2cap_disconnect_req and l2cap_disconnect_rsp",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

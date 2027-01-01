@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056774](https://issues.chromium.org/issues/40056774) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>ShapeDetection, Internals>Core, Internals>Mojo>Bindings |
 | **Platforms** | Linux, Mac, Windows |

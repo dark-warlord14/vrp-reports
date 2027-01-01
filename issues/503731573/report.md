@@ -1,11 +1,11 @@
-# Browser Process Heap-Use-After-Free in Digital Credentials API (Renderer → Browser Memory Corruption)
+# Incomplete Fix: Reentrant Teardown in Digital Credentials API Leads to Use-After-Free / Invalid Object Lifetime in Browser Process
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503731573](https://issues.chromium.org/issues/503731573) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>Identity>DigitalCredentials |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wo...@gmail.com |

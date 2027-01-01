@@ -2,8 +2,8 @@
   "id": "496524586",
   "url": "https://issues.chromium.org/issues/496524586",
   "title": "setHTML() fails open on invalid SanitizerConfig, inserting unsanitized HTML with active scripts into the live DOM",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>SecurityFeature>SanitizerAPI",
   "os_platforms": [

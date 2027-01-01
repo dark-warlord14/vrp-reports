@@ -2,9 +2,9 @@
   "id": "392375312",
   "url": "https://issues.chromium.org/issues/392375312",
   "title": "Information Leak via Out-of-Bounds Read in media::AudioBuffer",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [
     "Android",

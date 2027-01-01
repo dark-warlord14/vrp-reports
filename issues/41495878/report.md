@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41495878](https://issues.chromium.org/issues/41495878) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |
 | **Reporter** | ra...@gmail.com |

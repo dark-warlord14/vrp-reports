@@ -2,8 +2,8 @@
   "id": "40060340",
   "url": "https://issues.chromium.org/issues/40060340",
   "title": "heap-use-after-free in WebDragSourceAura::CancelDrag",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Portals",
   "os_platforms": [

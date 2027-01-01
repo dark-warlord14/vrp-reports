@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [335222589](https://issues.chromium.org/issues/335222589) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows |
 | **Reporter** | ph...@google.com |

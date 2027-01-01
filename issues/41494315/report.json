@@ -2,9 +2,9 @@
   "id": "41494315",
   "url": "https://issues.chromium.org/issues/41494315",
   "title": "Security: Select Options Can Escape Across Tabs",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>Select, Blink>HTML, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Fuchsia",

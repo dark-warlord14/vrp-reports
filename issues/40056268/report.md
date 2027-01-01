@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056268](https://issues.chromium.org/issues/40056268) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Forms>Color |
 | **Reporter** | ch...@gmail.com |

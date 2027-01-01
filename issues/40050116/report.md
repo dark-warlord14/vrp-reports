@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050116](https://issues.chromium.org/issues/40050116) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>Audio, Blink>WebAudio |
 | **Platforms** | Windows |
 | **Reporter** | jo...@microsoft.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [328109821](https://issues.chromium.org/issues/328109821) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>GPU>SwiftShader |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

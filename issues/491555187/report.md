@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [491555187](https://issues.chromium.org/issues/491555187) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

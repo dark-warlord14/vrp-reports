@@ -2,9 +2,9 @@
   "id": "493099940",
   "url": "https://issues.chromium.org/issues/493099940",
   "title": "Heap corruption in GPU process via unchecked tensor rank in WebNN constant transpose",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40069958",
   "url": "https://issues.chromium.org/issues/40069958",
   "title": "use-after-poison in blink::CollectChildrenAndRemoveFromOldParent",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>DOM",
   "os_platforms": [
     "Android",

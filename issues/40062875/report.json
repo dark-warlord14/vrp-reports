@@ -2,9 +2,9 @@
   "id": "40062875",
   "url": "https://issues.chromium.org/issues/40062875",
   "title": "v8 oob read in turboshaft::Graph::IncrementInputUses",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Linux",

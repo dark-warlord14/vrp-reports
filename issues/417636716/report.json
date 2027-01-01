@@ -2,9 +2,9 @@
   "id": "417636716",
   "url": "https://issues.chromium.org/issues/417636716",
   "title": "V8 Sandbox Bypass: Stack corruption via signature mismatch during call baseline code",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

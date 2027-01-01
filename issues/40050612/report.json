@@ -2,9 +2,9 @@
   "id": "40050612",
   "url": "https://issues.chromium.org/issues/40050612",
   "title": "Security: Out of bounds index in array in function parameters",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Language",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "507365348",
   "url": "https://issues.chromium.org/issues/507365348",
   "title": "SpdyStream Use-After-Free in QueueNextDataFrame via PrefacePing drain",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Network>HTTP2",
   "os_platforms": [

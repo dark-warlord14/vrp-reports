@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056332](https://issues.chromium.org/issues/40056332) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>ContentSecurityPolicy, Platform>DevTools |
 | **Platforms** | Fuchsia, Linux, Mac, Windows |
 | **CVE IDs** | CVE-2016-5157, CVE-2019-1986, CVE-2019-1987, CVE-2019-1988 |

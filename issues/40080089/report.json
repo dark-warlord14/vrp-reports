@@ -2,9 +2,9 @@
   "id": "40080089",
   "url": "https://issues.chromium.org/issues/40080089",
   "title": "Security: Microphone access not blocked if you lock your phone.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>Audio, Privacy",
   "os_platforms": [
     "Android"

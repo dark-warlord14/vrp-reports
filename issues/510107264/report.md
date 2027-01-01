@@ -1,15 +1,15 @@
-# Update Poc: Container-Overflow in `SurfaceAllocationGroup::OnFirstSurfaceActivation` due to reentrant mutation of `active_embedders_` in GPU process
+# [Security][Viz] Iterator invalidation in SurfaceAllocationGroup::OnFirstSurfaceActivation (incomplete fix for CVE-2026-7333)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [510107264](https://issues.chromium.org/issues/510107264) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Internals>Compositing |
+| **Component** | Internals>Services>Viz |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2026-7333 |
-| **Reporter** | se...@gmail.com |
+| **Reporter** | ng...@gmail.com |
 | **Assignee** | su...@google.com |
 | **Created** | 2026-05-06 |
 | **Bounty** | $3,000.00 |

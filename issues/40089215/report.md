@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089215](https://issues.chromium.org/issues/40089215) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Extensions, UI>Browser>Navigation |
 | **CVE IDs** | CVE-2017-15420 |
 | **Reporter** | aa...@umich.edu |

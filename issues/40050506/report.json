@@ -2,9 +2,9 @@
   "id": "40050506",
   "url": "https://issues.chromium.org/issues/40050506",
   "title": "Sandboxed iframe Document can end up sharing execution context/type system with iframe's initial about:blank Document",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>HTML>IFrame, Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

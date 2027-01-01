@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088802](https://issues.chromium.org/issues/40088802) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>DOM, Blink>Network |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

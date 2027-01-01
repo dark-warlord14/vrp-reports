@@ -2,8 +2,8 @@
   "id": "489579953",
   "url": "https://issues.chromium.org/issues/489579953",
   "title": "OOB Read in ANGLE Metal Backend During Block-Compressed PBO Texture Upload Crashes GPU Process on Mac",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>WebGL",
   "os_platforms": [

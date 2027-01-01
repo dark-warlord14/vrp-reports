@@ -2,9 +2,9 @@
   "id": "40051073",
   "url": "https://issues.chromium.org/issues/40051073",
   "title": "Unintended Data Leakage Through HTTP Request Headers",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>WebView",
   "os_platforms": [
     "Android"

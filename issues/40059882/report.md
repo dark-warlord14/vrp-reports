@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059882](https://issues.chromium.org/issues/40059882) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | OS>LaCrOS>Tablet, UI>Browser>TopChrome>TabStrip>ThumbnailTabStrip |
+| **Component** | UI>Browser>TopChrome>TabStrip>ThumbnailTabStrip |
 | **Reporter** | rh...@gmail.com |
 | **Assignee** | yu...@chromium.org |
 | **Created** | 2022-06-07 |

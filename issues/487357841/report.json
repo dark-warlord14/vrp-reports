@@ -2,8 +2,8 @@
   "id": "487357841",
   "url": "https://issues.chromium.org/issues/487357841",
   "title": "Reentrant socket destruction during ThrottlingP2PNetworkInterceptor timer callback leads to heap-use-after-free in the Network Service (browser process on Android)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>Network",
   "os_platforms": [

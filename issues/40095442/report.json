@@ -2,8 +2,8 @@
   "id": "40095442",
   "url": "https://issues.chromium.org/issues/40095442",
   "title": "Security: heap-use-after-free in blink::NGPaintFragment::AssociateWithLayoutObject",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Layout, Blink>Paint",
   "os_platforms": [

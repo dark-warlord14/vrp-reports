@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051603](https://issues.chromium.org/issues/40051603) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Windows |

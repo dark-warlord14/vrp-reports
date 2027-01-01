@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053161](https://issues.chromium.org/issues/40053161) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P3 |
+| **Status** | Duplicate |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>Compiler |
 | **Platforms** | Linux |
 | **Reporter** | wx...@gmail.com |

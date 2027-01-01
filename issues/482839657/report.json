@@ -2,8 +2,8 @@
   "id": "482839657",
   "url": "https://issues.chromium.org/issues/482839657",
   "title": "Security Check failed: Cannot create a handle without a HandleScope in v8::HandleScope::CreateHandle()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "384068255",
   "url": "https://issues.chromium.org/issues/384068255",
   "title": "The extension popup can appear over the PWA install prompt",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

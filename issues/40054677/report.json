@@ -2,9 +2,9 @@
   "id": "40054677",
   "url": "https://issues.chromium.org/issues/40054677",
   "title": "UAP in MojoWatcher::OnHandleReady",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>GarbageCollection, Internals>Mojo>Core",
   "os_platforms": [
     "Linux"

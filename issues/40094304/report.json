@@ -2,9 +2,9 @@
   "id": "40094304",
   "url": "https://issues.chromium.org/issues/40094304",
   "title": "Security: Google V8 Array.prototype Memory Corruption Vulnerability (TALOS-2019-0791)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40067456",
   "url": "https://issues.chromium.org/issues/40067456",
   "title": "Security: Desktop permission prompt tapjacking",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Views",
   "os_platforms": [
     "Fuchsia",

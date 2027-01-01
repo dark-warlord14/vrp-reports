@@ -2,9 +2,9 @@
   "id": "41483297",
   "url": "https://issues.chromium.org/issues/41483297",
   "title": "Security: Type confusion in Harmony Set methods (Leads to RCE)",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

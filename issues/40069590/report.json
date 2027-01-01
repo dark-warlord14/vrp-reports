@@ -2,8 +2,8 @@
   "id": "40069590",
   "url": "https://issues.chromium.org/issues/40069590",
   "title": "Security: Experimental features : ASAN error : GetNamedPropertyHandler",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [

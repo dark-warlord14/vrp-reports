@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093992](https://issues.chromium.org/issues/40093992) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Media |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ad...@microsoft.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056601](https://issues.chromium.org/issues/40056601) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>HTML>Parser |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | mi...@bentkowski.info |

@@ -2,9 +2,9 @@
   "id": "455899538",
   "url": "https://issues.chromium.org/issues/455899538",
   "title": "Bypass #443948855 - Allows Arbitrary Code Execution via \"Copy as cURL (cmd)\" in DevTools",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Windows"

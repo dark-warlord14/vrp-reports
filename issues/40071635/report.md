@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40071635](https://issues.chromium.org/issues/40071635) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Tools |
 | **Reporter** | an...@gmail.com |
 | **Assignee** | jo...@chromium.org |

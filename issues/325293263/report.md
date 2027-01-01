@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [325293263](https://issues.chromium.org/issues/325293263) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>CrashReporting, UI>Browser>TopChrome |
 | **Platforms** | Mac, Windows |
 | **Chrome Version** | 123.0.6301.2 |

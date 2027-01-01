@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [335611025](https://issues.chromium.org/issues/335611025) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>iOSWeb |
 | **Platforms** | iOS |
 | **CVE IDs** | CVE-2023-32445, CVE-2024-40785 |

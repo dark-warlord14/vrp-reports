@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061275](https://issues.chromium.org/issues/40061275) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GarbageCollection, Blink>WebAudio, Blink>Workers |
 | **Platforms** | Windows |

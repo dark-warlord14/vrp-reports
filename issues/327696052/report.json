@@ -2,8 +2,8 @@
   "id": "327696052",
   "url": "https://issues.chromium.org/issues/327696052",
   "title": "Security: heap-use-after-free in ScopedResourceUsageQuery::NotifyObservers",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>PerformanceManager",
   "os_platforms": [

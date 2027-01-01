@@ -2,8 +2,8 @@
   "id": "40062684",
   "url": "https://issues.chromium.org/issues/40062684",
   "title": "[TF::OptimizationBug] After optimization, running the \"poc.js\" yields segmentation fault",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Compiler, Blink>JavaScript>Runtime",
   "os_platforms": [

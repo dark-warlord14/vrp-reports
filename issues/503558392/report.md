@@ -1,15 +1,15 @@
-# Integer truncation in ANGLE D3D11 VertexDataManager leads to heap OOB read from compromised renderer on Windows
+# ANGLE D3D11: StoreStaticAttrib heap OOB read via integer wrap in vertex attribute offset — static_cast<int>(0x80000000) wraps to -2GB, sourceData points backward past buffer in GPU process
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503558392](https://issues.chromium.org/issues/503558392) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Windows |
 | **CVE IDs** | CVE-2026-6296 |
-| **Reporter** | je...@gmail.com |
+| **Reporter** | as...@gmail.com |
 | **Assignee** | am...@google.com |
 | **Created** | 2026-04-17 |
 | **Bounty** | $3,000.00 |

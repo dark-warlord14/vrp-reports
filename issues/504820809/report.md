@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [504820809](https://issues.chromium.org/issues/504820809) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Android, Linux, Windows, ChromeOS |
 | **Reporter** | mu...@winfunc.com |

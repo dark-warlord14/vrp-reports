@@ -2,9 +2,9 @@
   "id": "40087707",
   "url": "https://issues.chromium.org/issues/40087707",
   "title": "Security: Mismatched Origin Display in WebUSB and WebBluetooth Permissions Dialogs",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bluetooth, Blink>USB, UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Linux",

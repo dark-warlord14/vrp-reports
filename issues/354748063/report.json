@@ -2,9 +2,9 @@
   "id": "354748063",
   "url": "https://issues.chromium.org/issues/354748063",
   "title": "heap-use-after-free dawn\\src\\dawn\\native\\Device.cpp:285 in dawn::native::DeviceBase::DeviceLostEvent::Complete",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Dawn>Native",
   "os_platforms": [
     "Android",

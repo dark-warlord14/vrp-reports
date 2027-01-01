@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493900619](https://issues.chromium.org/issues/493900619) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Dawn |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

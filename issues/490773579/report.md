@@ -1,14 +1,14 @@
-# CSP doesn't block sourceMappingURL
+# Fetching source maps can bypass `connect-src` CSP via a removed frame
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490773579](https://issues.chromium.org/issues/490773579) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Sources |
-| **Platforms** | Linux, ChromeOS |
-| **Reporter** | no...@applitools.com |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Reporter** | al...@gmail.com |
 | **Assignee** | da...@google.com |
 | **Created** | 2026-03-08 |
 | **Bounty** | $1,000.00 |

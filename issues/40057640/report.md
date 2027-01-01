@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057640](https://issues.chromium.org/issues/40057640) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Loader |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

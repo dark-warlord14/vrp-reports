@@ -2,9 +2,9 @@
   "id": "40091053",
   "url": "https://issues.chromium.org/issues/40091053",
   "title": "SameSite cookie bypass via openWindow",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Internals>Network>Cookies",
   "os_platforms": [
     "Windows"

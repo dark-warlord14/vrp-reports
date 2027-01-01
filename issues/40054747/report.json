@@ -2,8 +2,8 @@
   "id": "40054747",
   "url": "https://issues.chromium.org/issues/40054747",
   "title": "Security: TALOS-2021-1241 Google Chrome WebAudio blink::AudioNodeOutput::Pull code execution vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

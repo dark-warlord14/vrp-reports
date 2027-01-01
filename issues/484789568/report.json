@@ -2,9 +2,9 @@
   "id": "484789568",
   "url": "https://issues.chromium.org/issues/484789568",
   "title": "V8: Instruction Stream Corruption in Sparkplug+ via Missing `is_short_builtin_calls_enabled()` Guard in `Runtime_PatchLoadICUninitializedBaseline`",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>JavaScript>Compiler>Sparkplug",
   "os_platforms": [
     "Android",

@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: UAF via Temporal.Duration.prototype.total
+# V8 Sandbox Bypass: UAF via Intl.v8BreakIterator
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484054137](https://issues.chromium.org/issues/484054137) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
-| **Component** | Blink>JavaScript>Runtime |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |
-| **Assignee** | is...@chromium.org |
+| **Assignee** | em...@google.com |
 | **Created** | 2026-02-13 |
 | **Bounty** | $5,000.00 |
 

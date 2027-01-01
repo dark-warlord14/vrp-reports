@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067213](https://issues.chromium.org/issues/40067213) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Fullscreen, UI>Browser>FullScreen |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pu...@gmail.com |

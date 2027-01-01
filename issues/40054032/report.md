@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054032](https://issues.chromium.org/issues/40054032) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>CORS, Internals>Network, Internals>Sandbox>SiteIsolation |
 | **Platforms** | Android, Fuchsia, Linux, Windows, ChromeOS |
 | **Reporter** | to...@gmail.com |

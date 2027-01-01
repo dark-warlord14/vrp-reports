@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [395544225](https://issues.chromium.org/issues/395544225) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Mobile>CustomTabs |
 | **Platforms** | Android |
 | **Chrome Version** | 132.0.0.0 |

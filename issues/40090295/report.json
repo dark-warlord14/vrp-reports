@@ -2,9 +2,9 @@
   "id": "40090295",
   "url": "https://issues.chromium.org/issues/40090295",
   "title": "Security: Bad cast to ChromeDownloadManagerDelegate* from DevToolsDownloadManagerDelegate*",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",

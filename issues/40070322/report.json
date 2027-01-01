@@ -2,9 +2,9 @@
   "id": "40070322",
   "url": "https://issues.chromium.org/issues/40070322",
   "title": "Security: DoS due to check missing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

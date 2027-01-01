@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062938](https://issues.chromium.org/issues/40062938) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Platforms** | Android |
 | **Reporter** | st...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051530](https://issues.chromium.org/issues/40051530) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature>IFrameSandbox, Internals>PlatformIntegration |
 | **Platforms** | Android |
 | **Reporter** | fr...@gmail.com |

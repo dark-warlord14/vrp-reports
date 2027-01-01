@@ -2,8 +2,8 @@
   "id": "40055911",
   "url": "https://issues.chromium.org/issues/40055911",
   "title": "Security: [ANGLE] Out-of-bound write in rx::Image11::GenerateMipmap",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

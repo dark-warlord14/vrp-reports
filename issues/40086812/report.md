@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086812](https://issues.chromium.org/issues/40086812) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Privacy |
 | **Reporter** | ch...@gmail.com |
 | **Assignee** | mk...@chromium.org |

@@ -2,9 +2,9 @@
   "id": "40089597",
   "url": "https://issues.chromium.org/issues/40089597",
   "title": "Wrong origin shown for permission prompts after navigations that lead to interstitials",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Interstitials, UI>Browser>Permissions>Prompts, UI>Notifications",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40089615",
   "url": "https://issues.chromium.org/issues/40089615",
   "title": "Security: Chrome does not percent-escape the URL passed to external handler",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>PlatformIntegration",
   "os_platforms": [
     "Linux",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484983991](https://issues.chromium.org/issues/484983991) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Skia |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

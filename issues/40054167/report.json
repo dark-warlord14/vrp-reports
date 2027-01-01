@@ -2,8 +2,8 @@
   "id": "40054167",
   "url": "https://issues.chromium.org/issues/40054167",
   "title": "Security: Security DCHECK failed: !NeedsLayout() || ChildLayoutBlockedByDisplayLock() in blink::LayoutObject::AssertLaidOut",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Layout, Blink>MathML",
   "os_platforms": [

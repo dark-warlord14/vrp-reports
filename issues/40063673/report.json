@@ -2,8 +2,8 @@
   "id": "40063673",
   "url": "https://issues.chromium.org/issues/40063673",
   "title": "Security: segv in JsonStringifier::SerializeString",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript>API, Blink>JavaScript>GarbageCollection, Blink>JavaScript>Runtime",
   "os_platforms": [

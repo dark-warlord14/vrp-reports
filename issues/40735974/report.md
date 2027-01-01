@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40735974](https://issues.chromium.org/issues/40735974) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | ki...@gmail.com |

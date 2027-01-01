@@ -2,9 +2,9 @@
   "id": "40062647",
   "url": "https://issues.chromium.org/issues/40062647",
   "title": "Security: Debug check failed: begin.valid().",
-  "status": "Fixed",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux",

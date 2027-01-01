@@ -2,8 +2,8 @@
   "id": "40050509",
   "url": "https://issues.chromium.org/issues/40050509",
   "title": "Security: PDFium heap-use-after-free in CPDFSDK_PageView::ExitWidget (XFA)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

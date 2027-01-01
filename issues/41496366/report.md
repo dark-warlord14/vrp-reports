@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [41496366](https://issues.chromium.org/issues/41496366) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Reporter** | je...@gmail.com |
 | **Assignee** | ni...@chromium.org |

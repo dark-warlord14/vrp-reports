@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474817168](https://issues.chromium.org/issues/474817168) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 143.0.7499.170 |

@@ -2,8 +2,8 @@
   "id": "40054448",
   "url": "https://issues.chromium.org/issues/40054448",
   "title": "heap bufferoverflow in VideoFrameYUVConverter ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

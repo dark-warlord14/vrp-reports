@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40051479](https://issues.chromium.org/issues/40051479) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>CORS, Blink>WebAudio |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "40066346",
   "url": "https://issues.chromium.org/issues/40066346",
   "title": "Initiator origin not shown in external protocol dialog with context menu open in new window / open in incognito window options inside an iframe",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

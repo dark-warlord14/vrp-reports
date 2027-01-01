@@ -2,9 +2,9 @@
   "id": "40076511",
   "url": "https://issues.chromium.org/issues/40076511",
   "title": "Heap-use-after-free in skia::BGRAConvolve2D",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "Blink, Blink>Layout",
   "os_platforms": [
     "Windows"

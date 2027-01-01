@@ -2,8 +2,8 @@
   "id": "40063127",
   "url": "https://issues.chromium.org/issues/40063127",
   "title": "Security:  UAF in PlatformAuthNavigationThrottle::FetchHeadersCallback",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Enterprise",
   "os_platforms": [

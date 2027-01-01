@@ -2,9 +2,9 @@
   "id": "377321465",
   "url": "https://issues.chromium.org/issues/377321465",
   "title": "GPU process crash via WebGPU shader - unknown-crash at fs_nir_emit_alu in brw_fs_nir.cpp",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Dawn>Tint",
   "os_platforms": [
     "Linux",

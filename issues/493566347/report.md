@@ -1,10 +1,10 @@
-# ORT DML EP: heap-buffer-overflow in CreateCpuResource via int4/uint4 constants
+# ORT DML EP: new-delete-type-mismatch via WebNN quantizeLinear
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493566347](https://issues.chromium.org/issues/493566347) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebML |
 | **Platforms** | Windows |

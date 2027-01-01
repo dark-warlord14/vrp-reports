@@ -2,9 +2,9 @@
   "id": "40059980",
   "url": "https://issues.chromium.org/issues/40059980",
   "title": "An iframe on a different domain can change the location to about:blank which enables you to access properties on the window. document.baseURI is leaked from the parent frame.",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

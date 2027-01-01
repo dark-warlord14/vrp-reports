@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063885](https://issues.chromium.org/issues/40063885) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P3 |
-| **Component** | Platform>DevTools>Privacy and Security, Platform>Extensions |
+| **Status** | Assigned |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
+| **Component** | Platform>DevTools>Security, Platform>Extensions |
 | **Platforms** | Fuchsia, Linux, Mac, ChromeOS |
 | **Reporter** | re...@gmail.com |
 | **Assignee** | ab...@microsoft.com |

@@ -2,8 +2,8 @@
   "id": "40062832",
   "url": "https://issues.chromium.org/issues/40062832",
   "title": "Security: [swiftshader] heap-use-after-free on vk::Query::start",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053099](https://issues.chromium.org/issues/40053099) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

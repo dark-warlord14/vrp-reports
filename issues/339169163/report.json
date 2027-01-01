@@ -2,8 +2,8 @@
   "id": "339169163",
   "url": "https://issues.chromium.org/issues/339169163",
   "title": "GPU process crash via WebGPU shader - OOB in ComputeExitLimit at",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

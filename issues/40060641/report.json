@@ -2,8 +2,8 @@
   "id": "40060641",
   "url": "https://issues.chromium.org/issues/40060641",
   "title": "Security: potential buffer overflow in zlib - CVE-2022-37434",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Unknown",
   "os_platforms": [

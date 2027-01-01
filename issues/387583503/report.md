@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [387583503](https://issues.chromium.org/issues/387583503) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>MediaStream |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 133.0.6936.0 |

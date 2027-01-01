@@ -2,9 +2,9 @@
   "id": "40056896",
   "url": "https://issues.chromium.org/issues/40056896",
   "title": "javascript URL is broken in ChromeCustom tab for Android Apps",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>Intents, UI>Browser>Mobile>CustomTabs",
   "os_platforms": [
     "Android"

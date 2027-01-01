@@ -2,8 +2,8 @@
   "id": "40060150",
   "url": "https://issues.chromium.org/issues/40060150",
   "title": "heap-overflow in blink::TableLayoutAlgorithmAuto::InsertSpanCell table_layout_algorithm_auto.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

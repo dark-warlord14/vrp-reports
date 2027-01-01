@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060173](https://issues.chromium.org/issues/40060173) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Platform>DevTools>Privacy and Security |
+| **Component** | Platform>DevTools>Security |
 | **Platforms** | Windows |
 | **Reporter** | nd...@protonmail.com |
 | **Assignee** | ds...@chromium.org |

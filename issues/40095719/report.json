@@ -2,9 +2,9 @@
   "id": "40095719",
   "url": "https://issues.chromium.org/issues/40095719",
   "title": "The Permission for an important activity is set to null, as the result it can launched by any app.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Bookmarks",
   "os_platforms": [
     "Android"

@@ -2,9 +2,9 @@
   "id": "40053129",
   "url": "https://issues.chromium.org/issues/40053129",
   "title": "Security: UAF in  CSSLayout worklet",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Layout",
   "os_platforms": [
     "Android",

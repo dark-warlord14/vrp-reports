@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493955227](https://issues.chromium.org/issues/493955227) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Services>Viz |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [349251460](https://issues.chromium.org/issues/349251460) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Mobile>ReadingList |
 | **Platforms** | iOS |
 | **Chrome Version** | 126.0.0.0 |

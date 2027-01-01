@@ -2,8 +2,8 @@
   "id": "40057594",
   "url": "https://issues.chromium.org/issues/40057594",
   "title": "Security: UAP on creating WebAssembly memories on document reload",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GarbageCollection",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40068825",
   "url": "https://issues.chromium.org/issues/40068825",
   "title": "Security: Debug check failed: HasBytecodeArray()",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript>Runtime, Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

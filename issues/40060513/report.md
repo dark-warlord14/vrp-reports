@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060513](https://issues.chromium.org/issues/40060513) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
-| **Component** | Internals>Aura, OS>Inputs |
+| **Component** | Internals>Aura |
 | **Platforms** | ChromeOS |
 | **Reporter** | rh...@gmail.com |
 | **Assignee** | os...@chromium.org |

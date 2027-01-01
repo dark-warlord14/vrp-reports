@@ -2,9 +2,9 @@
   "id": "40054299",
   "url": "https://issues.chromium.org/issues/40054299",
   "title": "Security: Reloading iframes with data: src causes partial CSP bypass",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

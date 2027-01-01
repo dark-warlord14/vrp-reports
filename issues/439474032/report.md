@@ -1,14 +1,14 @@
-# Arbitrary OOB read and write with WebGL via SwiftShader
+# error download app
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [439474032](https://issues.chromium.org/issues/439474032) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Not Reproducible |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>WebGL, Internals>GPU>ANGLE |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ma...@gmail.com |
+| **Reporter** | pu...@gmail.com |
 | **Assignee** | sy...@chromium.org |
 | **Created** | 2025-08-18 |
 | **Bounty** | $10,000.00 |

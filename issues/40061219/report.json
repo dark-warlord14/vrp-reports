@@ -2,8 +2,8 @@
   "id": "40061219",
   "url": "https://issues.chromium.org/issues/40061219",
   "title": "Security: Files saved through showSaveFilePicker have unexpected read access",
-  "status": "Verified",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
   "priority": "P4",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [

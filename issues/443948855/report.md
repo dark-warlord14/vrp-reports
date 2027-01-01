@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [443948855](https://issues.chromium.org/issues/443948855) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools>Network |
 | **Platforms** | Windows |
 | **Reporter** | we...@gmail.com |

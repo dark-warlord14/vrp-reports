@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40079674](https://issues.chromium.org/issues/40079674) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Canvas, Blink>SVG |
-| **Reporter** | ch...@gmail.com |
+| **Reporter** | ma...@Christian-Schneider.net |
 | **Assignee** | pd...@chromium.org |
 | **Created** | 2014-06-04 |
 | **Bounty** | $2,000.00 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40093650](https://issues.chromium.org/issues/40093650) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Internals>Skia |
 | **Platforms** | Linux |
 | **Reporter** | cl...@chromium.org |

@@ -2,9 +2,9 @@
   "id": "40062472",
   "url": "https://issues.chromium.org/issues/40062472",
   "title": "V8 type confusion of Undefined as v8::Function in ServiceWorkerGlobalScope::FetchHandlerType",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>ServiceWorker",
   "os_platforms": [
     "Linux"

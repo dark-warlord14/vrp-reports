@@ -2,9 +2,9 @@
   "id": "40056840",
   "url": "https://issues.chromium.org/issues/40056840",
   "title": "Security: Chrome incorrectly interprets newlines in HTTP headers in HTTP/3, allowing for some header splitting possibilities",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Network>QUIC",
   "os_platforms": [
     "Android",

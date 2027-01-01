@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055039](https://issues.chromium.org/issues/40055039) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>WebRTC, Internals |
 | **Reporter** | ch...@gmail.com |
 | **Assignee** | mf...@chromium.org |

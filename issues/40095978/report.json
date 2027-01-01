@@ -2,8 +2,8 @@
   "id": "40095978",
   "url": "https://issues.chromium.org/issues/40095978",
   "title": "Use-after-poison in blink::Node::EnsureEventTargetData",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DOM, Blink>GarbageCollection, Blink>JavaScript>GarbageCollection",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40060213",
   "url": "https://issues.chromium.org/issues/40060213",
   "title": "Security: UAF in PermissionAuditingService multiple functions",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Permissions",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "324690505",
   "url": "https://issues.chromium.org/issues/324690505",
   "title": "Debug check failed: i.valid(). in v8",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Linux"

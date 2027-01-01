@@ -2,9 +2,9 @@
   "id": "433407763",
   "url": "https://issues.chromium.org/issues/433407763",
   "title": "V8 sandbox bypass due to NativeModule swapping while module instantiation was ongoing",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

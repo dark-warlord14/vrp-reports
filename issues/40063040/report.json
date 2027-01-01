@@ -2,8 +2,8 @@
   "id": "40063040",
   "url": "https://issues.chromium.org/issues/40063040",
   "title": "Security: Uninitialized Pointer in `msm_parse_post_deps`",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>VendorSpecific",
   "os_platforms": [

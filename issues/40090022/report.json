@@ -2,9 +2,9 @@
   "id": "40090022",
   "url": "https://issues.chromium.org/issues/40090022",
   "title": "Security: privileged XSS in chrome-devtools://devtools/remote with old frontend (insufficient validation of remoteFrontendUrl)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Android",

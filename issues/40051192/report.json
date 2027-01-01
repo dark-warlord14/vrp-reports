@@ -2,9 +2,9 @@
   "id": "40051192",
   "url": "https://issues.chromium.org/issues/40051192",
   "title": "Security: open an evil exe file via a \"shortcut\" in chrome://downloads/",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

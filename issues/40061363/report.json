@@ -2,9 +2,9 @@
   "id": "40061363",
   "url": "https://issues.chromium.org/issues/40061363",
   "title": "uaf in FederatedAuthRequestImpl",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Windows"

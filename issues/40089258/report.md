@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089258](https://issues.chromium.org/issues/40089258) |
-| **Status** | Accepted |
-| **Severity** | S1-High |
-| **Priority** | P3 |
+| **Status** | Assigned |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Blink>ServiceWorker |
 | **Platforms** | Mac |
 | **Reporter** | s....@gmail.com |

@@ -2,8 +2,8 @@
   "id": "40064616",
   "url": "https://issues.chromium.org/issues/40064616",
   "title": "Security: Side-channel attack allows accessing the browsing history",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Paint, Internals>GPU",
   "os_platforms": [

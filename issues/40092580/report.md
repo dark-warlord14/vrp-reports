@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092580](https://issues.chromium.org/issues/40092580) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | iOS |
 | **Reporter** | pi...@gmail.com |

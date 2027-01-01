@@ -2,9 +2,9 @@
   "id": "390333882",
   "url": "https://issues.chromium.org/issues/390333882",
   "title": "[Chrome Ios] Blank Address Bar via Blob Null Possible Spoof",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "iOS"

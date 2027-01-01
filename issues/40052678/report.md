@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052678](https://issues.chromium.org/issues/40052678) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF, Internals>Skia |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "40082069",
   "url": "https://issues.chromium.org/issues/40082069",
   "title": "Crash in third_party xdg_mime library when unable to handle long file paths",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P2",
   "component": "Internals",
   "os_platforms": [
     "Linux"

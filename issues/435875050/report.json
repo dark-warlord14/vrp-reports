@@ -2,8 +2,8 @@
   "id": "435875050",
   "url": "https://issues.chromium.org/issues/435875050",
   "title": "WebGPU dawn::native::d3d12::ResourceAllocatorManager::Tick Heap-Use-After-Free",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

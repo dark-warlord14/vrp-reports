@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056900](https://issues.chromium.org/issues/40056900) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Privacy |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | al...@alesandroortiz.com |

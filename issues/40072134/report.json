@@ -2,9 +2,9 @@
   "id": "40072134",
   "url": "https://issues.chromium.org/issues/40072134",
   "title": "URL Spoofing in Document PiP; related to issue 1450376; regression?",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40053671",
   "url": "https://issues.chromium.org/issues/40053671",
   "title": "Security: showSaveFilePicker allowing to save .lnk and .local files on windows!",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [
     "Linux",

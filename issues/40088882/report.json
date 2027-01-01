@@ -2,9 +2,9 @@
   "id": "40088882",
   "url": "https://issues.chromium.org/issues/40088882",
   "title": "Security: Address bar RTL spoofing using hebrew",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox, UI>Internationalization>RTL",
   "os_platforms": [
     "Mac",

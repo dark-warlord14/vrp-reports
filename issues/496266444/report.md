@@ -1,15 +1,15 @@
-# Non trivial number of AutoCloseableRouter finalizer exceptions
+# Mojo handle double-close / use after close leads to uaf/double free
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [496266444](https://issues.chromium.org/issues/496266444) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
-| **Component** | Internals>Mojo>Bindings |
-| **Platforms** | Android |
-| **Reporter** | ds...@chromium.org |
-| **Assignee** | dc...@chromium.org |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P1 |
+| **Component** | Blink>WebShare |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Reporter** | da...@gmail.com |
+| **Assignee** | di...@google.com |
 | **Created** | 2026-03-26 |
 | **Bounty** | Confirmed (amount unknown) |
 

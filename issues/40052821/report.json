@@ -2,9 +2,9 @@
   "id": "40052821",
   "url": "https://issues.chromium.org/issues/40052821",
   "title": "Security: Private file upload (data exfiltration)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Mobile>Intents",
   "os_platforms": [
     "Android"

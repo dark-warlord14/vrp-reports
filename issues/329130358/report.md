@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [329130358](https://issues.chromium.org/issues/329130358) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>Runtime, Infra>Client>V8 |
 | **Platforms** | Linux, Mac |

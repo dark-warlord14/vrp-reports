@@ -2,9 +2,9 @@
   "id": "40053089",
   "url": "https://issues.chromium.org/issues/40053089",
   "title": "Security: Extensions can capture contents of local files using Page.captureScreenshot with fromSurface set to false",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [
     "Windows"

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486495143](https://issues.chromium.org/issues/486495143) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebRTC |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

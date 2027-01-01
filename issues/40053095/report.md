@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053095](https://issues.chromium.org/issues/40053095) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>PresentationAPI |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

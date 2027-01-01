@@ -2,8 +2,8 @@
   "id": "40052705",
   "url": "https://issues.chromium.org/issues/40052705",
   "title": "Security: Chrome Update - Arbitrary Folder Delete // Privilege Escalation",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [

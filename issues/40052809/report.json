@@ -2,8 +2,8 @@
   "id": "40052809",
   "url": "https://issues.chromium.org/issues/40052809",
   "title": "Security: Task Scheduling - Use After Free in TaskQueueImpl::CreateTaskRunner().",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Workers, Internals>TaskScheduling",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054677](https://issues.chromium.org/issues/40054677) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>GarbageCollection, Internals>Mojo>Core |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

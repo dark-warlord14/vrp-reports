@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [353628445](https://issues.chromium.org/issues/353628445) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>API, Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Runtime |
 | **Platforms** | Linux |

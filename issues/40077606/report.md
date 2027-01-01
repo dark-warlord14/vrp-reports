@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077606](https://issues.chromium.org/issues/40077606) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Network>SSL |
 | **CVE IDs** | CVE-2013-2853 |
 | **Reporter** | an...@gmail.com |

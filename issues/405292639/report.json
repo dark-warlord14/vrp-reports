@@ -2,8 +2,8 @@
   "id": "405292639",
   "url": "https://issues.chromium.org/issues/405292639",
   "title": "AddressSanitizer: heap-use-after-free on address 0x7da147715900 at pc 0x55baa6985542 bp 0x7ffe146adfd0 sp 0x7ffe146adfc8",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>USB",
   "os_platforms": [

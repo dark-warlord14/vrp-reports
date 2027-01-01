@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083111](https://issues.chromium.org/issues/40083111) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>HTML>Dialog, Blink>WindowDialog, UI>Browser>FullScreen |
 | **Reporter** | he...@gmail.com |

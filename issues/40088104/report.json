@@ -2,9 +2,9 @@
   "id": "40088104",
   "url": "https://issues.chromium.org/issues/40088104",
   "title": "Security: Form field validation bubbles can appear after navigating to another origin",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>Validation",
   "os_platforms": [
     "Windows"

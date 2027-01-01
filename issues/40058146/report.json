@@ -2,9 +2,9 @@
   "id": "40058146",
   "url": "https://issues.chromium.org/issues/40058146",
   "title": "Security: heap-use-after-free ui::AXEventRecorder::OnEvent",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Accessibility",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "505427216",
   "url": "https://issues.chromium.org/issues/505427216",
   "title": "Service Worker Static Routing API cache source bypasses CORP in crossOriginIsolated context (fix wiring ineffective)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>ServiceWorker",
   "os_platforms": [

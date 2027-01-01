@@ -2,8 +2,8 @@
   "id": "450618029",
   "url": "https://issues.chromium.org/issues/450618029",
   "title": "TDZ check elision leading to hole leak",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

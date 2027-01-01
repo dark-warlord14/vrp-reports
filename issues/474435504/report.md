@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [474435504](https://issues.chromium.org/issues/474435504) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>FetchAPI |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

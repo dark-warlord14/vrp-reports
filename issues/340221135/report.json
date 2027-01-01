@@ -2,9 +2,9 @@
   "id": "340221135",
   "url": "https://issues.chromium.org/issues/340221135",
   "title": "RCE in V8 maglev",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

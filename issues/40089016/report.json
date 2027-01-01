@@ -2,9 +2,9 @@
   "id": "40089016",
   "url": "https://issues.chromium.org/issues/40089016",
   "title": "Security: METHOD_LOCALTIME browser->renderer infoleak",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Sandbox",
   "os_platforms": [
     "Linux",

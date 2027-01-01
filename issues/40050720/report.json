@@ -2,8 +2,8 @@
   "id": "40050720",
   "url": "https://issues.chromium.org/issues/40050720",
   "title": "Permission Service Use After Free",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Permissions>Model",
   "os_platforms": [

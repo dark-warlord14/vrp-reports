@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484946544](https://issues.chromium.org/issues/484946544) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>TextEncoding |
-| **Platforms** | Linux, ChromeOS |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pk...@gmail.com |
 | **Assignee** | ca...@chromium.org |
 | **Created** | 2026-02-17 |

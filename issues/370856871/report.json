@@ -2,9 +2,9 @@
   "id": "370856871",
   "url": "https://issues.chromium.org/issues/370856871",
   "title": "Compromised renderer can control your mouse and escape sbx",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Views",
   "os_platforms": [
     "Windows"

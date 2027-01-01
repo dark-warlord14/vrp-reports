@@ -2,8 +2,8 @@
   "id": "365376497",
   "url": "https://issues.chromium.org/issues/365376497",
   "title": "JSPI stack switching breaks lazy deoptimization guarantees, leading to type confusion",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

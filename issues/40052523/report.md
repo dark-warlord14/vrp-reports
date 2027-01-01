@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052523](https://issues.chromium.org/issues/40052523) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Obsolete |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>CORS |
 | **Platforms** | Android |

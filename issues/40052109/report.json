@@ -2,8 +2,8 @@
   "id": "40052109",
   "url": "https://issues.chromium.org/issues/40052109",
   "title": "Security: The CSP reports and stacktraces of errors leaks post-redirect URL for <script>",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>SecurityFeature",
   "os_platforms": [

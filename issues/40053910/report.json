@@ -2,8 +2,8 @@
   "id": "40053910",
   "url": "https://issues.chromium.org/issues/40053910",
   "title": "Security: OOBW in the icu_68::FormattedStringBuilder::insert ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Internationalization",
   "os_platforms": [

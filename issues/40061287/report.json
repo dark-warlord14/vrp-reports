@@ -2,9 +2,9 @@
   "id": "40061287",
   "url": "https://issues.chromium.org/issues/40061287",
   "title": "The name attribute length on a PWA's manifest doesn't have a limit, which allows an attacker to spoof its message and origin",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>WebAppInstalls",
   "os_platforms": [
     "Android",

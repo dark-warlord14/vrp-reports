@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40801351](https://issues.chromium.org/issues/40801351) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Internals>Plugins>PDF, UI>Browser>Mobile |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ch...@gmail.com |

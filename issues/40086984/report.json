@@ -2,9 +2,9 @@
   "id": "40086984",
   "url": "https://issues.chromium.org/issues/40086984",
   "title": "Security: Canvas composite operations and CSS blend modes leak cross-origin data via timing attacks.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Skia, Privacy",
   "os_platforms": [
     "Android",

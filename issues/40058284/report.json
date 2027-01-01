@@ -2,8 +2,8 @@
   "id": "40058284",
   "url": "https://issues.chromium.org/issues/40058284",
   "title": "Security: heap-use-after-free in TabStripLayoutHelper::SlotIsCollapsedTab",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

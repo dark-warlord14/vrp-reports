@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [328958020](https://issues.chromium.org/issues/328958020) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Dawn, Internals>GPU>Dawn |
+| **Component** | Dawn |
 | **Platforms** | Windows |
 | **Reporter** | wg...@gmail.com |
 | **Assignee** | am...@google.com |

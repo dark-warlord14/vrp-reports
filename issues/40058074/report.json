@@ -2,8 +2,8 @@
   "id": "40058074",
   "url": "https://issues.chromium.org/issues/40058074",
   "title": "SUMMARY: AddressSanitizer: heap-use-after-free base/bind_internal.h:535:12 in BindState<void (content::StorageNotificationService::*)(url::Origin), UnretainedWrapper<content::StorageNotificationService>",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Storage",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40059416",
   "url": "https://issues.chromium.org/issues/40059416",
   "title": "Security: container-overflow in ui::Compositor::StopThroughtputTracker",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Compositing",
   "os_platforms": [

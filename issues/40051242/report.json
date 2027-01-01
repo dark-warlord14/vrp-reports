@@ -2,9 +2,9 @@
   "id": "40051242",
   "url": "https://issues.chromium.org/issues/40051242",
   "title": "Security: fullscreen notification spoof (repro issue 882812)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

@@ -2,8 +2,8 @@
   "id": "40052811",
   "url": "https://issues.chromium.org/issues/40052811",
   "title": "UAF in sctp_transport",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

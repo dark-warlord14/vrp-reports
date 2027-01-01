@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [366783804](https://issues.chromium.org/issues/366783804) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Bindings, Blink>JavaScript>Runtime |
 | **Platforms** | Linux |
 | **Reporter** | m....@gmail.com |

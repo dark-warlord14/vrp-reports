@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [419035409](https://issues.chromium.org/issues/419035409) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>FileSystem |
 | **Platforms** | Mac, Windows |
 | **Reporter** | va...@hotmail.com |

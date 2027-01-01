@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062949](https://issues.chromium.org/issues/40062949) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Speed>Tracing |
 | **Platforms** | Linux |
 | **Reporter** | 0x...@gmail.com |

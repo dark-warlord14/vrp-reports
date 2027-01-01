@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060520](https://issues.chromium.org/issues/40060520) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
-| **Component** | Internals>GPU>Dawn, Internals>Skia>Compositing |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
+| **Component** | Internals>Skia>Compositing |
 | **Platforms** | Windows |
 | **Reporter** | 0x...@gmail.com |
 | **Assignee** | su...@chromium.org |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064543](https://issues.chromium.org/issues/40064543) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>Media>Audio, Blink>SecurityFeature>IFrameSandbox, UI>Browser>Downloads |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

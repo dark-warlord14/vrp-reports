@@ -1,15 +1,15 @@
-# memory corruption in perfetto
+# use-after-poison in base::trace_event::TraceLog::OnStop
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [343754425](https://issues.chromium.org/issues/343754425) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
-| **Component** | Speed>Tracing |
+| **Component** | Tools>ClankTools |
 | **Platforms** | Linux, Windows |
-| **Reporter** | em...@gmail.com |
-| **Assignee** | kh...@google.com |
+| **Reporter** | ha...@gmail.com |
+| **Assignee** | za...@google.com |
 | **Created** | 2024-05-31 |
 | **Bounty** | $2,000.00 |
 

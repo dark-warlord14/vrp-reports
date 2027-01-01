@@ -1,16 +1,16 @@
-# Security: WinUSB - multiple issues
+# WebUSB bug bypasses Chromium's protected USB class restrictions, giving any webpage unrestricted access to USB devices.
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [489711638](https://issues.chromium.org/issues/489711638) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>USB |
-| **Platforms** | Windows |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2018-6125, CVE-2023-45866 |
-| **Reporter** | cn...@yubico.com |
-| **Assignee** | re...@chromium.org |
+| **Reporter** | ar...@gmail.com |
+| **Assignee** | al...@chromium.org |
 | **Created** | 2026-03-04 |
 | **Bounty** | $5,000.00 |
 

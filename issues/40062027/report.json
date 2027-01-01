@@ -2,8 +2,8 @@
   "id": "40062027",
   "url": "https://issues.chromium.org/issues/40062027",
   "title": "Security: heap-use-after-free third_party/swiftshader/src/WSI/VkSwapchainKHR.cpp:43:13",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40077820",
   "url": "https://issues.chromium.org/issues/40077820",
   "title": "use-after-free - speech API and window.close() ::SpeechRecognitionBubbleView::GetAnchorRect+0x23",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Speech, Internals>Media>UI",
   "os_platforms": [

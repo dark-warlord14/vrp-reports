@@ -4,9 +4,9 @@
 |-------|-------|
 | **Issue ID** | [40061945](https://issues.chromium.org/issues/40061945) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
-| **Component** | Internals>GPU>Dawn, Internals>Skia |
+| **Severity** | S1-High |
+| **Priority** | P3 |
+| **Component** | Internals>Skia |
 | **Platforms** | Windows |
 | **Reporter** | 0x...@gmail.com |
 | **Assignee** | ar...@google.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058284](https://issues.chromium.org/issues/40058284) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>TopChrome>TabStrip>TabGroups |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

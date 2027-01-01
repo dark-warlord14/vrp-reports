@@ -2,9 +2,9 @@
   "id": "40050755",
   "url": "https://issues.chromium.org/issues/40050755",
   "title": "pdfium (XFA): invalid-vptr in CXFA_FFTextEdit::UpdateFWLData",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Android",

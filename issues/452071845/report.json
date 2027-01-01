@@ -2,8 +2,8 @@
   "id": "452071845",
   "url": "https://issues.chromium.org/issues/452071845",
   "title": "Potential out-of-bounds read in Transform::ColMajorF on undersized buffer",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>WebXR",
   "os_platforms": [

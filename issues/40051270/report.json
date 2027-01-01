@@ -2,9 +2,9 @@
   "id": "40051270",
   "url": "https://issues.chromium.org/issues/40051270",
   "title": "Security: bypass of CSP validator to run remote code in extensions",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

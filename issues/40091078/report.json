@@ -2,9 +2,9 @@
   "id": "40091078",
   "url": "https://issues.chromium.org/issues/40091078",
   "title": "Security: Crash with JavaScript RegExp subclassing",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

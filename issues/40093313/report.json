@@ -2,8 +2,8 @@
   "id": "40093313",
   "url": "https://issues.chromium.org/issues/40093313",
   "title": "heap-use-after-free on RTCPeerConnectionHandler",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

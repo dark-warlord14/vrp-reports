@@ -2,8 +2,8 @@
   "id": "482096215",
   "url": "https://issues.chromium.org/issues/482096215",
   "title": "WebNN BlockwiseExpandConstant FlatBuffers overflow allows for controlled heap OOB write in GPU process",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [

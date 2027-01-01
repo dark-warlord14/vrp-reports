@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [341181414](https://issues.chromium.org/issues/341181414) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>DOM, Blink>SecurityFeature>SanitizerAPI |
 | **Platforms** | Linux |
 | **Reporter** | m....@gmail.com |

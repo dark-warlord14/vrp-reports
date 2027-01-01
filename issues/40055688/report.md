@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055688](https://issues.chromium.org/issues/40055688) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler, Blink>JavaScript>Runtime |
 | **Platforms** | Android, Fuchsia, Linux, Windows, ChromeOS |

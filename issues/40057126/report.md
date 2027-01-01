@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057126](https://issues.chromium.org/issues/40057126) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>Internals>WTF, Blink>Layout |
+| **Component** | Blink>Layout |
 | **Platforms** | Android, Linux, Windows |
 | **Reporter** | ao...@gmail.com |
 | **Assignee** | ik...@chromium.org |

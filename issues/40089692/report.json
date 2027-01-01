@@ -2,9 +2,9 @@
   "id": "40089692",
   "url": "https://issues.chromium.org/issues/40089692",
   "title": "Steal local file contents by abusing liberal CSS parsing",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Loader, Blink>Storage",
   "os_platforms": [
     "Android",

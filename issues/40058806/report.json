@@ -2,8 +2,8 @@
   "id": "40058806",
   "url": "https://issues.chromium.org/issues/40058806",
   "title": "Heap-use-after-free in blink::WorkerOrWorkletGlobalScope::CountUse",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Workers",
   "os_platforms": [

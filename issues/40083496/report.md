@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083496](https://issues.chromium.org/issues/40083496) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Blink, Internals>Plugins>PDF |
 | **Reporter** | sc...@gmail.com |
 | **Assignee** | [Deleted User] |

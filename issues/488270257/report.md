@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [488270257](https://issues.chromium.org/issues/488270257) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>GPU>Internals |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

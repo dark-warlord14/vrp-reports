@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40095442](https://issues.chromium.org/issues/40095442) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Layout, Blink>Paint |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "40053488",
   "url": "https://issues.chromium.org/issues/40053488",
   "title": "Security: Incorrect Handling of XFrameOptions with mailMsg in the PDF Viewer",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature, Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

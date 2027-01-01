@@ -2,8 +2,8 @@
   "id": "40087467",
   "url": "https://issues.chromium.org/issues/40087467",
   "title": "race in base/third_party/xdg_mime (crasher)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink, Internals, Internals>Plugins",
   "os_platforms": [

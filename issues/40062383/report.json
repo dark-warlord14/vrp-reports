@@ -2,8 +2,8 @@
   "id": "40062383",
   "url": "https://issues.chromium.org/issues/40062383",
   "title": "oob in RTCStatsCollector::ProduceTransportStats_n",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

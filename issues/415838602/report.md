@@ -1,15 +1,16 @@
-# Security: Autofill prompt can be obscured by FedCM bubble dialog
+# Autofill prompt can be obscured by USB/Bluetooth permission prompt
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [415838602](https://issues.chromium.org/issues/415838602) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>Identity>FedCM |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
+| **Component** | Blink>Bluetooth, Internals>Views>Desktop, UI>Browser>Permissions>Indicators |
 | **Platforms** | Windows |
-| **Reporter** | al...@alesandroortiz.com |
-| **Assignee** | yi...@chromium.org |
+| **Chrome Version** | 138.0.7162.0 |
+| **Reporter** | ch...@gmail.com |
+| **Assignee** | ma...@chromium.org |
 | **Created** | 2025-05-06 |
 | **Bounty** | $3,000.00 |
 

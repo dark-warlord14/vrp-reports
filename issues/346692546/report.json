@@ -2,8 +2,8 @@
   "id": "346692546",
   "url": "https://issues.chromium.org/issues/346692546",
   "title": "AddressSanitizer: heap-use-after-free on media::SCKAudioInputStream::Start",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>Audio",
   "os_platforms": [

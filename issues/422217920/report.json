@@ -2,9 +2,9 @@
   "id": "422217920",
   "url": "https://issues.chromium.org/issues/422217920",
   "title": "Lookalike protection is not applited to top-level redirects of Blob URIs, allowing URL spoofing via Googlelogoligatures",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>LookalikeChecks",
   "os_platforms": [
     "Android"

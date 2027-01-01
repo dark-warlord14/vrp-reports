@@ -1,14 +1,15 @@
-# Support SPIR-V 1.4
+# [SPIR-V 1.4] libGLES_mali memory safety violation in DenseMapBase::FindAndConstruct
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [498659375](https://issues.chromium.org/issues/498659375) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P1 |
 | **Component** | Dawn>Tint |
-| **Reporter** | al...@google.com |
-| **Assignee** | al...@google.com |
+| **Platforms** | Android |
+| **Reporter** | an...@gmail.com |
+| **Assignee** | mj...@google.com |
 | **Created** | 2026-04-01 |
 | **Bounty** | $32,000.00 |
 

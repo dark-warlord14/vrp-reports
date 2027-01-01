@@ -2,9 +2,9 @@
   "id": "326277812",
   "url": "https://issues.chromium.org/issues/326277812",
   "title": "UAF in ActiveDevicesMediaCoordinator::GotDeviceIdsOpenedForWebContents",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>Media>UI",
   "os_platforms": [
     "Windows"

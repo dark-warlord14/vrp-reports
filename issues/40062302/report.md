@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062302](https://issues.chromium.org/issues/40062302) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Platform>Apps>API>HID, Platform>Extensions>API |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Platform>Extensions>API |
 | **Platforms** | Windows |
 | **Reporter** | un...@gmail.com |
 | **Assignee** | ch...@chromium.org |

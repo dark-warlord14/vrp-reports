@@ -2,9 +2,9 @@
   "id": "452392032",
   "url": "https://issues.chromium.org/issues/452392032",
   "title": "When in split-view mode, the mini address bar does not appear above the virtual keyboard, leading to a spoof.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

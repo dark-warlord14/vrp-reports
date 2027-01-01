@@ -1,10 +1,10 @@
 {
   "id": "489116591",
   "url": "https://issues.chromium.org/issues/489116591",
-  "title": "OOB Read in ANGLE Metal Backend During Block-Compressed PBO Texture Upload Crashes GPU Process on Mac",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "title": "ANGLE Metal: ETC2 Row Pitch Uses Texel Width Instead of Block Width lead to OOB Heap Read",
+  "status": "Duplicate",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Blink>WebGL",
   "os_platforms": [
     "Android",
@@ -16,7 +16,7 @@
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "je...@gmail.com",
+  "reporter": "sw...@gmail.com",
   "assignee": "kb...@chromium.org",
   "created_date": "2026-03-02T18:54:30+00:00",
   "modified_date": "2026-07-09T08:10:56+00:00",

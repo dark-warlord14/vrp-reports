@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059686](https://issues.chromium.org/issues/40059686) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Storage>FileSystem |
 | **Platforms** | Windows |
 | **Reporter** | ha...@gmail.com |

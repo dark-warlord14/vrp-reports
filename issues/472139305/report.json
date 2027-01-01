@@ -2,9 +2,9 @@
   "id": "472139305",
   "url": "https://issues.chromium.org/issues/472139305",
   "title": "V8 Sandbox Bypass: Use-After-Free in ICU NumberFormatter",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Internationalization, Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

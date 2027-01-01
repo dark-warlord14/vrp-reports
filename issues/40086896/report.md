@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086896](https://issues.chromium.org/issues/40086896) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions |
 | **Platforms** | Windows |
 | **Reporter** | ma...@gmail.com |

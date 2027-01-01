@@ -2,8 +2,8 @@
   "id": "40082405",
   "url": "https://issues.chromium.org/issues/40082405",
   "title": "Crash when closing chrome - BalloonViewImpl::DelayedClose",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Unknown",
   "os_platforms": [

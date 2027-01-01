@@ -2,8 +2,8 @@
   "id": "40061975",
   "url": "https://issues.chromium.org/issues/40061975",
   "title": "Security:UAF in content::SyntheticMouseDriver::DispatchEvent(browser process)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Input, Internals>Core",
   "os_platforms": [

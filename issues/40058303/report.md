@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40058303](https://issues.chromium.org/issues/40058303) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Internals |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |

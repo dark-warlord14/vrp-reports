@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052019](https://issues.chromium.org/issues/40052019) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>HTML>CustomElements |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "493955234",
   "url": "https://issues.chromium.org/issues/493955234",
   "title": "UXSS in Chrome for Android",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Mobile",
   "os_platforms": [
     "Android"

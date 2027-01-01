@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [332592716](https://issues.chromium.org/issues/332592716) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>OptimizationGuide |
 | **Platforms** | Mac |
 | **Chrome Version** | 123.0.0.0 |

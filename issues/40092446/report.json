@@ -2,8 +2,8 @@
   "id": "40092446",
   "url": "https://issues.chromium.org/issues/40092446",
   "title": "DCHECK failure in !array_buffer_transfer_map_.Find(array_buffer) in value-serializer.cc",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40050182",
   "url": "https://issues.chromium.org/issues/40050182",
   "title": "Use-of-uninitialized-value in gfx::CubicBezier::SolveCurveX",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SVG",
   "os_platforms": [
     "Android",

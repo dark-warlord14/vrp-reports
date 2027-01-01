@@ -2,9 +2,9 @@
   "id": "323583084",
   "url": "https://issues.chromium.org/issues/323583084",
   "title": "Security: Application can actively circumvent Mixed Content policy in PNA origin trial",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>CORS>PrivateNetworkAccess",
   "os_platforms": [
     "Mac"

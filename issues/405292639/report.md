@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [405292639](https://issues.chromium.org/issues/405292639) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>USB |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

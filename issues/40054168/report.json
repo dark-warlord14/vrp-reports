@@ -2,8 +2,8 @@
   "id": "40054168",
   "url": "https://issues.chromium.org/issues/40054168",
   "title": "Security: Browser process heap-use-after-free in the portal element",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Portals",
   "os_platforms": [

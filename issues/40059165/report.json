@@ -2,9 +2,9 @@
   "id": "40059165",
   "url": "https://issues.chromium.org/issues/40059165",
   "title": "Security: Abuse the user's system environment variables in <a> download attribute may cause DLL Hijacking or Path Interception ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>PlatformIntegration, UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

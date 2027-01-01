@@ -1,14 +1,15 @@
-# WKWebView doesn't clear the currently presented page when committing the navigation
+# iOS: URL spoofing due to pages that commit but take a long time to paint
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052164](https://issues.chromium.org/issues/40052164) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P4 |
-| **Component** | Mobile>iOSWeb>WebPlatform, UI>Browser>Navigation |
+| **Status** | Fixed |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
+| **Component** | UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | iOS |
-| **Reporter** | ga...@google.com |
+| **Reporter** | ra...@gmail.com |
+| **Assignee** | ti...@chromium.org |
 | **Created** | 2020-04-30 |
 | **Bounty** | $1,000.00 |
 

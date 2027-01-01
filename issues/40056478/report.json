@@ -2,8 +2,8 @@
   "id": "40056478",
   "url": "https://issues.chromium.org/issues/40056478",
   "title": "Security: Ability to mask file type with another extention. IE JPEG",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage>FileSystem",
   "os_platforms": [

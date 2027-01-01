@@ -2,9 +2,9 @@
   "id": "40093917",
   "url": "https://issues.chromium.org/issues/40093917",
   "title": "Security DCHECK failure: RotateTransformOperation::IsMatchingOperationType(transform.GetType()) in rotate",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform",
   "os_platforms": [
     "Linux"

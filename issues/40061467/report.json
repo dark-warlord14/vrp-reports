@@ -2,8 +2,8 @@
   "id": "40061467",
   "url": "https://issues.chromium.org/issues/40061467",
   "title": "Security: Heap-use-after-free in InstallablePaymentAppCrawler::OnPaymentMethodManifestParsed",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Payments",
   "os_platforms": [

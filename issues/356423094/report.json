@@ -2,9 +2,9 @@
   "id": "356423094",
   "url": "https://issues.chromium.org/issues/356423094",
   "title": "Security: heap-use-after-free in webrtc::VSyncEncodeAdapterMode::EncodeAllEnqueuedFrames",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Mac"

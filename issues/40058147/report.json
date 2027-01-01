@@ -2,9 +2,9 @@
   "id": "40058147",
   "url": "https://issues.chromium.org/issues/40058147",
   "title": "Security: heap-use-after-free in ui::AXTree::NotifyNodeWillBeReparentedOrDeleted ",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Accessibility",
   "os_platforms": [
     "Android",

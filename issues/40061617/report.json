@@ -2,9 +2,9 @@
   "id": "40061617",
   "url": "https://issues.chromium.org/issues/40061617",
   "title": "Security: ChromiumOS CRAS Server D-Bus SetGlobalOutputChannelRemix heap-over-flow",
-  "status": "New",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P0",
   "component": "Internals>Media>Audio",
   "os_platforms": [
     "ChromeOS"

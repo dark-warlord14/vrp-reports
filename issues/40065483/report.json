@@ -2,9 +2,9 @@
   "id": "40065483",
   "url": "https://issues.chromium.org/issues/40065483",
   "title": "Security: Possible Tapjacking PWA Installation in Android Chrome.",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>WebAppInstalls>Android",
   "os_platforms": [
     "Android"

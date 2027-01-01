@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40066213",
   "title": "Security: use-after-free/data-race (in off-by-default JavaScriptExperimentalSharedMemory feature)",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux",

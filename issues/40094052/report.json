@@ -2,9 +2,9 @@
   "id": "40094052",
   "url": "https://issues.chromium.org/issues/40094052",
   "title": "Security: CSP violation reports leak the destination origin of a blocked redirect in the blocked-uri / blockedURI field",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature, Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

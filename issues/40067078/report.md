@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067078](https://issues.chromium.org/issues/40067078) |
-| **Status** | Fixed |
-| **Severity** | Unknown |
-| **Priority** | P4 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P3 |
 | **Component** | Blink>Bluetooth, Blink>HID, Blink>Serial, Blink>USB |
 | **Reporter** | al...@alesandroortiz.com |
 | **Created** | 2023-07-08 |

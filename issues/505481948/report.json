@@ -2,8 +2,8 @@
   "id": "505481948",
   "url": "https://issues.chromium.org/issues/505481948",
   "title": "Turboshaft: stale `PhiOp` replacement for Wasm arrays causes `array.len` bounds bypass and out-of-bounds array read/write",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turboshaft",
   "os_platforms": [

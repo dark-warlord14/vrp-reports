@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [498828605](https://issues.chromium.org/issues/498828605) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebGL, Internals>GPU>ANGLE |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | je...@gmail.com |

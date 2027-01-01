@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [331237485](https://issues.chromium.org/issues/331237485) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Services>Viz |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

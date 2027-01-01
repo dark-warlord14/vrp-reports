@@ -2,8 +2,8 @@
   "id": "40094352",
   "url": "https://issues.chromium.org/issues/40094352",
   "title": "Security: CORB not enforced for WebSocket requests ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>WebSockets, Internals>Sandbox>SiteIsolation, Platform>DevTools>Network, Platform>Extensions",
   "os_platforms": [

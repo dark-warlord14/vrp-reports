@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061973](https://issues.chromium.org/issues/40061973) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Mojo>Bindings |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

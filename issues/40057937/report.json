@@ -2,8 +2,8 @@
   "id": "40057937",
   "url": "https://issues.chromium.org/issues/40057937",
   "title": "Performance API is not consistent for preloaded requests which can be used to leak the size of cross-origin resources",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Loader>Preload, Blink>PerformanceAPIs, Blink>ServiceWorker",
   "os_platforms": [

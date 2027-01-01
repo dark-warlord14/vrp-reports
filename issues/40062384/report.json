@@ -2,8 +2,8 @@
   "id": "40062384",
   "url": "https://issues.chromium.org/issues/40062384",
   "title": "register assign error with jit",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Runtime",
   "os_platforms": [

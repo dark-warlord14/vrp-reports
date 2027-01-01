@@ -2,8 +2,8 @@
   "id": "397601495",
   "url": "https://issues.chromium.org/issues/397601495",
   "title": "AddressSanitizer: heap-use-after-free in cc::LayerTreeHost::RemoveSurfaceRange",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Services>Viz",
   "os_platforms": [

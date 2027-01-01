@@ -2,9 +2,9 @@
   "id": "40066780",
   "url": "https://issues.chromium.org/issues/40066780",
   "title": "Security: Document PIP URL address spoofing using long about:blank URL",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Fuchsia",

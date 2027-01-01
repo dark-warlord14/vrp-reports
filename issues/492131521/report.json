@@ -2,9 +2,9 @@
   "id": "492131521",
   "url": "https://issues.chromium.org/issues/492131521",
   "title": "ANGLE WebGL2: Missing Per-Layer Init Tracking in TEXTURE_2D_ARRAY Leaves Layers Uninitialized, Leads to Cross-Origin GPU Texture Data Leak",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Linux",

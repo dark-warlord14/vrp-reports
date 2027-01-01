@@ -2,9 +2,9 @@
   "id": "328483401",
   "url": "https://issues.chromium.org/issues/328483401",
   "title": "Crash in gpu::gles2::GLES2Implementation::BufferDataHelper",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083949](https://issues.chromium.org/issues/40083949) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>Extensions, UI>Browser>Navigation |
 | **Platforms** | Mac |
 | **Reporter** | ja...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [416942878](https://issues.chromium.org/issues/416942878) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Network>Cookies, Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | gn...@gmail.com |

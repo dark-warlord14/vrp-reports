@@ -1,9 +1,9 @@
 {
   "id": "371011220",
   "url": "https://issues.chromium.org/issues/371011220",
-  "title": "Chrome Extension context isolation bypass.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "title": "[dynamic import] Chrome Extension context isolation bypass.",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [

@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [41492634](https://issues.chromium.org/issues/41492634) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Severity** | S0-Critical |
+| **Priority** | P3 |
 | **Component** | Internals>GPU |
 | **Platforms** | Linux |
 | **Reporter** | em...@gmail.com |

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [500609038](https://issues.chromium.org/issues/500609038) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Dawn |
 | **Platforms** | Android, Fuchsia, Linux, ChromeOS |

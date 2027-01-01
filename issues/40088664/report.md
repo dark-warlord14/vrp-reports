@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088664](https://issues.chromium.org/issues/40088664) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | zy...@gmail.com |

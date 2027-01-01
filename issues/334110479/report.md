@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [334110479](https://issues.chromium.org/issues/334110479) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | UI>Browser>TopChrome>SidePanel |
 | **Platforms** | Windows |
 | **Chrome Version** | 123.0.0.0 |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086542](https://issues.chromium.org/issues/40086542) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Blink>WebGL, Internals>GPU>ANGLE |
 | **Platforms** | Windows |
 | **Reporter** | lo...@gmail.com |

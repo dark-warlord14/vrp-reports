@@ -2,9 +2,9 @@
   "id": "40056870",
   "url": "https://issues.chromium.org/issues/40056870",
   "title": "Security: Pointer lock can be used to bypass mouse movement/keyboard input requirements for autofill",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Input>PointerLock, UI>Browser>Autofill",
   "os_platforms": [
     "Windows"

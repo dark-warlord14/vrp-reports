@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [339877167](https://issues.chromium.org/issues/339877167) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>StreamsAPI |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

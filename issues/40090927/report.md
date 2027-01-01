@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40090927](https://issues.chromium.org/issues/40090927) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Media, Blink>SecurityFeature>SameOriginPolicy |
 | **Reporter** | ro...@gmail.com |
 | **Assignee** | hu...@chromium.org |

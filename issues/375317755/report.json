@@ -2,8 +2,8 @@
   "id": "375317755",
   "url": "https://issues.chromium.org/issues/375317755",
   "title": "type confusion between ScriptWrappable and EventTarget by StorageManager",
-  "status": "Assigned",
-  "severity": "Unknown",
+  "status": "Duplicate",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Storage",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40093865",
   "url": "https://issues.chromium.org/issues/40093865",
   "title": "protocol property of URL including specific character doesn't return correct value",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>HTML, Internals>Core",
   "os_platforms": [
     "Android",

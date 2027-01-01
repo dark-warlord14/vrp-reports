@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [487821920](https://issues.chromium.org/issues/487821920) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | BoringSSL |
 | **Reporter** | ko...@gmail.com |
 | **Assignee** | rp...@google.com |

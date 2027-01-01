@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082671](https://issues.chromium.org/issues/40082671) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Obsolete |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077693](https://issues.chromium.org/issues/40077693) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>FileSystem |
 | **Reporter** | jo...@chromium.org |
 | **Assignee** | ki...@chromium.org |

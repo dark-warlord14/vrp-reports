@@ -2,8 +2,8 @@
   "id": "40056191",
   "url": "https://issues.chromium.org/issues/40056191",
   "title": "Security: Use-after-free with XSLT strip-space",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [

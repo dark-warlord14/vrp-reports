@@ -2,8 +2,8 @@
   "id": "342602616",
   "url": "https://issues.chromium.org/issues/342602616",
   "title": "Security: Debug check failed: !type.is_uninhabited()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [428484827](https://issues.chromium.org/issues/428484827) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | UI>Browser>Permissions>Prompts, UI>Browser>TopChrome>TabStrip>SplitView |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sa...@gmail.com |

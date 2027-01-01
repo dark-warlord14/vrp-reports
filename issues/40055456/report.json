@@ -2,8 +2,8 @@
   "id": "40055456",
   "url": "https://issues.chromium.org/issues/40055456",
   "title": "Security:  v8 Array.concat IterateElements OOB access leads to RCE",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

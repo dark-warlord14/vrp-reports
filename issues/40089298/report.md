@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089298](https://issues.chromium.org/issues/40089298) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Platforms** | Mac, Windows |
 | **Reporter** | ma...@gmail.com |

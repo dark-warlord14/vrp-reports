@@ -2,9 +2,9 @@
   "id": "342579972",
   "url": "https://issues.chromium.org/issues/342579972",
   "title": "Drag and Drop Can Navigate to File and Chrome URIs Without Restriction",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Blink>DataTransfer, UI>Browser>Navigation, UI>Browser>TopChrome>TabStrip",
   "os_platforms": [
     "Windows"

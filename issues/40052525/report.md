@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052525](https://issues.chromium.org/issues/40052525) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>Intents, UI>Browser>Downloads |
 | **Platforms** | Android |
 | **Reporter** | wy...@gmail.com |

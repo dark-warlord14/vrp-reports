@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40076366](https://issues.chromium.org/issues/40076366) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals, Internals>GPU |
 | **Platforms** | Mac |
 | **Reporter** | dr...@gmail.com |

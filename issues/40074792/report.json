@@ -2,8 +2,8 @@
   "id": "40074792",
   "url": "https://issues.chromium.org/issues/40074792",
   "title": "Security: Out of bounds access in UsbDeviceHandleUsbfs::IsochronousTransferInternal",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "IO>USB",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "484986863",
   "url": "https://issues.chromium.org/issues/484986863",
   "title": "ANGLE Metal ProvokingVertexHelper uint32 Overflow causes GPU OOB Write",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Mac"

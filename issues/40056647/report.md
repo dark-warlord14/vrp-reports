@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056647](https://issues.chromium.org/issues/40056647) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>PrintPreview |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wx...@gmail.com |

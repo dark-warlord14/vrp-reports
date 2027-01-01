@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084524](https://issues.chromium.org/issues/40084524) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>XML |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2016-4607 |

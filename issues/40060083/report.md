@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40060083](https://issues.chromium.org/issues/40060083) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>Storage>SharedStorage |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | wx...@gmail.com |

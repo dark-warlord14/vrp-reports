@@ -2,8 +2,8 @@
   "id": "489585044",
   "url": "https://issues.chromium.org/issues/489585044",
   "title": "Insufficient bounds check in ANGLE Metal UBO bool conversion leads to heap OOB read in GPU process on Mac",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055040](https://issues.chromium.org/issues/40055040) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Payments |
 | **Platforms** | Android |
 | **Reporter** | zy...@gmail.com |

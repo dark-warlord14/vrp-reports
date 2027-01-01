@@ -2,8 +2,8 @@
   "id": "40058092",
   "url": "https://issues.chromium.org/issues/40058092",
   "title": "Security: UAF in ViewsAXTreeManager",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Accessibility",
   "os_platforms": [

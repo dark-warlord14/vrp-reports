@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [354408144](https://issues.chromium.org/issues/354408144) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Severity** | S3-Low |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>WebAssembly |
 | **Reporter** | se...@gmail.com |
 | **Assignee** | cl...@chromium.org |

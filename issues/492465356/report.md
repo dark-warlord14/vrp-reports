@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [492465356](https://issues.chromium.org/issues/492465356) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | UI>Browser>WebAppInstalls>Isolated |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | os...@gmail.com |

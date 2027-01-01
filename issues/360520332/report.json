@@ -2,9 +2,9 @@
   "id": "360520332",
   "url": "https://issues.chromium.org/issues/360520332",
   "title": "Google Chrome on iOS sad tabs with the following testcase.",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

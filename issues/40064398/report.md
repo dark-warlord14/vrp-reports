@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064398](https://issues.chromium.org/issues/40064398) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>iOSWeb>Security, Mobile>iOSWeb>WebPlatform |
 | **Platforms** | iOS |
 | **CVE IDs** | CVE-2023-38572 |

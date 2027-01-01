@@ -2,9 +2,9 @@
   "id": "486421954",
   "url": "https://issues.chromium.org/issues/486421954",
   "title": "Use-after-free in WebRTC ProxySink via unsignaled-to-signaled stream promotion leads to renderer compromise",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Android",

@@ -2,8 +2,8 @@
   "id": "493310462",
   "url": "https://issues.chromium.org/issues/493310462",
   "title": "Heap buffer overflow in TFLite StridedSlice via WebNN slice() due to float32 precision loss in output shape computation",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebML",
   "os_platforms": [

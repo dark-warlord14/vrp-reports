@@ -2,9 +2,9 @@
   "id": "498494630",
   "url": "https://issues.chromium.org/issues/498494630",
   "title": "XNNPACK Workspace Size Overflow — Heap Buffer Overflow from WebNN",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P4",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

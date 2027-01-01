@@ -2,8 +2,8 @@
   "id": "40082850",
   "url": "https://issues.chromium.org/issues/40082850",
   "title": "Bad-cast to blink::ScriptWrappable from blink::WorkerWebSocketChannel;DOMWrapperMap.h:148:20",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink, Blink>Bindings",
   "os_platforms": [

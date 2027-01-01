@@ -2,8 +2,8 @@
   "id": "479934140",
   "url": "https://issues.chromium.org/issues/479934140",
   "title": "Heap-buffer-overflow in FFmpeg (mov.c) via malformed stsd atom in MP4/DASH",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>FFmpeg",
   "os_platforms": [

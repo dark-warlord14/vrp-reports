@@ -2,9 +2,9 @@
   "id": "40073846",
   "url": "https://issues.chromium.org/issues/40073846",
   "title": "Crash in v8::internal::EvacuationVerifier::VerifyEvacuation",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [
     "Linux"

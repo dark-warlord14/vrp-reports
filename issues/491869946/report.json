@@ -2,8 +2,8 @@
   "id": "491869946",
   "url": "https://issues.chromium.org/issues/491869946",
   "title": "heap-use-after-free in blink::IdentityProvider::resolve",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [

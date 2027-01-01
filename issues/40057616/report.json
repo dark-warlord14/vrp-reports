@@ -2,9 +2,9 @@
   "id": "40057616",
   "url": "https://issues.chromium.org/issues/40057616",
   "title": "Security: the contents of iframe is placed outside of iframe when CSS \"column-width\" is defined in main frame.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Paint",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40090228",
   "url": "https://issues.chromium.org/issues/40090228",
   "title": "Cookies with SameSite=Strict; are sent for link rel=\"prerender\" when requested from 3rd party site",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>Cookies",
   "os_platforms": [
     "Linux",

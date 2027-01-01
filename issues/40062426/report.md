@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062426](https://issues.chromium.org/issues/40062426) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | OS>Packages |
 | **Platforms** | ChromeOS |
 | **Reporter** | pi...@gmail.com |

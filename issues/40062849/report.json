@@ -2,9 +2,9 @@
   "id": "40062849",
   "url": "https://issues.chromium.org/issues/40062849",
   "title": "heap-use-after-free in Read Anything",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "UI>Accessibility",
   "os_platforms": [
     "Linux",

@@ -1,15 +1,16 @@
-# Contact dialog can be shown over a cross-origin page which might confuse a user into leaking sensitive information to an attacker
+# The contact dialog box may appear on top of the cross-origin page, which could confuse users
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502328201](https://issues.chromium.org/issues/502328201) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>Contacts |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | UI>Browser>Permissions |
 | **Platforms** | Android |
-| **Reporter** | he...@gmail.com |
-| **Assignee** | fi...@chromium.org |
+| **Chrome Version** | 146.0.7680.177 |
+| **Reporter** | mo...@gmail.com |
+| **Assignee** | an...@google.com |
 | **Created** | 2026-04-14 |
 | **Bounty** | $1,000.00 |
 

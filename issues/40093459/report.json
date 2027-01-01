@@ -2,8 +2,8 @@
   "id": "40093459",
   "url": "https://issues.chromium.org/issues/40093459",
   "title": "OOB operation in SwiftShader JIT code.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [

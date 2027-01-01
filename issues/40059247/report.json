@@ -2,9 +2,9 @@
   "id": "40059247",
   "url": "https://issues.chromium.org/issues/40059247",
   "title": "Android Chrome FullScreen Notification Can be Overlapped by Pop-up Blocker Notification",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen, UI>Browser>Mobile>Messages",
   "os_platforms": [
     "Android"

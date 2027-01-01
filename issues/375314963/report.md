@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [375314963](https://issues.chromium.org/issues/375314963) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Runtime |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

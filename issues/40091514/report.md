@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091514](https://issues.chromium.org/issues/40091514) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ev...@gmail.com |

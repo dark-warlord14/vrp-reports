@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [470295118](https://issues.chromium.org/issues/470295118) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | iOS |
 | **Chrome Version** | 143.0.7499.151 (Official Build) stable (64-bit) |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059165](https://issues.chromium.org/issues/40059165) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>PlatformIntegration, UI>Browser>Downloads |
 | **Platforms** | Windows |
 | **Reporter** | 0x...@gmail.com |

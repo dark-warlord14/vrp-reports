@@ -2,9 +2,9 @@
   "id": "40062959",
   "url": "https://issues.chromium.org/issues/40062959",
   "title": "documentPictureInPicture UI spoof via opener",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture, UI>Browser>Navigation",
   "os_platforms": [
     "Windows"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058896](https://issues.chromium.org/issues/40058896) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Sandbox>SiteIsolation, Mobile>Intents, UI>Browser>Bookmarks |
 | **Platforms** | Android |
 | **Reporter** | sa...@gmail.com |

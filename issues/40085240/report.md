@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085240](https://issues.chromium.org/issues/40085240) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | UI>Browser>Navigation, UI>Browser>Omnibox>SecurityIndicators |
 | **Platforms** | iOS |

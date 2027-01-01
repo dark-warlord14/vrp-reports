@@ -2,9 +2,9 @@
   "id": "40093777",
   "url": "https://issues.chromium.org/issues/40093777",
   "title": "pdfium (XFA): wrong object type in CFXJSE_FormCalcContext::ParseResolveResult",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Fuchsia",

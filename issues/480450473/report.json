@@ -1,10 +1,10 @@
 {
   "id": "480450473",
   "url": "https://issues.chromium.org/issues/480450473",
-  "title": "use-after-free at browser_user_education_service.cc:120",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "title": "[Regression - CVE-2024-6998] Reliable Browser Process Crash via Asynchronous State Corruption in UI Subsystem",
+  "status": "Infeasible",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Unknown",
   "os_platforms": [
     "Mac",
@@ -14,7 +14,7 @@
   "cve_ids": [
     "CVE-2024-6998"
   ],
-  "reporter": "xp...@gmail.com",
+  "reporter": "mo...@gmail.com",
   "assignee": "es...@google.com",
   "created_date": "2026-01-31T22:24:09+00:00",
   "modified_date": "2026-05-12T07:53:56+00:00",

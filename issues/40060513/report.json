@@ -2,10 +2,10 @@
   "id": "40060513",
   "url": "https://issues.chromium.org/issues/40060513",
   "title": "Security: heap-use-after-free ui/events/event_processor.cc:77:26 in ui::EventProcessor::OnEventFromSource(ui::Event*)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
-  "component": "Internals>Aura, OS>Inputs",
+  "component": "Internals>Aura",
   "os_platforms": [
     "ChromeOS"
   ],

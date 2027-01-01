@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [370133761](https://issues.chromium.org/issues/370133761) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>WebAuthentication |
-| **Platforms** | Linux, Mac, Windows |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>Web Authentication (Passkeys & Security Keys) |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | jt...@gmail.com |
 | **Assignee** | ke...@chromium.org |
 | **Created** | 2024-09-29 |

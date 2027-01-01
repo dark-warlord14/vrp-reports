@@ -2,9 +2,9 @@
   "id": "40089298",
   "url": "https://issues.chromium.org/issues/40089298",
   "title": "Security: Permission request UI spoof (improper URL truncation)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [
     "Mac",

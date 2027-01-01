@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094117](https://issues.chromium.org/issues/40094117) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **CVE IDs** | CVE-2011-2834 |
 | **Reporter** | ya...@gmail.com |

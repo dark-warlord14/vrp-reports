@@ -2,9 +2,9 @@
   "id": "40056631",
   "url": "https://issues.chromium.org/issues/40056631",
   "title": "Security: UAF in perfromance_manager's site_data_impl.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>PerformanceManager",
   "os_platforms": [
     "Android",

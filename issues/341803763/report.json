@@ -2,9 +2,9 @@
   "id": "341803763",
   "url": "https://issues.chromium.org/issues/341803763",
   "title": "Google Update on Windows: COM Session Moniker EoP",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Updater",
   "os_platforms": [
     "Windows"

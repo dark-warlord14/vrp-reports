@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40918488](https://issues.chromium.org/issues/40918488) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | Platform>WebAppProvider |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | ha...@gmail.com |

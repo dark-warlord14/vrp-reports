@@ -2,8 +2,8 @@
   "id": "40066392",
   "url": "https://issues.chromium.org/issues/40066392",
   "title": "Security: [ANGLE] metal : Out-of-bounds memory can be accessed on DrawCmd",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>ANGLE",
   "os_platforms": [

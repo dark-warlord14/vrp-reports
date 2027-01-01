@@ -2,9 +2,9 @@
   "id": "40053054",
   "url": "https://issues.chromium.org/issues/40053054",
   "title": "Full CSP bypass by opening a blob URL in a new tab and reloading it with history.back",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Linux",

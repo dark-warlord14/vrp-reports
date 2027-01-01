@@ -2,9 +2,9 @@
   "id": "40051619",
   "url": "https://issues.chromium.org/issues/40051619",
   "title": "Security: PDFium (XFA) Use-after-free in function CFDE_TextEditEngine::ReplaceSelectedText",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Fuchsia",

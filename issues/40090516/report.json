@@ -2,9 +2,9 @@
   "id": "40090516",
   "url": "https://issues.chromium.org/issues/40090516",
   "title": "Security: Cast UI hides Full-screen warning",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Cast>UI, UI>Browser",
   "os_platforms": [
     "Mac"

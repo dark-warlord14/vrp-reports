@@ -2,8 +2,8 @@
   "id": "40066368",
   "url": "https://issues.chromium.org/issues/40066368",
   "title": "UAF in media_router::IssuesObserver::~IssuesObserver()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Cast",
   "os_platforms": [

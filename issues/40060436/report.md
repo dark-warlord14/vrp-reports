@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060436](https://issues.chromium.org/issues/40060436) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Journeys |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

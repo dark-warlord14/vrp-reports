@@ -2,8 +2,8 @@
   "id": "40065188",
   "url": "https://issues.chromium.org/issues/40065188",
   "title": "Security: v8 crash Bytecode mismatch at offset 78",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Interpreter",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40057683",
   "url": "https://issues.chromium.org/issues/40057683",
   "title": "SUMMARY: AddressSanitizer: access-violation regexp-interpreter.cc:461 in v8::internal::`anonymous namespace'::RawMatch<unsigned char>",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Regexp",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40060755",
   "url": "https://issues.chromium.org/issues/40060755",
   "title": "Security: SOP bypass leaks navigation history of iframe from other subdomain if location changed to about:blank",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

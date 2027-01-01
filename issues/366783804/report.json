@@ -2,9 +2,9 @@
   "id": "366783804",
   "url": "https://issues.chromium.org/issues/366783804",
   "title": "Crash in blink::V8Initializer::ExceptionPropagationCallback",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Bindings, Blink>JavaScript>Runtime",
   "os_platforms": [
     "Linux"

@@ -2,8 +2,8 @@
   "id": "500413224",
   "url": "https://issues.chromium.org/issues/500413224",
   "title": "V8 Sandbox Escape: CopyElementsHandleSlow→SetImpl missing SBXCHECK — OOB Write 192GB past guard via getter re-entrancy (race-free, deterministic)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

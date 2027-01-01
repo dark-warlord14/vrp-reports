@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058878](https://issues.chromium.org/issues/40058878) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Fullscreen, UI>Browser>FullScreen, UI>Browser>Omnibox |
 | **Platforms** | Android |

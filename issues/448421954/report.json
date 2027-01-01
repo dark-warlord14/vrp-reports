@@ -1,21 +1,21 @@
 {
   "id": "448421954",
   "url": "https://issues.chromium.org/issues/448421954",
-  "title": "Security: Popup window tab doesn't show the origin elided from the right",
-  "status": "Accepted",
+  "title": "Tab hovercard doesn't show the origin correctly",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>HoverCards",
   "os_platforms": [
-    "Fuchsia",
     "Linux",
     "Mac",
-    "Windows"
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "ch...@gmail.com",
-  "assignee": "dp...@google.com",
+  "reporter": "sa...@gmail.com",
+  "assignee": "ag...@google.com",
   "created_date": "2025-10-01T01:34:50+00:00",
   "modified_date": "2026-07-22T07:58:15+00:00",
   "public_issue": true,

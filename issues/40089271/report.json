@@ -2,8 +2,8 @@
   "id": "40089271",
   "url": "https://issues.chromium.org/issues/40089271",
   "title": "Security: Use-After-Free in PDFium",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

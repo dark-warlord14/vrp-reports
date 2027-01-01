@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [497159159](https://issues.chromium.org/issues/497159159) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebML |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

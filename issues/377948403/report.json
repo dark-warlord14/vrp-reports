@@ -2,9 +2,9 @@
   "id": "377948403",
   "url": "https://issues.chromium.org/issues/377948403",
   "title": "blank <select> and <optgroup> inside iframe can be drawn outside of iframe",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Compositing>Scroll",
   "os_platforms": [
     "Fuchsia",

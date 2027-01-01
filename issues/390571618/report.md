@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [390571618](https://issues.chromium.org/issues/390571618) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen |
 | **Platforms** | Mac |
 | **Chrome Version** | 132.0.6834.84 |

@@ -2,9 +2,9 @@
   "id": "40090194",
   "url": "https://issues.chromium.org/issues/40090194",
   "title": "Origin can be removed from modal dialogs",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>WindowDialog",
   "os_platforms": [
     "Android",

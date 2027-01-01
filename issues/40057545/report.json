@@ -2,8 +2,8 @@
   "id": "40057545",
   "url": "https://issues.chromium.org/issues/40057545",
   "title": "heap-buffer-overflow in WebMediaPlayerMSCompositor::ReplaceCurrentFrameWithACopyInternal()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>GetUserMedia, Blink>WebRTC>Video",
   "os_platforms": [

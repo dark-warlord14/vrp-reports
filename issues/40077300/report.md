@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077300](https://issues.chromium.org/issues/40077300) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink, Blink>Media>Audio |
 | **Reporter** | in...@chromium.org |
 | **Assignee** | ha...@chromium.org |

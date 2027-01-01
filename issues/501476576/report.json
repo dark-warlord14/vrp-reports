@@ -2,8 +2,8 @@
   "id": "501476576",
   "url": "https://issues.chromium.org/issues/501476576",
   "title": "ANGLE: Heap-Buffer-Overflow in ANGLE Vulkan Backend via TEXTURE_2D_ARRAY Layer Count Mismatch",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

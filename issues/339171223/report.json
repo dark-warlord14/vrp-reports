@@ -2,8 +2,8 @@
   "id": "339171223",
   "url": "https://issues.chromium.org/issues/339171223",
   "title": "GPU process crash via WebGPU shader - UAF in ConstantFoldTerminator at Transforms\\Utils\\Local.cpp:93",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057854](https://issues.chromium.org/issues/40057854) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Ozone, UI>Browser>TopChrome>TabStrip |
-| **Platforms** | Linux |
+| **Platforms** | Linux, ChromeOS |
 | **Reporter** | ro...@gmail.com |
 | **Assignee** | ni...@igalia.com |
 | **Created** | 2021-11-08 |

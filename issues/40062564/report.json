@@ -2,8 +2,8 @@
   "id": "40062564",
   "url": "https://issues.chromium.org/issues/40062564",
   "title": "memory corruption in blink::ReadableStreamDefaultControllerWithScriptScope::Enqueue",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC",
   "os_platforms": [

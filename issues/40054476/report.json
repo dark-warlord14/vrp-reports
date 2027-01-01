@@ -2,8 +2,8 @@
   "id": "40054476",
   "url": "https://issues.chromium.org/issues/40054476",
   "title": "potential uaf in rtc_peer_connection",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

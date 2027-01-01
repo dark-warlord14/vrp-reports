@@ -2,9 +2,9 @@
   "id": "40076120",
   "url": "https://issues.chromium.org/issues/40076120",
   "title": "Security: Document Picture-in-Picture API can be used to spoof file reads and writes",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Linux",

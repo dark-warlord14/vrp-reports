@@ -2,9 +2,9 @@
   "id": "40091945",
   "url": "https://issues.chromium.org/issues/40091945",
   "title": "Stealing cross-origin video pixel with HLS",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media>Video",
   "os_platforms": [
     "Android"

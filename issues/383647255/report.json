@@ -2,8 +2,8 @@
   "id": "383647255",
   "url": "https://issues.chromium.org/issues/383647255",
   "title": "Incorrect implementation of the fast path in Object.assign() lead to memory corruption.",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40065644",
   "url": "https://issues.chromium.org/issues/40065644",
   "title": "Security: Fatal error in ../../src/compiler/turboshaft/types.h",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [
     "Linux"

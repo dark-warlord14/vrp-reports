@@ -2,8 +2,8 @@
   "id": "382399969",
   "url": "https://issues.chromium.org/issues/382399969",
   "title": "heap-use-after-free on FedCmAccountSelectionView::ShowDialogWidget",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [

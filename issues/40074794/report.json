@@ -2,8 +2,8 @@
   "id": "40074794",
   "url": "https://issues.chromium.org/issues/40074794",
   "title": "Security: UAF in UsbDeviceHandleMac::AsyncIoCallback",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "IO>USB",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [391666328](https://issues.chromium.org/issues/391666328) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>DefaultNavigationTransitions, UI>Browser>Navigation |
 | **Platforms** | Linux, ChromeOS |

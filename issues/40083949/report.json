@@ -2,9 +2,9 @@
   "id": "40083949",
   "url": "https://issues.chromium.org/issues/40083949",
   "title": "Security: Bypassing web_accessible_resources protections",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Mac"

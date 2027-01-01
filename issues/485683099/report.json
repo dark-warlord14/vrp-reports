@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/485683099",
   "title": "Missing Payload Length Check in DTLS-SRTP Send Path Leads to Heap Out-of-Bounds Read in the Renderer Process",
   "status": "Verified",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Internals>Core",
   "os_platforms": [
     "Android",

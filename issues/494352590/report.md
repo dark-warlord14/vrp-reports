@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [494352590](https://issues.chromium.org/issues/494352590) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Internals>Mojo |
 | **Platforms** | Linux, ChromeOS |
 | **Reporter** | sh...@gmail.com |

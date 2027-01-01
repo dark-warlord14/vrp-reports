@@ -1,10 +1,10 @@
 {
   "id": "493837911",
   "url": "https://issues.chromium.org/issues/493837911",
-  "title": "heap-use-after-free READ in ElementRuleCollector InputRules path, page load, MiraclePtr unprotected",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "title": "Use-After-Free in ElementRuleCollector via input-type attribute reference invalidation",
+  "status": "Not Reproducible",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Blink>CSS",
   "os_platforms": [
     "Linux",
@@ -12,7 +12,7 @@
   ],
   "chrome_version": "146.0.7680.x",
   "cve_ids": [],
-  "reporter": "nn...@gmail.com",
+  "reporter": "oj...@gmail.com",
   "assignee": "se...@chromium.org",
   "created_date": "2026-03-18T11:50:39+00:00",
   "modified_date": "2026-06-25T07:52:18+00:00",

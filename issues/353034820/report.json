@@ -2,8 +2,8 @@
   "id": "353034820",
   "url": "https://issues.chromium.org/issues/353034820",
   "title": "TINT_ASSERT(to != nullptr) in src/tint/lang/wgsl/resolver/uniformity.cc:157",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn, Dawn>Tint",
   "os_platforms": [

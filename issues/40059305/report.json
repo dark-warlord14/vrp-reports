@@ -2,9 +2,9 @@
   "id": "40059305",
   "url": "https://issues.chromium.org/issues/40059305",
   "title": "Security: heap-buffer-overflow on ash/wm/window_animations.cc (chromeOS)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Cast",
   "os_platforms": [
     "ChromeOS"

@@ -2,9 +2,9 @@
   "id": "40056980",
   "url": "https://issues.chromium.org/issues/40056980",
   "title": "Security: History Cached Page of the Lens region search cause url spoof",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Permissions>SearchEngineGeolocation, UI>Browser>Navigation, UI>Browser>Navigation>BFCache",
   "os_platforms": [
     "Windows"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056044](https://issues.chromium.org/issues/40056044) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Loader, UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Platforms** | Android |
 | **Reporter** | sh...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "402646504",
   "url": "https://issues.chromium.org/issues/402646504",
   "title": "Type Confusion Vulnerability in Maglev When Handling TypedArray Length Loading",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

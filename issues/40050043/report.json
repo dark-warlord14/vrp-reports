@@ -2,9 +2,9 @@
   "id": "40050043",
   "url": "https://issues.chromium.org/issues/40050043",
   "title": "Using the CSS Layout API and contenteditable causes the page to crash",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Layout",
   "os_platforms": [
     "Mac",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41442267](https://issues.chromium.org/issues/41442267) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Unknown |
 | **Reporter** | ya...@nightwatchcybersecurity.com |
 | **Assignee** | dr...@chromium.org |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086337](https://issues.chromium.org/issues/40086337) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Media>Video, Internals>GPU>Internals |
 | **Platforms** | Mac |
 | **Reporter** | da...@gmail.com |

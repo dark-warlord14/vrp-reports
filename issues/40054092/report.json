@@ -2,8 +2,8 @@
   "id": "40054092",
   "url": "https://issues.chromium.org/issues/40054092",
   "title": "Security: WebGL Shader Stack Exhaustion leading to PC control in llvmpipe",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL, Internals>GPU>Internals",
   "os_platforms": [

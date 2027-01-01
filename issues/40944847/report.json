@@ -2,9 +2,9 @@
   "id": "40944847",
   "url": "https://issues.chromium.org/issues/40944847",
   "title": "Security: File picker dialog can be shown over a different tab",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Forms>File, UI>Browser>Navigation",
   "os_platforms": [
     "Windows"

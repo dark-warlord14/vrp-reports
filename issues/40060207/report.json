@@ -2,8 +2,8 @@
   "id": "40060207",
   "url": "https://issues.chromium.org/issues/40060207",
   "title": "sourceMappingURL directive allows use of UNC paths on Windows",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>JavaScript",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "508092644",
   "url": "https://issues.chromium.org/issues/508092644",
   "title": "Security Bug: UAF in Dawn wire from RequestDevice id reuse",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Wire",
   "os_platforms": [

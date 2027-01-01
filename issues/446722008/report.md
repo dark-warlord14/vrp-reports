@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [446722008](https://issues.chromium.org/issues/446722008) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Storage>IndexedDB |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

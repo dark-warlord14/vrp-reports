@@ -2,9 +2,9 @@
   "id": "491080830",
   "url": "https://issues.chromium.org/issues/491080830",
   "title": "Heap OOB read in Blink text shaping",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Fonts",
   "os_platforms": [
     "Android",

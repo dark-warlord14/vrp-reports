@@ -2,9 +2,9 @@
   "id": "40053780",
   "url": "https://issues.chromium.org/issues/40053780",
   "title": "bypass blocked autoredirects from cross-origin iframes",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>PopupBlocker",
   "os_platforms": [
     "Android",

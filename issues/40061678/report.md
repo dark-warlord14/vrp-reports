@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061678](https://issues.chromium.org/issues/40061678) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>TopChrome>SidePanel |
 | **Platforms** | Linux, Mac, ChromeOS |

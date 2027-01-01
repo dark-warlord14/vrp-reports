@@ -2,9 +2,9 @@
   "id": "40056849",
   "url": "https://issues.chromium.org/issues/40056849",
   "title": "Security: Refcount overflow in RefCountedThreadSafeBase",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Core",
   "os_platforms": [
     "Android",

@@ -2,9 +2,9 @@
   "id": "40092771",
   "url": "https://issues.chromium.org/issues/40092771",
   "title": "CSA_ASSERT failed: IsFastElementsKind(LoadElementsKind(array))",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084092](https://issues.chromium.org/issues/40084092) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Internals>Network>SSL, Privacy |
 | **Platforms** | Mac |
 | **CVE IDs** | CVE-2016-1694 |

@@ -2,9 +2,9 @@
   "id": "40060436",
   "url": "https://issues.chromium.org/issues/40060436",
   "title": "Security: container-overflow in HistoryClustersHandler::OpenVisitUrlsInTabGroup",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Journeys",
   "os_platforms": [
     "Linux"

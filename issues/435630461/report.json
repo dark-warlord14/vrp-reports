@@ -2,9 +2,9 @@
   "id": "435630461",
   "url": "https://issues.chromium.org/issues/435630461",
   "title": "V8 Sandbox Bypass: OOB Write using %TypedArray%.prototype.set due to element type/size TOCTOU",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Linux",

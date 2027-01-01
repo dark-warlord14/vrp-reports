@@ -2,9 +2,9 @@
   "id": "40062398",
   "url": "https://issues.chromium.org/issues/40062398",
   "title": "Security: Improper origin elision in downloads prompt initiated in Chrome Custom Tab (Android)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Android"

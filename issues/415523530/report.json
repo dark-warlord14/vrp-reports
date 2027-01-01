@@ -2,9 +2,9 @@
   "id": "415523530",
   "url": "https://issues.chromium.org/issues/415523530",
   "title": "Debug check failed: CanElideWriteBarrier(object, value). in v8",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Linux"

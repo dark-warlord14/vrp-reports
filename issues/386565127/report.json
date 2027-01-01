@@ -2,8 +2,8 @@
   "id": "386565127",
   "url": "https://issues.chromium.org/issues/386565127",
   "title": "GPU process crash via WebGPU compute shader (Linux)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

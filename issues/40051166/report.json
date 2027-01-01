@@ -2,9 +2,9 @@
   "id": "40051166",
   "url": "https://issues.chromium.org/issues/40051166",
   "title": "Security: 'Copy As Curl' in the network panel of the devtools does not escape the HTTP method properly, leading to local code execution",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Linux",

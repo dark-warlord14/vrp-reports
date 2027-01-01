@@ -2,9 +2,9 @@
   "id": "392541992",
   "url": "https://issues.chromium.org/issues/392541992",
   "title": "V8 Sandbox Bypass: UAF in ValueSerializer::WriteRawBytes",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Android",

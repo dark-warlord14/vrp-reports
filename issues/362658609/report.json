@@ -2,8 +2,8 @@
   "id": "362658609",
   "url": "https://issues.chromium.org/issues/362658609",
   "title": "security: heap-use-after-free on TouchToFillPaymentMethodControllerBridge_jni.h:31:108",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Autofill, UI>Browser>Autofill>Payments",
   "os_platforms": [

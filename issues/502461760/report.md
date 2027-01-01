@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502461760](https://issues.chromium.org/issues/502461760) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Services (Use Subcomponents)>Chromoting |
 | **Platforms** | Linux, Mac, ChromeOS |

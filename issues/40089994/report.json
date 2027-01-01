@@ -2,9 +2,9 @@
   "id": "40089994",
   "url": "https://issues.chromium.org/issues/40089994",
   "title": "Security: XSS in \"Site blocked\" (supervised user) interstitial and chrome://interstitials/supervised_user",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "UI>Browser>WebUI",
   "os_platforms": [
     "Android",

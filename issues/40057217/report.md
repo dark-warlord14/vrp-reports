@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40057217](https://issues.chromium.org/issues/40057217) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | 0x...@gmail.com |

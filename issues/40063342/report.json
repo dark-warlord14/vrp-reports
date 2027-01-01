@@ -2,9 +2,9 @@
   "id": "40063342",
   "url": "https://issues.chromium.org/issues/40063342",
   "title": "ServiceWorkers in credentialless iframes could access long lived cookies",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>AnonymousIframe, Blink>ServiceWorker, Internals>Network>Cookies>PartitionedCookies, Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

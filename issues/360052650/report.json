@@ -2,8 +2,8 @@
   "id": "360052650",
   "url": "https://issues.chromium.org/issues/360052650",
   "title": "Fatal error in ../../src/compiler/turboshaft/graph.h, line 613",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler",
   "os_platforms": [

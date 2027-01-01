@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058147](https://issues.chromium.org/issues/40058147) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Accessibility |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ha...@gmail.com |

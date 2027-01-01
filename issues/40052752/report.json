@@ -2,8 +2,8 @@
   "id": "40052752",
   "url": "https://issues.chromium.org/issues/40052752",
   "title": "Security: Possible to escape sandbox via devtools_page (alternative method)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [

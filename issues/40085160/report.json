@@ -2,9 +2,9 @@
   "id": "40085160",
   "url": "https://issues.chromium.org/issues/40085160",
   "title": "Security: Navigating to \"chrome://\" URLs via 'about:' protocol",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "iOS"

@@ -2,9 +2,9 @@
   "id": "328690293",
   "url": "https://issues.chromium.org/issues/328690293",
   "title": "chrome://whats-new/ CSP allows loading any HTTPS page",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>UserEducation",
   "os_platforms": [
     "Linux",

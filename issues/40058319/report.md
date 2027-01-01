@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058319](https://issues.chromium.org/issues/40058319) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Views, UI>Browser>Bookmarks |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

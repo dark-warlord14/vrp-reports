@@ -2,9 +2,9 @@
   "id": "40063616",
   "url": "https://issues.chromium.org/issues/40063616",
   "title": "Security: Debug check failed: IsSweepingInProgress()",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [
     "Android",

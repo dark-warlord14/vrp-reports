@@ -2,8 +2,8 @@
   "id": "40053108",
   "url": "https://issues.chromium.org/issues/40053108",
   "title": "Security: Upgrade sqlite to 3.33.0 due to CVE-2020-13871 and CVE-2020-15358?",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Storage",
   "os_platforms": [

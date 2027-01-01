@@ -2,8 +2,8 @@
   "id": "494823889",
   "url": "https://issues.chromium.org/issues/494823889",
   "title": "Heap OOB read in ANGLE via `CubeMapArray` texture upload due to `endByte` underestimation in `ValidImageDataSize`",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

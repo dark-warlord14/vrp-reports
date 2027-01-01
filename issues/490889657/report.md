@@ -1,14 +1,14 @@
-# Fatal error in Bytecode mismatch at offset 8 in interpreter.cc
+# Bytecode mismatch in interpreter when generator constructor uses context cells (new StaCurrentContextSlot vs StaCurrentContextSlotNoCell)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [490889657](https://issues.chromium.org/issues/490889657) |
-| **Status** | Assigned |
+| **Status** | Not Reproducible |
 | **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript, Blink>JavaScript>GarbageCollection, Blink>JavaScript>Parser, Blink>JavaScript>Runtime |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ta...@gmail.com |
+| **Reporter** | na...@gmail.com |
 | **Assignee** | sy...@chromium.org |
 | **Created** | 2026-03-08 |
 | **Bounty** | $8,000.00 |

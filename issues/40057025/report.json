@@ -2,9 +2,9 @@
   "id": "40057025",
   "url": "https://issues.chromium.org/issues/40057025",
   "title": "Security: Cross-Origin information leak in GetDeveloperIdsTask",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>BackgroundFetch",
   "os_platforms": [
     "Android",

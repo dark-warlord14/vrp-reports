@@ -2,8 +2,8 @@
   "id": "40057925",
   "url": "https://issues.chromium.org/issues/40057925",
   "title": "Security: FencedFrames reachable from compromised renderer due to lacking features::isEnabled(kFencedFrames) checks in Browser Process and FencedFrame::Navigate can navigate to file:// and chrome:// origins",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>FencedFrames, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation",
   "os_platforms": [

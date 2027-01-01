@@ -2,9 +2,9 @@
   "id": "41484965",
   "url": "https://issues.chromium.org/issues/41484965",
   "title": "Security: Enterprise Policy Bypass Vulnerability Allows Download of Internal/Blocked Files",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>Storage>FileSystem, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

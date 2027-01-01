@@ -2,8 +2,8 @@
   "id": "40091312",
   "url": "https://issues.chromium.org/issues/40091312",
   "title": "Security: type confusion trigger DCHECK fail in ReadableStreamBytesConsumer::OnFulfilled::Call",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>FetchAPI, Blink>Network>StreamsAPI",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40086199",
   "url": "https://issues.chromium.org/issues/40086199",
   "title": "Security: Stack-buffer-overflow in (anonymous namespace)::CalculateString",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

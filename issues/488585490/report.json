@@ -2,9 +2,9 @@
   "id": "488585490",
   "url": "https://issues.chromium.org/issues/488585490",
   "title": "Buffer overflow in vp9_get_token_cost via crafted VideoEncoder frame sequence",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media>Video",
   "os_platforms": [
     "Linux",

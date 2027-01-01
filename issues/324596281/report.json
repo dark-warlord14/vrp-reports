@@ -2,8 +2,8 @@
   "id": "324596281",
   "url": "https://issues.chromium.org/issues/324596281",
   "title": "Debug check failed: !type.has_index(). in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>WebAssembly",
   "os_platforms": [

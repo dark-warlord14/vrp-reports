@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40088841](https://issues.chromium.org/issues/40088841) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>ImageCapture |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

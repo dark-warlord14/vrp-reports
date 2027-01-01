@@ -2,8 +2,8 @@
   "id": "40095983",
   "url": "https://issues.chromium.org/issues/40095983",
   "title": "Security: PDFium (XFA) Use-after-free in CJX_HostPseudoModel::openList",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

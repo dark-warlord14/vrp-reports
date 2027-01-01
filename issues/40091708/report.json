@@ -2,9 +2,9 @@
   "id": "40091708",
   "url": "https://issues.chromium.org/issues/40091708",
   "title": "Cross-origin download bypasses SameSite cookie",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature, Internals>Network>Cookies, UI>Browser>Downloads",
   "os_platforms": [
     "Mac"

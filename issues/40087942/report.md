@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087942](https://issues.chromium.org/issues/40087942) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Obsolete |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Accessibility |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | be...@gmail.com |

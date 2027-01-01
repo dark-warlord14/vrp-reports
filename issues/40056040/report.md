@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056040](https://issues.chromium.org/issues/40056040) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | li...@gmail.com |

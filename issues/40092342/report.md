@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40092342](https://issues.chromium.org/issues/40092342) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |

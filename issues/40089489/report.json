@@ -2,8 +2,8 @@
   "id": "40089489",
   "url": "https://issues.chromium.org/issues/40089489",
   "title": "Security: heap-use-after-free blink::AudioSummingJunction::UpdateRenderingState",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

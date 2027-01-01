@@ -1,15 +1,15 @@
-# Heap OOB read in ANGLE via `CubeMapArray` texture upload due to `endByte` underestimation in `ValidImageDataSize`
+# Heap OOB read in ANGLE D3D11 backend via `GL_RGBX8_ANGLE` row pitch mismatch between validation and texture upload
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495052581](https://issues.chromium.org/issues/495052581) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Internals>GPU>ANGLE |
-| **Platforms** | Linux, ChromeOS |
+| **Platforms** | Windows |
 | **Reporter** | se...@gmail.com |
-| **Assignee** | ab...@google.com |
+| **Assignee** | gm...@chromium.org |
 | **Created** | 2026-03-22 |
 | **Bounty** | $3,000.00 |
 

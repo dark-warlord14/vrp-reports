@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089219](https://issues.chromium.org/issues/40089219) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Network>FetchAPI, Blink>ServiceWorker |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

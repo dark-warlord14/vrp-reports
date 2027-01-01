@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052030](https://issues.chromium.org/issues/40052030) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>CSS, Blink>Internals>WTF |
+| **Component** | Blink>CSS |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | an...@chromium.org |

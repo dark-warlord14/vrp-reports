@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [390889644](https://issues.chromium.org/issues/390889644) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>Fonts |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

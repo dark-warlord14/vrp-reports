@@ -2,9 +2,9 @@
   "id": "344081614",
   "url": "https://issues.chromium.org/issues/344081614",
   "title": "LUCI Auth service \"auth-trusted-services\" group bypass",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P3",
+  "status": "Verified",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Infra>LUCI",
   "os_platforms": [
     "Windows"

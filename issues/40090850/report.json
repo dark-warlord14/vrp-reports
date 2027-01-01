@@ -2,9 +2,9 @@
   "id": "40090850",
   "url": "https://issues.chromium.org/issues/40090850",
   "title": "Security: Show javascript alert on a site by clicking on a link from that site",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>WindowDialog",
   "os_platforms": [
     "Linux",

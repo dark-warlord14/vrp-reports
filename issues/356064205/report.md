@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [356064205](https://issues.chromium.org/issues/356064205) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Installer |
 | **Platforms** | Windows |
 | **Chrome Version** | 127.0.6533.0 |

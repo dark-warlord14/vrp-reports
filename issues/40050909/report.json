@@ -2,8 +2,8 @@
   "id": "40050909",
   "url": "https://issues.chromium.org/issues/40050909",
   "title": "pdfium (XFA): oob read in HTMLSTR2Code",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

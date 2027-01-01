@@ -2,9 +2,9 @@
   "id": "40054357",
   "url": "https://issues.chromium.org/issues/40054357",
   "title": "Security: website is able to draw over protected UI elements (URL, padlock, tab list, titlebar) using 3D CSS transforms",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Compositing, Internals>Compositing>Animation",
   "os_platforms": [
     "Android",

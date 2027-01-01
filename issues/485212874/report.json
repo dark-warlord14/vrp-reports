@@ -2,9 +2,9 @@
   "id": "485212874",
   "url": "https://issues.chromium.org/issues/485212874",
   "title": "Integer Overflow in H265 Slice Header Parsing",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Media",
   "os_platforms": [
     "Android",

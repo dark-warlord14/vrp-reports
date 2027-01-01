@@ -2,9 +2,9 @@
   "id": "505068950",
   "url": "https://issues.chromium.org/issues/505068950",
   "title": "Security: Heap-use-after-free regression in ServiceWorkerContextCore::OnRunningStateChanged\n",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>ServiceWorker",
   "os_platforms": [
     "Android",

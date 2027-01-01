@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [487568011](https://issues.chromium.org/issues/487568011) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | os...@gmail.com |

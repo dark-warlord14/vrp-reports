@@ -2,9 +2,9 @@
   "id": "40082883",
   "url": "https://issues.chromium.org/issues/40082883",
   "title": "Browser crash in improper destruction of select file dialog (mac)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "Internals",
   "os_platforms": [
     "Mac"

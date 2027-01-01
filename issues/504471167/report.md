@@ -1,16 +1,16 @@
-# Out-of-bounds write in ipcz while deserializing message
+# ipcz NodeLink::OnAddBlockBuffer missing sender guard allows renderer to inject attacker-controlled shared memory into broker buffer pool
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [504471167](https://issues.chromium.org/issues/504471167) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Internals>Mojo>Core |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** |  130.0.6710.2 |
 | **CVE IDs** | CVE-2025-4609 |
-| **Reporter** | bl...@gmail.com |
+| **Reporter** | sm...@gmail.com |
 | **Assignee** | ro...@google.com |
 | **Created** | 2026-04-20 |
 | **Bounty** | $35,000.00 |

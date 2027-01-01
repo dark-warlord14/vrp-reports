@@ -2,9 +2,9 @@
   "id": "354882231",
   "url": "https://issues.chromium.org/issues/354882231",
   "title": "site information  change url to about:blank#https://google.com",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>Mobile>CustomTabs",
   "os_platforms": [
     "Android"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081648](https://issues.chromium.org/issues/40081648) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Plugins>PDF |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | ju...@foxitsoftware.com |

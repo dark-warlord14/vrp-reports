@@ -2,9 +2,9 @@
   "id": "442860473",
   "url": "https://issues.chromium.org/issues/442860473",
   "title": "File Source Origin Spoofing via Extension Name",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

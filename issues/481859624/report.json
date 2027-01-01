@@ -1,10 +1,10 @@
 {
   "id": "481859624",
   "url": "https://issues.chromium.org/issues/481859624",
-  "title": "page crash after breakpoint and resume, and in other cases",
-  "status": "Assigned",
+  "title": "Título sugerido: ESCALAMIENTO CRÍTICO: Re-sumisión por Eliminación de Registro VRP-CRITICAL-PEPPY-DSTN-477401-E5 ​Cuerpo del informe: ​\"Se reporta la persistencia de una falla de Acceso Crítico y Sepa",
+  "status": "Not Reproducible",
   "severity": "S4-Minimal",
-  "priority": "P2",
+  "priority": "P4",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Linux",
@@ -16,7 +16,7 @@
   "cve_ids": [
     "CVE-2025-4050"
   ],
-  "reporter": "st...@gmail.com",
+  "reporter": "os...@gmail.com",
   "assignee": "is...@chromium.org",
   "created_date": "2026-02-05T04:45:01+00:00",
   "modified_date": "2026-11-23T06:20:23+00:00",

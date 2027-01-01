@@ -2,9 +2,9 @@
   "id": "40084770",
   "url": "https://issues.chromium.org/issues/40084770",
   "title": "Security: browser history sniffing via HSTS + CSP (bypass previous fix)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature, Privacy, UI>Browser>History",
   "os_platforms": [
     "Android",

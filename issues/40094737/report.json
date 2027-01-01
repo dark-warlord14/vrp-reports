@@ -2,8 +2,8 @@
   "id": "40094737",
   "url": "https://issues.chromium.org/issues/40094737",
   "title": "Security: UAF in ServiceWorkerPaymentInstrument",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ServiceWorker",
   "os_platforms": [

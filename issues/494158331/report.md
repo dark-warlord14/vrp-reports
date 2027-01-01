@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [494158331](https://issues.chromium.org/issues/494158331) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>WebML |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

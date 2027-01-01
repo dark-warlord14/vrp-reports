@@ -2,8 +2,8 @@
   "id": "40064564",
   "url": "https://issues.chromium.org/issues/40064564",
   "title": "Security:  Use-after-free in CPWL_ComboBox::OnKeyDown",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

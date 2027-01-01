@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [328690293](https://issues.chromium.org/issues/328690293) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>UserEducation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

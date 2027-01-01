@@ -2,9 +2,9 @@
   "id": "40065052",
   "url": "https://issues.chromium.org/issues/40065052",
   "title": "Security: OOB in NotificationDaemon::OnClicked",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "ChromeOS"

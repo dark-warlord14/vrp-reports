@@ -2,9 +2,9 @@
   "id": "40093987",
   "url": "https://issues.chromium.org/issues/40093987",
   "title": "Security:  Idn-spoof with using U+00F0 (ð)",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

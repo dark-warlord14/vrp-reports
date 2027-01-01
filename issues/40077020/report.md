@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40077020](https://issues.chromium.org/issues/40077020) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P0 |
 | **Component** | Blink, Blink>WebGL |
 | **Platforms** | Linux |
 | **Reporter** | mi...@gmail.com |

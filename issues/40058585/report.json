@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40058585",
   "title": "Uaf in OmniboxPopup",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Fuchsia",

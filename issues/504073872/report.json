@@ -2,8 +2,8 @@
   "id": "504073872",
   "url": "https://issues.chromium.org/issues/504073872",
   "title": "\tSharedWorker same-origin check bypass for chrome-extension:// — DedicatedWorker hardening (8bde565) not applied to sibling SharedWorker path",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Workers",
   "os_platforms": [

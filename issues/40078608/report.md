@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40078608](https://issues.chromium.org/issues/40078608) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink |
 | **Reporter** | ne...@gmail.com |
 | **Assignee** | ts...@chromium.org |

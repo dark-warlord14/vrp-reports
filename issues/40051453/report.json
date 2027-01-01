@@ -2,9 +2,9 @@
   "id": "40051453",
   "url": "https://issues.chromium.org/issues/40051453",
   "title": "Unexpected reveal of service worker interception by using nextHopProtocol",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>PerformanceAPIs",
   "os_platforms": [
     "Fuchsia",

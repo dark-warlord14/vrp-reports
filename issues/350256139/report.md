@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [350256139](https://issues.chromium.org/issues/350256139) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>WebAppInstalls |
 | **Platforms** | Windows |
 | **Chrome Version** | 126.0.0.0 |

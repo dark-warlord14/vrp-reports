@@ -2,8 +2,8 @@
   "id": "40055554",
   "url": "https://issues.chromium.org/issues/40055554",
   "title": "Security: UAF caused by some WebUIMessageHandlers when OnJavascriptDisallowed() is not called before destruction",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ServiceWorker, Internals>Sandbox>SiteIsolation, Platform>Extensions, UI>Browser>Navigation, UI>Browser>WebUI",
   "os_platforms": [

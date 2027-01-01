@@ -2,9 +2,9 @@
   "id": "40060848",
   "url": "https://issues.chromium.org/issues/40060848",
   "title": "Security: Custom cursor can overlay parts of the permission prompt.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Input",
   "os_platforms": [
     "Linux",

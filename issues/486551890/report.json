@@ -2,9 +2,9 @@
   "id": "486551890",
   "url": "https://issues.chromium.org/issues/486551890",
   "title": "Debug check failed: Holder<To> v8::internal::TrustedCast(Holder<From>, SourceLocation) [To = v8::internal::SeqTwoByteString, From = v8::internal::String, Holder = v8::internal::Handl e] in src/json/json-parser.h, line 468",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",

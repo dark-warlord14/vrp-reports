@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053178](https://issues.chromium.org/issues/40053178) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

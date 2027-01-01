@@ -2,9 +2,9 @@
   "id": "472892246",
   "url": "https://issues.chromium.org/issues/472892246",
   "title": "Chrome Android address bar shows stale eTLD when navigating to longer attacker-controlled domains",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

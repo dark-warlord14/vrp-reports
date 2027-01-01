@@ -2,9 +2,9 @@
   "id": "356423093",
   "url": "https://issues.chromium.org/issues/356423093",
   "title": "Security: segment fault in dawn DXC",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [
     "Windows"

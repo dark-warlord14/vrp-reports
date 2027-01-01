@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050417](https://issues.chromium.org/issues/40050417) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Storage>CacheStorage, Blink>Storage>Quota |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ba...@gmail.com |

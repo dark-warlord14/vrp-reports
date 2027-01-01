@@ -2,9 +2,9 @@
   "id": "373746918",
   "url": "https://issues.chromium.org/issues/373746918",
   "title": "Android fullscreen notification is not shown when Chrome is in split-screen",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Fullscreen",
   "os_platforms": [
     "Android"

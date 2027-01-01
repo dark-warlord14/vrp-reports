@@ -2,9 +2,9 @@
   "id": "486084137",
   "url": "https://issues.chromium.org/issues/486084137",
   "title": "V8 Sandbox Bypass: controlled OOB write to `Isolate` via RegExp source corruption during tier-up.",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript>Regexp",
   "os_platforms": [
     "Android",

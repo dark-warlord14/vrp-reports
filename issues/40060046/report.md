@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060046](https://issues.chromium.org/issues/40060046) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Internals>Media>SurfaceCapture |
 | **Platforms** | Fuchsia, Linux, Mac, Windows |
 | **Reporter** | le...@gmail.com |

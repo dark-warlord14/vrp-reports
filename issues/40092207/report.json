@@ -2,9 +2,9 @@
   "id": "40092207",
   "url": "https://issues.chromium.org/issues/40092207",
   "title": "Heap-buffer-overflow in media::VideoFrame::visible_data",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Core",
   "os_platforms": [
     "Linux",

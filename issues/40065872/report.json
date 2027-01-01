@@ -2,9 +2,9 @@
   "id": "40065872",
   "url": "https://issues.chromium.org/issues/40065872",
   "title": "Security: Autofill Exploit Using Custom CSS Cursor",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

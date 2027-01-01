@@ -2,8 +2,8 @@
   "id": "40051717",
   "url": "https://issues.chromium.org/issues/40051717",
   "title": "Out-of-bounds read in WebSQL",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Storage",
   "os_platforms": [

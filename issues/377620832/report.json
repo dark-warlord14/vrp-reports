@@ -2,8 +2,8 @@
   "id": "377620832",
   "url": "https://issues.chromium.org/issues/377620832",
   "title": "Wasm type confusion due to DefaultReferenceValue() JS null for noexn type",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

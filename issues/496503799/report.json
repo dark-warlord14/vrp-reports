@@ -2,8 +2,8 @@
   "id": "496503799",
   "url": "https://issues.chromium.org/issues/496503799",
   "title": "heap-buffer-overflow in ANGLE VertexArrayVk::convertVertexBufferCPU",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

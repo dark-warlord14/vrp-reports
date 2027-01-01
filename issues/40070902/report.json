@@ -2,9 +2,9 @@
   "id": "40070902",
   "url": "https://issues.chromium.org/issues/40070902",
   "title": "heap-use-after-free in ReadAnythingAppController::OnActiveAXTreeIDChanged(ui::AXTreeID const&, long long, GURL const&)",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Accessibility>ReadingMode, UI>Browser>TopChrome>SidePanel",
   "os_platforms": [
     "Android",

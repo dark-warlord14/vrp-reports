@@ -2,9 +2,9 @@
   "id": "40062019",
   "url": "https://issues.chromium.org/issues/40062019",
   "title": "Security: ChromeOS Guest User Can Force Persistent Rollback on Stable Channel",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Enterprise",
   "os_platforms": [
     "ChromeOS"

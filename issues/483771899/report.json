@@ -2,9 +2,9 @@
   "id": "483771899",
   "url": "https://issues.chromium.org/issues/483771899",
   "title": "HTML5 Sandbox Security Model Violation with auxiliary browsing contexts being created despite the lack of \"allow-popups\" keyword within iframes",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40057597",
   "url": "https://issues.chromium.org/issues/40057597",
   "title": "Contact dialog can be shown over a cross-origin page which might confuse a user into leaking sensitive information to an attacker",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Contacts",
   "os_platforms": [
     "Android"

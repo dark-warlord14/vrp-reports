@@ -2,9 +2,9 @@
   "id": "40093749",
   "url": "https://issues.chromium.org/issues/40093749",
   "title": "Cross-Origin URL steal using Fetch and no-cors requests on iOS Chrome.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>iOSWeb>Security",
   "os_platforms": [
     "iOS"

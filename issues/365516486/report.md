@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [365516486](https://issues.chromium.org/issues/365516486) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser |
 | **Platforms** | Linux, Mac, Windows |
 | **Chrome Version** | 130.0.6706.0 |

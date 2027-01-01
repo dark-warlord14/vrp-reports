@@ -2,9 +2,9 @@
   "id": "40053209",
   "url": "https://issues.chromium.org/issues/40053209",
   "title": "Security: Use-After-Poison in XRFrameProvider",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>XR",
   "os_platforms": [
     "Android"

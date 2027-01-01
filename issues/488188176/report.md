@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [488188176](https://issues.chromium.org/issues/488188176) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>WebAudio |
 | **Platforms** | Mac |
 | **Chrome Version** | 145.0.0.0 |

@@ -2,9 +2,9 @@
   "id": "40224936",
   "url": "https://issues.chromium.org/issues/40224936",
   "title": "Security: Chrome on Android requestFullscreen then back or forward navigation on BFcache page able to hide omnibox",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen, UI>Browser>Navigation>BFCache",
   "os_platforms": [
     "Android"

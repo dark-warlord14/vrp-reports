@@ -2,9 +2,9 @@
   "id": "349251460",
   "url": "https://issues.chromium.org/issues/349251460",
   "title": "use-after-free on  ReadingListDownloadService::DownloadUnprocessedEntries",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>Mobile>ReadingList",
   "os_platforms": [
     "iOS"

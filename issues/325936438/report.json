@@ -2,8 +2,8 @@
   "id": "325936438",
   "url": "https://issues.chromium.org/issues/325936438",
   "title": "UAF in FedCmAccountSelectionView::Show",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [

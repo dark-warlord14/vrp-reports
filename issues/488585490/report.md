@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [488585490](https://issues.chromium.org/issues/488585490) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Media>Video |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sh...@gmail.com |

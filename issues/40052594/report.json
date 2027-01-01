@@ -2,8 +2,8 @@
   "id": "40052594",
   "url": "https://issues.chromium.org/issues/40052594",
   "title": "Security: heap-buffer-overflow on media_history::MediaHistoryKeyedService::OnURLsDeleted",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>History",
   "os_platforms": [

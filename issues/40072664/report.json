@@ -2,9 +2,9 @@
   "id": "40072664",
   "url": "https://issues.chromium.org/issues/40072664",
   "title": "Security: UAF in cast_channel::CastSocketServiceImpl::OpenSocket",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Cast",
   "os_platforms": [
     "Android",

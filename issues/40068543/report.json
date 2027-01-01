@@ -2,8 +2,8 @@
   "id": "40068543",
   "url": "https://issues.chromium.org/issues/40068543",
   "title": "UAF in rx::vk::DynamicDescriptorPool::destroyCachedDescriptorSet",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Vulkan",
   "os_platforms": [

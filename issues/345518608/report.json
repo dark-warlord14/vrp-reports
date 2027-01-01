@@ -2,9 +2,9 @@
   "id": "345518608",
   "url": "https://issues.chromium.org/issues/345518608",
   "title": "Pdfium Out-Of-Bounds Read in CPDF_DIB::LoadJpxBitmap",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "PDFium",
   "os_platforms": [
     "Linux",

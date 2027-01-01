@@ -2,8 +2,8 @@
   "id": "40089653",
   "url": "https://issues.chromium.org/issues/40089653",
   "title": "Cross-origin Shared Worker",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Workers",
   "os_platforms": [

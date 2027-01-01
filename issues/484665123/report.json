@@ -2,9 +2,9 @@
   "id": "484665123",
   "url": "https://issues.chromium.org/issues/484665123",
   "title": "Missing range validation on slice_qp_delta",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Media",
   "os_platforms": [
     "Linux",

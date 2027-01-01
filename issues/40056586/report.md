@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056586](https://issues.chromium.org/issues/40056586) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>Payments |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

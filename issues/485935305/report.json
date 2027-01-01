@@ -2,8 +2,8 @@
   "id": "485935305",
   "url": "https://issues.chromium.org/issues/485935305",
   "title": "Arbitrary Memory Read/Write via WebGLBuffer Created During Context Loss Combined with PBO Operations",
-  "status": "New",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>GPU>Internals",
   "os_platforms": [

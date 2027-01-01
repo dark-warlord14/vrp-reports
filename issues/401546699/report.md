@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [401546699](https://issues.chromium.org/issues/401546699) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>GPU>Vulkan |
 | **Platforms** | Android |
 | **Chrome Version** | 133.0.0.0 |

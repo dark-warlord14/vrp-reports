@@ -2,9 +2,9 @@
   "id": "367475557",
   "url": "https://issues.chromium.org/issues/367475557",
   "title": "race condition on pip window lead to spoof address bar",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [
     "Windows"

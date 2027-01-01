@@ -2,8 +2,8 @@
   "id": "40093907",
   "url": "https://issues.chromium.org/issues/40093907",
   "title": "Security: CORB allows for cross-origin leaks on social networks",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>SecurityFeature, Blink>SecurityFeature>ORB, Internals>Sandbox>SiteIsolation",
   "os_platforms": [

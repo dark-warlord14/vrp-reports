@@ -2,9 +2,9 @@
   "id": "40057389",
   "url": "https://issues.chromium.org/issues/40057389",
   "title": "Security: negative-size-param in image_editor::ScreenshotFlow::RemoveUIOverlay",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Sharing",
   "os_platforms": [
     "Mac"

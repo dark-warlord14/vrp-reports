@@ -2,8 +2,8 @@
   "id": "40064044",
   "url": "https://issues.chromium.org/issues/40064044",
   "title": "Security: use-after-poison libANGLE\\renderer\\d3d\\d3d11\\VertexBuffer11.cpp:129 in rx::VertexBuffer11::storeVertexAttributes",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGL",
   "os_platforms": [

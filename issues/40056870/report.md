@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056870](https://issues.chromium.org/issues/40056870) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Input>PointerLock, UI>Browser>Autofill |
 | **Platforms** | Windows |
 | **Reporter** | al...@alesandroortiz.com |

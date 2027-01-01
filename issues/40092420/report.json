@@ -2,8 +2,8 @@
   "id": "40092420",
   "url": "https://issues.chromium.org/issues/40092420",
   "title": "Security: Skia heap use-after-freed in SkPath::addPath",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

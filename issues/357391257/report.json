@@ -2,8 +2,8 @@
   "id": "357391257",
   "url": "https://issues.chromium.org/issues/357391257",
   "title": "memory corruption in blink::Delay::ProcessARateScalar",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

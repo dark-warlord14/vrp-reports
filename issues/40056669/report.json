@@ -2,8 +2,8 @@
   "id": "40056669",
   "url": "https://issues.chromium.org/issues/40056669",
   "title": "Security: Heap UAF in media_gpu!media::VideoProcessorProxy::VideoProcessorBlt",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>Video",
   "os_platforms": [

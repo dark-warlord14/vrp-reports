@@ -2,9 +2,9 @@
   "id": "339141099",
   "url": "https://issues.chromium.org/issues/339141099",
   "title": "v8::Value string with unmatched UTF8 surrogate pair causes crash when converted to base::Value",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

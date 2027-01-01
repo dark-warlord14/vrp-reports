@@ -2,8 +2,8 @@
   "id": "40062058",
   "url": "https://issues.chromium.org/issues/40062058",
   "title": "Security: Fatal error in ../../src/heap/sweeper.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>GarbageCollection",
   "os_platforms": [

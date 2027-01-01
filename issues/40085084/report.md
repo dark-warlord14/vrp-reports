@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40085084](https://issues.chromium.org/issues/40085084) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Internals, UI>Browser>TabContents |
 | **Reporter** | av...@gmail.com |
 | **Assignee** | aa...@chromium.org |

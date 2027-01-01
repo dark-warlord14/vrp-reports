@@ -2,10 +2,10 @@
   "id": "40089045",
   "url": "https://issues.chromium.org/issues/40089045",
   "title": "Chrome OS exploit: WebAsm, Site Isolation, crosh, crash reporter, cryptohomed",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
-  "component": "Blink>JavaScript>WebAssembly, OS>Systems",
+  "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "ChromeOS"
   ],

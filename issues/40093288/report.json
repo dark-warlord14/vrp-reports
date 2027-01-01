@@ -2,9 +2,9 @@
   "id": "40093288",
   "url": "https://issues.chromium.org/issues/40093288",
   "title": "Security: XSS Auditor & History Web API can be chained to create a cross-origin covert channel",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Obsolete",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>XSSAuditor, UI>Browser>Navigation",
   "os_platforms": [
     "Android",

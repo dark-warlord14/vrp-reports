@@ -2,8 +2,8 @@
   "id": "40062584",
   "url": "https://issues.chromium.org/issues/40062584",
   "title": "UAP in  blink::WebGPUSwapBufferProvider::DiscardCurrentSwapBuffer(with --enable-unsafe-webgpu)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

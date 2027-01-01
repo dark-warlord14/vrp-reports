@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [377948403](https://issues.chromium.org/issues/377948403) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Compositing>Scroll |
 | **Platforms** | Fuchsia, Linux, Mac, Windows |
 | **Chrome Version** | 130.0.6723.116 |

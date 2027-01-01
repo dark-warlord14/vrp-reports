@@ -2,9 +2,9 @@
   "id": "323813642",
   "url": "https://issues.chromium.org/issues/323813642",
   "title": "UAF in v8_inspector",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools>Sources",
   "os_platforms": [
     "Fuchsia",

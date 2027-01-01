@@ -2,9 +2,9 @@
   "id": "40057865",
   "url": "https://issues.chromium.org/issues/40057865",
   "title": "Security: Bypassing of security interstitials using debugger API",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions>API",
   "os_platforms": [
     "Android",

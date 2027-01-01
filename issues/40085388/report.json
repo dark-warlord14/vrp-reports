@@ -2,8 +2,8 @@
   "id": "40085388",
   "url": "https://issues.chromium.org/issues/40085388",
   "title": "Security: Universal XSS using OOPIF",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation",
   "os_platforms": [

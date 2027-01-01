@@ -2,8 +2,8 @@
   "id": "484983991",
   "url": "https://issues.chromium.org/issues/484983991",
   "title": "Heap-buffer-overflow in Skia PathStencilCoverOp via AtlasPathRenderer integer overflow",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Internals>Skia",
   "os_platforms": [

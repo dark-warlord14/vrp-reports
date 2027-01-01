@@ -2,8 +2,8 @@
   "id": "40058064",
   "url": "https://issues.chromium.org/issues/40058064",
   "title": "Security: [ANGLE] D3D11 : Integer Underflow in ElementsInBuffer results in wild copy",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

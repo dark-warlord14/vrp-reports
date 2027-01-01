@@ -2,8 +2,8 @@
   "id": "40093362",
   "url": "https://issues.chromium.org/issues/40093362",
   "title": "Heap-use-after-free in CPDF_ShadingPattern::Load()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

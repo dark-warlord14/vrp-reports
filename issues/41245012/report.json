@@ -2,9 +2,9 @@
   "id": "41245012",
   "url": "https://issues.chromium.org/issues/41245012",
   "title": "IMG files are not checked on Mac OS",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Mac"

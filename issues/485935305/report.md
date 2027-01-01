@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485935305](https://issues.chromium.org/issues/485935305) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>GPU>Internals |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

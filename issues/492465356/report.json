@@ -2,9 +2,9 @@
   "id": "492465356",
   "url": "https://issues.chromium.org/issues/492465356",
   "title": "SubAppsServiceImpl::Remove() use-after-free: ReportBadMessageAndDeleteThis() mid-loop deletes `this`, next iteration accesses freed memory",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "UI>Browser>WebAppInstalls>Isolated",
   "os_platforms": [
     "Linux",

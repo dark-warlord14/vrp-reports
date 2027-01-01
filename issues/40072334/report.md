@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40072334](https://issues.chromium.org/issues/40072334) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>DataTransfer, Blink>Portals |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

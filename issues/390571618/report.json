@@ -2,9 +2,9 @@
   "id": "390571618",
   "url": "https://issues.chromium.org/issues/390571618",
   "title": "Misuse of Permission Dialog Dismiss to Deceive Users About Fullscreen Status",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>FullScreen",
   "os_platforms": [
     "Mac"

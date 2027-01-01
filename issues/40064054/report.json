@@ -2,8 +2,8 @@
   "id": "40064054",
   "url": "https://issues.chromium.org/issues/40064054",
   "title": " heap-buffer-overflow in SavedTabGroup",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>TabGroups",
   "os_platforms": [

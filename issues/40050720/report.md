@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050720](https://issues.chromium.org/issues/40050720) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Permissions>Model |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

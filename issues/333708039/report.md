@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [333708039](https://issues.chromium.org/issues/333708039) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Geometry |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | lo...@icloud.com |

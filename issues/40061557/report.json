@@ -2,9 +2,9 @@
   "id": "40061557",
   "url": "https://issues.chromium.org/issues/40061557",
   "title": "Security: heap-use-after-free ui/views/view.cc:1921:7 in views::View::HandleAccessibleAction",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Accessibility",
   "os_platforms": [
     "ChromeOS"

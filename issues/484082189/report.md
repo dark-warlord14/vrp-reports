@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [484082189](https://issues.chromium.org/issues/484082189) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Omnibox>SecurityIndicators |
 | **Platforms** | Android |
 | **Reporter** | mo...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40936128](https://issues.chromium.org/issues/40936128) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Accessibility>ReadingMode |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | zh...@gmail.com |

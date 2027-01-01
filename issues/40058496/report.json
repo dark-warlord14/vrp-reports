@@ -2,9 +2,9 @@
   "id": "40058496",
   "url": "https://issues.chromium.org/issues/40058496",
   "title": "Page can use EyeDropper API to bypass mouse movement/keyboard input requirements for autofill (bypass of issue 1240472 fix)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>Color, UI>Browser>Autofill",
   "os_platforms": [
     "Fuchsia",

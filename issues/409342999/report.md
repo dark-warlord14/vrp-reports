@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [409342999](https://issues.chromium.org/issues/409342999) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools |
-| **Platforms** | Linux, Mac, Windows |
+| **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 135.0.0.0 |
 | **Reporter** | st...@gmail.com |
 | **Assignee** | is...@chromium.org |

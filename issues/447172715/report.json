@@ -2,8 +2,8 @@
   "id": "447172715",
   "url": "https://issues.chromium.org/issues/447172715",
   "title": "Security: Compromised renderer can control mouse after single tap (UXSS, sandbox escape, and more)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Views",
   "os_platforms": [

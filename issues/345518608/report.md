@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [345518608](https://issues.chromium.org/issues/345518608) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | PDFium |
 | **Platforms** | Linux, Windows |
 | **Reporter** | ke...@gmail.com |

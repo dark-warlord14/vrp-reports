@@ -2,9 +2,9 @@
   "id": "441427753",
   "url": "https://issues.chromium.org/issues/441427753",
   "title": "Debug check failed: isolate()->CurrentLocalHeap()->IsRunning()",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [
     "Android",

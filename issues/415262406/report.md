@@ -1,15 +1,16 @@
-# Intersection Observer v2 API fails to reliably determine target's visibility, which enables clickjacking against Google One Tap
+# Stealing emails via FedCM clickjacking in Chrome Android
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [415262406](https://issues.chromium.org/issues/415262406) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>Geometry |
-| **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | lo...@icloud.com |
-| **Assignee** | sz...@chromium.org |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
+| **Component** | Blink>Identity>FedCM |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
+| **Chrome Version** | 138.0.0.0 |
+| **Reporter** | ch...@gmail.com |
+| **Assignee** | am...@chromium.org |
 | **Created** | 2025-05-03 |
 | **Bounty** | $5,000.00 |
 

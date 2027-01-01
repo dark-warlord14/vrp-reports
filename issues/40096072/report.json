@@ -2,8 +2,8 @@
   "id": "40096072",
   "url": "https://issues.chromium.org/issues/40096072",
   "title": "Security: UaF in MediaSession, Android only",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>Session",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40052817",
   "url": "https://issues.chromium.org/issues/40052817",
   "title": "Security DCHECK failure: i < length() in string_view.h",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Platform",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40092414",
   "url": "https://issues.chromium.org/issues/40092414",
   "title": "Security: url spoofing using 304 status code",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation, UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

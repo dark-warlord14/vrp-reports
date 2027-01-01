@@ -2,8 +2,8 @@
   "id": "40057168",
   "url": "https://issues.chromium.org/issues/40057168",
   "title": "SUMMARY: AddressSanitizer: heap-buffer-overflow SkPixmap.cpp:321 in SkPixmap::getColor",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Forms>Color",
   "os_platforms": [

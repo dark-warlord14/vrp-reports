@@ -2,9 +2,9 @@
   "id": "40082940",
   "url": "https://issues.chromium.org/issues/40082940",
   "title": "Security: Crazy Linker on Android allows modification of Chrome APK without breaking signature",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals",
   "os_platforms": [
     "Android"

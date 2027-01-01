@@ -2,9 +2,9 @@
   "id": "40052851",
   "url": "https://issues.chromium.org/issues/40052851",
   "title": "Security: XS-Leak with Resource Timing API and CSP Embedded Enforcement",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>PerformanceAPIs, Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Android",

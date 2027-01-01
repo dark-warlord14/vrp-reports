@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41487330](https://issues.chromium.org/issues/41487330) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebRTC, Blink>WebRTC>PeerConnection |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

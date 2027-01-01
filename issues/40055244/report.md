@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055244](https://issues.chromium.org/issues/40055244) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
-| **Component** | Blink>Internals>Modularization, Blink>JavaScript, Blink>Media>WebCodecs |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Blink>JavaScript, Blink>Media>WebCodecs |
 | **Platforms** | Linux, Mac |
 | **Reporter** | ne...@gmail.com |
 | **Assignee** | sa...@chromium.org |

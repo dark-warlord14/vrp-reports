@@ -2,9 +2,9 @@
   "id": "360642942",
   "url": "https://issues.chromium.org/issues/360642942",
   "title": "Multiple Vulnerability Address Bar Spoofing to XSS via Recent Search",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

@@ -2,8 +2,8 @@
   "id": "40058387",
   "url": "https://issues.chromium.org/issues/40058387",
   "title": "Security: UAF in heap-use-after-free inin DevToolsWindow::Show(browser process)",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Editing>Command, Platform>DevTools",
   "os_platforms": [

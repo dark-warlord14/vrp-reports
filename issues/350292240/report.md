@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [350292240](https://issues.chromium.org/issues/350292240) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript>Sandbox, Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |

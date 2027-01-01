@@ -2,9 +2,9 @@
   "id": "40085079",
   "url": "https://issues.chromium.org/issues/40085079",
   "title": "Security: Read all local files using minimal user interaction and gesture laundering",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Forms>File>Directory",
   "os_platforms": [
     "Fuchsia",

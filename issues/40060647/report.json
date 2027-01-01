@@ -2,10 +2,10 @@
   "id": "40060647",
   "url": "https://issues.chromium.org/issues/40060647",
   "title": "heap-use-after-free ui/views/view.cc:1898:7 in views::View::HandleAccessibleAction",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
-  "component": "UI>Accessibility, UI>Accessibility>Compatibility",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
+  "component": "UI>Accessibility",
   "os_platforms": [
     "ChromeOS"
   ],

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059774](https://issues.chromium.org/issues/40059774) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Internals>Views, UI>Browser>Permissions>Prompts |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060134](https://issues.chromium.org/issues/40060134) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Privacy |
 | **Reporter** | al...@alesandroortiz.com |
 | **Assignee** | jk...@google.com |

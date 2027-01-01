@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087822](https://issues.chromium.org/issues/40087822) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox>SecurityIndicators, UI>Internationalization |
 | **Platforms** | Mac |
 | **CVE IDs** | CVE-2017-7763 |

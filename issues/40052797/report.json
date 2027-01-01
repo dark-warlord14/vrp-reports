@@ -2,8 +2,8 @@
   "id": "40052797",
   "url": "https://issues.chromium.org/issues/40052797",
   "title": "Security: HeapOverflow in BackgroundFetch",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>BackgroundFetch",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40064189",
   "url": "https://issues.chromium.org/issues/40064189",
   "title": "Security: Heap-use-after-free in SearchCompanionSidePanelCoordinator::CreateCompanionEntry",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "UI>Browser>TopChrome>SidePanel",
   "os_platforms": [

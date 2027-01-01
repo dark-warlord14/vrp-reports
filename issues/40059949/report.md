@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059949](https://issues.chromium.org/issues/40059949) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Shell |
 | **Platforms** | ChromeOS |
 | **Reporter** | wx...@gmail.com |

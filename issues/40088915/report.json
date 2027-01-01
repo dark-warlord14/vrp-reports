@@ -2,8 +2,8 @@
   "id": "40088915",
   "url": "https://issues.chromium.org/issues/40088915",
   "title": "Security: heap-use-after-free in WebAudio",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebAudio",
   "os_platforms": [

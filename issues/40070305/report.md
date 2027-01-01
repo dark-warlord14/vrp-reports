@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40070305](https://issues.chromium.org/issues/40070305) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>Storage>IndexedDB |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | em...@gmail.com |

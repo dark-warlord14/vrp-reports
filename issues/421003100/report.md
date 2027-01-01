@@ -1,16 +1,16 @@
-# use-after-poison on address  thread T0
+# V8 JavaScript OOM (invalid array length) when rendering GIF response in Network tab DevTools
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [421003100](https://issues.chromium.org/issues/421003100) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Intended Behavior |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Speed>Tracing |
+| **Component** | Blink>JavaScript |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **CVE IDs** | CVE-2025-5419 |
 | **Reporter** | mu...@gmail.com |
-| **Assignee** | et...@chromium.org |
+| **Assignee** | cf...@chromium.org |
 | **Created** | 2025-05-28 |
 | **Bounty** | $2,000.00 |
 

@@ -2,9 +2,9 @@
   "id": "40058049",
   "url": "https://issues.chromium.org/issues/40058049",
   "title": "Application crashes on Safety warning page when returning to page",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P4",
+  "status": "Fixed",
+  "severity": "S4-Minimal",
+  "priority": "P2",
   "component": "UI>Browser>Interstitials, UI>Browser>Navigation>BFCache",
   "os_platforms": [
     "Windows"

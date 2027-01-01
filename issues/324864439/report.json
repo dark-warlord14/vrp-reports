@@ -2,9 +2,9 @@
   "id": "324864439",
   "url": "https://issues.chromium.org/issues/324864439",
   "title": "OOB in WebRTC-MultiplexCodec",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Android",

@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [480195317](https://issues.chromium.org/issues/480195317) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebGPU |
-| **Platforms** | Windows |
+| **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | fa...@gmail.com |
 | **Assignee** | lo...@google.com |
 | **Created** | 2026-01-31 |

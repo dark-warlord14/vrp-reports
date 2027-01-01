@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067239](https://issues.chromium.org/issues/40067239) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>WebGL, Blink>WebGPU, Internals>GPU>ANGLE, Internals>GPU>SwiftShader |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

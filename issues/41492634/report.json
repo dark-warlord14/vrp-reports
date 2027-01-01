@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/41492634",
   "title": "UAF in gpu::GpuChannelHost",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "severity": "S0-Critical",
+  "priority": "P3",
   "component": "Internals>GPU",
   "os_platforms": [
     "Linux"

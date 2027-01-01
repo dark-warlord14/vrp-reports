@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [338161969](https://issues.chromium.org/issues/338161969) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>WebGPU, Dawn>Tint, Internals>GPU>Dawn, Internals>GPU>Tint |
+| **Component** | Blink>WebGPU, Dawn>Tint |
 | **Platforms** | Windows |
 | **Reporter** | wg...@gmail.com |
 | **Assignee** | am...@google.com |

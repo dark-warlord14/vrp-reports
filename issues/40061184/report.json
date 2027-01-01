@@ -2,8 +2,8 @@
   "id": "40061184",
   "url": "https://issues.chromium.org/issues/40061184",
   "title": "Security: Race condition in JSCreateLowering, leading to RCE",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler",
   "os_platforms": [

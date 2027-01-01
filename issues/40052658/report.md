@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052658](https://issues.chromium.org/issues/40052658) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Mobile>iOSWeb>Security |
 | **Platforms** | iOS |
 | **CVE IDs** | CVE-2019-19788, CVE-2019-5840, CVE-2019-8771, CVE-2021-1801 |

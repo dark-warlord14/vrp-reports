@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [364119468](https://issues.chromium.org/issues/364119468) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Media>PictureInPicture, UI>Browser>Permissions, UI>Browser>Permissions>Prompts |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | sa...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40058330](https://issues.chromium.org/issues/40058330) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P0 |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | UI>Accessibility |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |

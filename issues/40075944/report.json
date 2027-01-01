@@ -2,8 +2,8 @@
   "id": "40075944",
   "url": "https://issues.chromium.org/issues/40075944",
   "title": "UAP in permissions::PermissionRequestQueue::Peek",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Permissions>Prompts",
   "os_platforms": [

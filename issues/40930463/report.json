@@ -2,9 +2,9 @@
   "id": "40930463",
   "url": "https://issues.chromium.org/issues/40930463",
   "title": "Security: Use-After-Free in chrome_pdf::PdfViewWebPlugin::PrintEnd",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Printing",
   "os_platforms": [
     "Linux",

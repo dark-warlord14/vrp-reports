@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053909](https://issues.chromium.org/issues/40053909) |
-| **Status** | Accepted |
-| **Severity** | Unknown |
-| **Priority** | P1 |
+| **Status** | Duplicate |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Browser>ReaderMode |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | le...@gmail.com |

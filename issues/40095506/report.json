@@ -2,8 +2,8 @@
   "id": "40095506",
   "url": "https://issues.chromium.org/issues/40095506",
   "title": "Security: PDFium (XFA) Use-after-free in CXFA_FFWidget::OnSetFocus",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

@@ -8,6 +8,7 @@
   "component": "Blink>InterestGroups",
   "os_platforms": [
     "Android",
+    "Fuchsia",
     "Linux",
     "Mac",
     "Windows",

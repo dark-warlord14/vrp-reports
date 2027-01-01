@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053477](https://issues.chromium.org/issues/40053477) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>Passwords>Generation |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

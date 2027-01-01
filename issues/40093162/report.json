@@ -2,9 +2,9 @@
   "id": "40093162",
   "url": "https://issues.chromium.org/issues/40093162",
   "title": "Debug check failed JSFunction::GetDerivedMap",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

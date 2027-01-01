@@ -2,9 +2,9 @@
   "id": "493952652",
   "url": "https://issues.chromium.org/issues/493952652",
   "title": "heap-use-after-free READ in ElementRuleCollector InputRules path, page load, MiraclePtr unprotected",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>CSS",
   "os_platforms": [
     "Linux",

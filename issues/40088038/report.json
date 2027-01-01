@@ -2,9 +2,9 @@
   "id": "40088038",
   "url": "https://issues.chromium.org/issues/40088038",
   "title": "Security: UAF in CFFL_FormFiller::GetPDFWindow()",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

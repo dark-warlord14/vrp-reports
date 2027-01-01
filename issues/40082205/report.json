@@ -2,9 +2,9 @@
   "id": "40082205",
   "url": "https://issues.chromium.org/issues/40082205",
   "title": "Security: Geolocation API Spoof in Chrome For iOS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "iOS"

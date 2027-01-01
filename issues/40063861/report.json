@@ -2,8 +2,8 @@
   "id": "40063861",
   "url": "https://issues.chromium.org/issues/40063861",
   "title": "Security: Heap-use-after-free in views::View::VisibilityChangedImpl ",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059152](https://issues.chromium.org/issues/40059152) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>Apps>API |
 | **Platforms** | Windows |
 | **Reporter** | st...@gmail.com |

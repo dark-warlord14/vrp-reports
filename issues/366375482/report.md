@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [366375482](https://issues.chromium.org/issues/366375482) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | Enterprise, UI>Browser>New Tab Page (use subcomponent)>Desktop |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | cp...@gmail.com |

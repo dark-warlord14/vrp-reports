@@ -2,9 +2,9 @@
   "id": "325293263",
   "url": "https://issues.chromium.org/issues/325293263",
   "title": "Chrome crashes when dragging tab out during initiation of \"Organize Tabs\" function",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>CrashReporting, UI>Browser>TopChrome",
   "os_platforms": [
     "Mac",

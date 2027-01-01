@@ -2,9 +2,9 @@
   "id": "40052913",
   "url": "https://issues.chromium.org/issues/40052913",
   "title": "Security: UAF in RTCQuicTransport due to iterator invalidation",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>WebRTC",
   "os_platforms": [
     "Android",

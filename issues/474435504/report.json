@@ -2,8 +2,8 @@
   "id": "474435504",
   "url": "https://issues.chromium.org/issues/474435504",
   "title": "Leaking size of cross-origin resources via rangeless opaque responses using Service Workers and the Fetch API",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Network>FetchAPI",
   "os_platforms": [

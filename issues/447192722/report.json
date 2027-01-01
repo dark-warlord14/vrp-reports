@@ -2,8 +2,8 @@
   "id": "447192722",
   "url": "https://issues.chromium.org/issues/447192722",
   "title": "UAF in safe_browsing::RendererURLLoaderThrottle::WillRedirectRequest due to Mojo Remote being freed during resource load lifecycle",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Services (Use Subcomponents)>Safebrowsing",
   "os_platforms": [

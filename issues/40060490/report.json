@@ -2,9 +2,9 @@
   "id": "40060490",
   "url": "https://issues.chromium.org/issues/40060490",
   "title": "Security: UI spoofing for external protocol dialogues via iframe srcdoc on the malicious site",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

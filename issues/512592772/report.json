@@ -1,10 +1,10 @@
 {
   "id": "512592772",
   "url": "https://issues.chromium.org/issues/512592772",
-  "title": "V8 TryFastAddDataProperty descriptor-array OOB access",
-  "status": "Assigned",
+  "title": "V8 TryFastAddDataProperty stale descriptor after map normalization causes release write access violation",
+  "status": "Duplicate",
   "severity": "S4-Minimal",
-  "priority": "P1",
+  "priority": "P4",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [
     "Android",
@@ -16,7 +16,7 @@
   ],
   "chrome_version": null,
   "cve_ids": [],
-  "reporter": "hu...@gmail.com",
+  "reporter": "ro...@gmail.com",
   "assignee": "le...@chromium.org",
   "created_date": "2026-05-12T23:41:42+00:00",
   "modified_date": "2026-08-21T05:03:49+00:00",

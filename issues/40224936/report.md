@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40224936](https://issues.chromium.org/issues/40224936) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | UI>Browser>FullScreen, UI>Browser>Navigation>BFCache |
 | **Platforms** | Android |
 | **Reporter** | su...@gmail.com |

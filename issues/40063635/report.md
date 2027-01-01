@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40063635](https://issues.chromium.org/issues/40063635) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>WebML |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | m....@gmail.com |

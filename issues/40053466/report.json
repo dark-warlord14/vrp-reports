@@ -2,9 +2,9 @@
   "id": "40053466",
   "url": "https://issues.chromium.org/issues/40053466",
   "title": "DCHECK failure in !IsJSGlobalObject(isolate) in js-objects-inl.h",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

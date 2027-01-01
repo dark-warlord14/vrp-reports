@@ -2,9 +2,9 @@
   "id": "40059152",
   "url": "https://issues.chromium.org/issues/40059152",
   "title": "Security: Chrome Apps: Possible to read environment variables using suggestedName in chrome.fileSystem.chooseEntry",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Apps>API",
   "os_platforms": [
     "Windows"

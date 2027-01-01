@@ -2,8 +2,8 @@
   "id": "40064728",
   "url": "https://issues.chromium.org/issues/40064728",
   "title": "Security: TALOS-2023-1751 - Google Chrome VideoEncoder av1_svc_check_reset_layer_rc_flag use-after-free vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

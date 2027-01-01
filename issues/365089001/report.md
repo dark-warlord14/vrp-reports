@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [365089001](https://issues.chromium.org/issues/365089001) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Blink>Forms>Select |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |

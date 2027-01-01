@@ -2,9 +2,9 @@
   "id": "487357838",
   "url": "https://issues.chromium.org/issues/487357838",
   "title": "Use-after-free in TextInputClientMac::GetFirstRectForRange via nested RunLoop reentry leads to browser process crash from a compromised renderer",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals",
   "os_platforms": [
     "Mac"

@@ -2,8 +2,8 @@
   "id": "41494611",
   "url": "https://issues.chromium.org/issues/41494611",
   "title": "Security: Debug check failed: is_loadable(). in v8",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler>Maglev",
   "os_platforms": [

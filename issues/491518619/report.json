@@ -1,18 +1,17 @@
 {
   "id": "491518619",
   "url": "https://issues.chromium.org/issues/491518619",
-  "title": "[PassAsSpan] ArrayBuffer.transfer() re-entrancy UAF / SEGV in TextDecoder.decode",
-  "status": "Assigned",
+  "title": "UAF in 31 WebGL2/WebGPU funcs via PassAsSpan+NoAllocDirectCall (incomplete fix for 484946544)",
+  "status": "Infeasible",
   "severity": "S4-Minimal",
-  "priority": "P1",
+  "priority": "P4",
   "component": "Blink>TextEncoding",
   "os_platforms": [
-    "Linux",
-    "ChromeOS"
+    "Windows"
   ],
-  "chrome_version": null,
+  "chrome_version": "147.0.7726.0",
   "cve_ids": [],
-  "reporter": "pk...@gmail.com",
+  "reporter": "d3...@gmail.com",
   "assignee": "ca...@chromium.org",
   "created_date": "2026-03-11T02:27:55+00:00",
   "modified_date": "2026-06-18T08:03:23+00:00",

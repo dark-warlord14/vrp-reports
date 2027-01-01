@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40056642](https://issues.chromium.org/issues/40056642) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Internals>Headless, Platform>DevTools>Extensions |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
+| **Component** | Platform>DevTools>Extensions |
 | **Platforms** | Mac |
 | **Reporter** | ma...@m-austin.com |
 | **Assignee** | ca...@chromium.org |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089597](https://issues.chromium.org/issues/40089597) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Interstitials, UI>Browser>Permissions>Prompts, UI>Notifications |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |
 | **Reporter** | ev...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40061025](https://issues.chromium.org/issues/40061025) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>IFrameSandbox, Mobile>Intents |
 | **Platforms** | Android |
 | **Reporter** | ha...@gmail.com |

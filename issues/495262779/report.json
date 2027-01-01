@@ -2,9 +2,9 @@
   "id": "495262779",
   "url": "https://issues.chromium.org/issues/495262779",
   "title": "Security: heap-use-after-free in gpu::SyncToken::operator=(gpu::SyncToken const&)",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>GPU>Internals",
   "os_platforms": [
     "Mac"

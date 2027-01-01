@@ -2,8 +2,8 @@
   "id": "40050060",
   "url": "https://issues.chromium.org/issues/40050060",
   "title": "Security: Heap-use-after-free in SharingDialogView::WindowClosing()",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "UI>Browser>Sharing",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40067406",
   "url": "https://issues.chromium.org/issues/40067406",
   "title": "Security: UaF in Mirroring",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Cast>Streaming",
   "os_platforms": [

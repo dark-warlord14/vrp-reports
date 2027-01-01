@@ -1,17 +1,17 @@
-# page crash after breakpoint and resume, and in other cases
+# [Merge M136] page crash after breakpoint and resume, and in other cases
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [409745067](https://issues.chromium.org/issues/409745067) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
-| **Component** | Platform>DevTools |
-| **Platforms** | Linux, Mac, Windows, ChromeOS |
+| **Component** | Programs>PMO>Browser>Release>Merge Request |
+| **Platforms** | Linux, Mac, Windows |
 | **Chrome Version** | 135.0.0.0 |
 | **CVE IDs** | CVE-2025-4050 |
-| **Reporter** | st...@gmail.com |
-| **Assignee** | is...@chromium.org |
+| **Reporter** | ch...@google.com |
+| **Assignee** | me...@chromium.org |
 | **Created** | 2025-04-10 |
 | **Bounty** | $2,000.00 |
 

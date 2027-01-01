@@ -2,8 +2,8 @@
   "id": "40053541",
   "url": "https://issues.chromium.org/issues/40053541",
   "title": "uaf in load4 SkRasterPipeline_opts.h",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

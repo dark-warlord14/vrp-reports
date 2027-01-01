@@ -2,10 +2,10 @@
   "id": "40079956",
   "url": "https://issues.chromium.org/issues/40079956",
   "title": "Security: Extensions can spoof the list of host permissions in the permission dialog",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
-  "component": "Platform>Apps, Platform>Extensions",
+  "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",
     "ChromeOS"

@@ -2,8 +2,8 @@
   "id": "40090823",
   "url": "https://issues.chromium.org/issues/40090823",
   "title": "Security: WebRtc - Use After Free in AudioRtpSender::CanInsertDtmf()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

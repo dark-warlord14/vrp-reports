@@ -2,8 +2,8 @@
   "id": "40052949",
   "url": "https://issues.chromium.org/issues/40052949",
   "title": "Security: Use after free in Payments",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Payments",
   "os_platforms": [

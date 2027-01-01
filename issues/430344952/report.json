@@ -2,8 +2,8 @@
   "id": "430344952",
   "url": "https://issues.chromium.org/issues/430344952",
   "title": "Debug check failed: IsInBounds(index)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Parser",
   "os_platforms": [

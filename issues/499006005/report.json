@@ -2,8 +2,8 @@
   "id": "499006005",
   "url": "https://issues.chromium.org/issues/499006005",
   "title": "Cross-origin information disclosure via stale ANGLE Metal texture views (GPU process heap leak)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU, Internals>GPU>ANGLE",
   "os_platforms": [

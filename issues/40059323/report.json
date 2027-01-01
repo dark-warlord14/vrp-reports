@@ -2,8 +2,8 @@
   "id": "40059323",
   "url": "https://issues.chromium.org/issues/40059323",
   "title": "Security: JS object corruption in WasmJS::InstallConditionFeatures (CVE-2021-30561 variant)",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [

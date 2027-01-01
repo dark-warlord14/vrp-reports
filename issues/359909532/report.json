@@ -2,9 +2,9 @@
   "id": "359909532",
   "url": "https://issues.chromium.org/issues/359909532",
   "title": "GPU process crash via WebGPU shader (Linux): OOB in mark_src_live mesa/src/compiler/nir/nir_opt_dce.c:39:9",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P4",
   "component": "Blink>WebGPU",
   "os_platforms": [
     "Linux",

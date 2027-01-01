@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050714](https://issues.chromium.org/issues/40050714) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GarbageCollection, Blink>Network>WebSockets |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

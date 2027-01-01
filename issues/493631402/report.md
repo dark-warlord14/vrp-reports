@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493631402](https://issues.chromium.org/issues/493631402) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | Platform>DevTools |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

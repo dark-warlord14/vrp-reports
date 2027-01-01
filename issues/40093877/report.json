@@ -2,9 +2,9 @@
   "id": "40093877",
   "url": "https://issues.chromium.org/issues/40093877",
   "title": "Security: PDFium Uninitialized Memory Read in CXFA_LayoutPageMgr::GetAvailHeight",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux"

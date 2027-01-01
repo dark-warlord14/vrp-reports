@@ -2,8 +2,8 @@
   "id": "40053717",
   "url": "https://issues.chromium.org/issues/40053717",
   "title": "Security: use-after-poison in blink::FileReaderLoader::OnReceivedData",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>DataTransfer, Blink>Storage>FileAPI",
   "os_platforms": [

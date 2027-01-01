@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052556](https://issues.chromium.org/issues/40052556) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Network |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | pa...@gmail.com |

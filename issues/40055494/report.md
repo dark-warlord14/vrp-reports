@@ -3,11 +3,11 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40055494](https://issues.chromium.org/issues/40055494) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Aura |
-| **Platforms** | Linux |
+| **Platforms** | Linux, ChromeOS |
 | **Reporter** | me...@gmail.com |
 | **Assignee** | sk...@chromium.org |
 | **Created** | 2021-04-09 |

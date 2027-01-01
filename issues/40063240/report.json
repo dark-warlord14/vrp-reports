@@ -2,9 +2,9 @@
   "id": "40063240",
   "url": "https://issues.chromium.org/issues/40063240",
   "title": "Security: mesa stack scribbling thingamadoo",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P0",
+  "status": "Verified",
+  "severity": "S0-Critical",
+  "priority": "P1",
   "component": "Blink>WebGL, Internals, Internals>GPU",
   "os_platforms": [
     "ChromeOS"

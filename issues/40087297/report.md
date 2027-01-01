@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087297](https://issues.chromium.org/issues/40087297) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Internals>Preload |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ge...@gmail.com |

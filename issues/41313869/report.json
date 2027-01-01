@@ -2,9 +2,9 @@
   "id": "41313869",
   "url": "https://issues.chromium.org/issues/41313869",
   "title": "RTL URLs show up in the wrong order in the Omnibox suggestions on iOS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "iOS"

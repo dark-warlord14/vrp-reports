@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40090691](https://issues.chromium.org/issues/40090691) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P3 |
 | **Component** | Internals |
 | **Reporter** | th...@gmail.com |
 | **Assignee** | [Deleted User] |

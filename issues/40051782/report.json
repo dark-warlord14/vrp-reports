@@ -2,8 +2,8 @@
   "id": "40051782",
   "url": "https://issues.chromium.org/issues/40051782",
   "title": "Security: UAF in InstalledAppProviderImpl (Desktop)",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>AppManifest",
   "os_platforms": [

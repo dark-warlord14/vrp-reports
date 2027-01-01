@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [493747593](https://issues.chromium.org/issues/493747593) |
-| **Status** | New |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | Blink>WebGL |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "40094752",
   "url": "https://issues.chromium.org/issues/40094752",
   "title": "Security: Possible to partially break sandbox restrictions imposed upon popup windows",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",

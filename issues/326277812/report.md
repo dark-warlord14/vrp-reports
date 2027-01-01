@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [326277812](https://issues.chromium.org/issues/326277812) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P4 |
 | **Component** | Internals>Media>UI |
 | **Platforms** | Windows |
 | **Reporter** | jt...@gmail.com |

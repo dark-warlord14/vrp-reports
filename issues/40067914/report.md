@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40067914](https://issues.chromium.org/issues/40067914) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>WebShare, UI>Browser>FullScreen |
 | **Platforms** | Windows |
 | **Reporter** | pu...@gmail.com |

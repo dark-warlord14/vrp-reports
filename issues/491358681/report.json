@@ -2,9 +2,9 @@
   "id": "491358681",
   "url": "https://issues.chromium.org/issues/491358681",
   "title": "Heap buffer overflow write in libaom AV1 SVC encoding via WebRTC",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Internals>Media>Video",
   "os_platforms": [
     "Android",

@@ -2,12 +2,15 @@
   "id": "453094710",
   "url": "https://issues.chromium.org/issues/453094710",
   "title": "Out-of-bound read in the jmp table of ActiveMediaSessionController leads to sandbox escape.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>Session",
   "os_platforms": [
+    "Android",
+    "Fuchsia",
     "Linux",
+    "Mac",
     "Windows",
     "ChromeOS"
   ],

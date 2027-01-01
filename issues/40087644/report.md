@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40087644](https://issues.chromium.org/issues/40087644) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
+| **Status** | Obsolete |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | OS>Systems |
 | **Platforms** | ChromeOS |

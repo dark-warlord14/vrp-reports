@@ -2,8 +2,8 @@
   "id": "517168239",
   "url": "https://issues.chromium.org/issues/517168239",
   "title": "use-after-poison in ViewTransitionSupplement::OnTransitionCaptured",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>ViewTransitions",
   "os_platforms": [

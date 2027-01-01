@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [447192722](https://issues.chromium.org/issues/447192722) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Services (Use Subcomponents)>Safebrowsing |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

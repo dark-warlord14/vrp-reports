@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057545](https://issues.chromium.org/issues/40057545) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GetUserMedia, Blink>WebRTC>Video |
 | **Platforms** | Android, Linux, Windows, ChromeOS |

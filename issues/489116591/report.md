@@ -1,14 +1,14 @@
-# OOB Read in ANGLE Metal Backend During Block-Compressed PBO Texture Upload Crashes GPU Process on Mac
+# ANGLE Metal: ETC2 Row Pitch Uses Texel Width Instead of Block Width lead to OOB Heap Read
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [489116591](https://issues.chromium.org/issues/489116591) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S4-Minimal |
+| **Priority** | P4 |
 | **Component** | Blink>WebGL |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | je...@gmail.com |
+| **Reporter** | sw...@gmail.com |
 | **Assignee** | kb...@chromium.org |
 | **Created** | 2026-03-02 |
 | **Bounty** | $3,000.00 |

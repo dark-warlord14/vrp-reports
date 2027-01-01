@@ -2,9 +2,9 @@
   "id": "470295118",
   "url": "https://issues.chromium.org/issues/470295118",
   "title": "Blank Address Bar Spoofing on Chrome for iOS",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "iOS"

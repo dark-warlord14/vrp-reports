@@ -1,16 +1,16 @@
-# Bypass :// Characters in Download Security UI lead to Origin Spoofing
+# iOS Chrome: Bypass :// Characters in Download Security UI lead to Origin Spoofing
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [458101580](https://issues.chromium.org/issues/458101580) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Downloads |
-| **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Chrome Version** | 131.0.0.0 |
-| **Reporter** | fr...@gmail.com |
-| **Assignee** | ch...@chromium.org |
+| **Platforms** | iOS |
+| **Chrome Version** | 142.0.7444.77 |
+| **Reporter** | pr...@gmail.com |
+| **Assignee** | qp...@google.com |
 | **Created** | 2025-11-06 |
 | **Bounty** | $500.00 |
 

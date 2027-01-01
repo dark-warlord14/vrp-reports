@@ -2,9 +2,9 @@
   "id": "40084511",
   "url": "https://issues.chromium.org/issues/40084511",
   "title": "Security: Parameter sanitization failure in DevTools leads to privileged script execution",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools>Extensions",
   "os_platforms": [
     "Linux",

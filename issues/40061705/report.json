@@ -2,8 +2,8 @@
   "id": "40061705",
   "url": "https://issues.chromium.org/issues/40061705",
   "title": "Security: UAF IN video_capture::VideoSourceImpl::OnClientDisconnected() services/video_capture/video_source_impl.cc:88:14",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>CameraCapture",
   "os_platforms": [

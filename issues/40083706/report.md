@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083706](https://issues.chromium.org/issues/40083706) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals |
 | **CVE IDs** | CVE-2010-4008 |
-| **Reporter** | mi...@bkav.com.vn |
+| **Reporter** | [Deleted User] |
 | **Assignee** | [Deleted User] |
 | **Created** | 2010-10-11 |
 | **Bounty** | $1,000.00 |

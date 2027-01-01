@@ -2,9 +2,9 @@
   "id": "40093606",
   "url": "https://issues.chromium.org/issues/40093606",
   "title": "Security: Cross origin resource size infoleak",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Sandbox>SiteIsolation",
   "os_platforms": [
     "Android",

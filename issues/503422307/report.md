@@ -1,12 +1,12 @@
-# V8 sandbox bypass: reuse `protected_uses` of `WasmDispatchTable` after grow
+# V8 sandbox bypass: reuse unpublished WasmDispatchTable lead to reproduce of 483220222
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503422307](https://issues.chromium.org/issues/503422307) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
-| **Component** | Blink>JavaScript>Sandbox, Blink>JavaScript>WebAssembly |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
+| **Component** | Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pv...@gmail.com |
 | **Assignee** | jk...@chromium.org |

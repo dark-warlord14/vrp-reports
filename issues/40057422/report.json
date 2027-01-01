@@ -2,8 +2,8 @@
   "id": "40057422",
   "url": "https://issues.chromium.org/issues/40057422",
   "title": "Security: pdfium heap buffer overflow in cfx_dibbase.cpp",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

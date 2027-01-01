@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [488927521](https://issues.chromium.org/issues/488927521) |
 | **Status** | Verified |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ki...@gmail.com |

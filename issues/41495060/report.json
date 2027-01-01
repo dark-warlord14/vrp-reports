@@ -2,8 +2,8 @@
   "id": "41495060",
   "url": "https://issues.chromium.org/issues/41495060",
   "title": "Memory corruption in blink::StyleColor",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Color",
   "os_platforms": [

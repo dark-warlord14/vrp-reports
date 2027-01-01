@@ -2,8 +2,8 @@
   "id": "442273697",
   "url": "https://issues.chromium.org/issues/442273697",
   "title": "libGLES_mali UAF via WebGPU shaders at llvm::BasicBlock::getTerminator",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn>Tint",
   "os_platforms": [

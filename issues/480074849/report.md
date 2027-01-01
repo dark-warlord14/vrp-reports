@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [480074849](https://issues.chromium.org/issues/480074849) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Navigation>BFCache |
 | **Platforms** | Mac |
 | **Chrome Version** | 144.0.0.0 |

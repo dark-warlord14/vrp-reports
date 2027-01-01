@@ -2,8 +2,8 @@
   "id": "40058448",
   "url": "https://issues.chromium.org/issues/40058448",
   "title": "Security: double-free in content::RenderFrameHostImpl::ResetNavigationRequests",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Core, Internals>Sandbox>SiteIsolation, UI>Browser>Navigation, UI>Browser>TopChrome>TabStrip",
   "os_platforms": [

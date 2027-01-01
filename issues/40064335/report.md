@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40064335](https://issues.chromium.org/issues/40064335) |
-| **Status** | Assigned |
-| **Severity** | Unknown |
-| **Priority** | P2 |
+| **Status** | Duplicate |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | UI>Browser>WebAppInstalls |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | el...@gmail.com |

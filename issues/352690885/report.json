@@ -2,8 +2,8 @@
   "id": "352690885",
   "url": "https://issues.chromium.org/issues/352690885",
   "title": "Fatal error in Bytecode mismatch at offset 8 in interpreter.cc",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>GarbageCollection, Blink>JavaScript>Parser, Blink>JavaScript>Runtime",
   "os_platforms": [

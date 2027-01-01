@@ -2,9 +2,9 @@
   "id": "40056997",
   "url": "https://issues.chromium.org/issues/40056997",
   "title": "Security: heap-buffer-overflow in SelectFileDialogImpl::OnSelectFileExecuted",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Cast>UI",
   "os_platforms": [
     "Windows"

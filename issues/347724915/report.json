@@ -2,8 +2,8 @@
   "id": "347724915",
   "url": "https://issues.chromium.org/issues/347724915",
   "title": "Segfault in v8 in Builtins_JSConstructStubGeneric",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Runtime",
   "os_platforms": [

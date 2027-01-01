@@ -2,8 +2,8 @@
   "id": "40059808",
   "url": "https://issues.chromium.org/issues/40059808",
   "title": "Security: UAF in ManagedConfigurationAPI::GetConfigurationOnBackend",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Managed, Enterprise",
   "os_platforms": [

@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/488927521",
   "title": "V8 Sandbox Bypass: Atomics TypedArray TOCTOU (Map/Length Mismatch)",
   "status": "Verified",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "severity": "S2-Medium",
+  "priority": "P4",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

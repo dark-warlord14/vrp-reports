@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [352516283](https://issues.chromium.org/issues/352516283) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Mobile>Intents, UI>Browser>Navigation |
 | **Platforms** | Android |
 | **Chrome Version** | 126.0.6478.122 |

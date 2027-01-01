@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40069416](https://issues.chromium.org/issues/40069416) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>GarbageCollection |
 | **Platforms** | Android, Linux, Mac, Windows |
 | **Reporter** | em...@gmail.com |

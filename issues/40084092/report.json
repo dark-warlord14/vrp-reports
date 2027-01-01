@@ -2,9 +2,9 @@
   "id": "40084092",
   "url": "https://issues.chromium.org/issues/40084092",
   "title": "Pinned TLS public keys (HPKP) evicted after clearing cache",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Internals>Network>SSL, Privacy",
   "os_platforms": [
     "Mac"

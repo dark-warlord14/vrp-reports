@@ -2,8 +2,8 @@
   "id": "40088802",
   "url": "https://issues.chromium.org/issues/40088802",
   "title": "Security: document.baseURI contains not-encoded representation of URI and may lead to DOM based XSS",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>DOM, Blink>Network",
   "os_platforms": [

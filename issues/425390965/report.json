@@ -2,8 +2,8 @@
   "id": "425390965",
   "url": "https://issues.chromium.org/issues/425390965",
   "title": "GPU process crash via WebGPU shader - wild-deref in Mesa try_opt_exclusive_scan_to_inclusive ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebGPU",
   "os_platforms": [

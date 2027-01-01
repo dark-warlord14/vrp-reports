@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40080081](https://issues.chromium.org/issues/40080081) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>Storage>IndexedDB |
 | **Reporter** | cl...@chromium.org |
 | **Assignee** | ta...@chromium.org |

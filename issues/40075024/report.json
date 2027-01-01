@@ -2,9 +2,9 @@
   "id": "40075024",
   "url": "https://issues.chromium.org/issues/40075024",
   "title": "Security: Popup window tab doesn't show the origin elided from the right",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>HoverCards",
   "os_platforms": [
     "Fuchsia",

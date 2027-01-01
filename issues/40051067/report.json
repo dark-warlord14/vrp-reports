@@ -2,9 +2,9 @@
   "id": "40051067",
   "url": "https://issues.chromium.org/issues/40051067",
   "title": "From secure page it is navigating to insecure page.",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

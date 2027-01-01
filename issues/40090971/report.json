@@ -2,9 +2,9 @@
   "id": "40090971",
   "url": "https://issues.chromium.org/issues/40090971",
   "title": "Security: ANGLE LoadToNative memory corruption",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Windows"

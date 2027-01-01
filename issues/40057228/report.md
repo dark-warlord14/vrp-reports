@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057228](https://issues.chromium.org/issues/40057228) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Status** | Verified |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>GPU>SwiftShader |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | at...@gmail.com |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40053069](https://issues.chromium.org/issues/40053069) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>ServiceWorker, Internals>Network>Cookies |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ki...@gmail.com |

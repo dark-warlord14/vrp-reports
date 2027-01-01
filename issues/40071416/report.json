@@ -2,9 +2,9 @@
   "id": "40071416",
   "url": "https://issues.chromium.org/issues/40071416",
   "title": "Security vulnerability in WebP",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P0",
   "component": "Internals>Images>Codecs",
   "os_platforms": [
     "Android",

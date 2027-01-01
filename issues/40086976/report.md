@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40086976](https://issues.chromium.org/issues/40086976) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Internals>Printing |
 | **Platforms** | Linux, Windows |
 | **Reporter** | wa...@gmail.com |

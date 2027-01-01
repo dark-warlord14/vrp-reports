@@ -2,9 +2,9 @@
   "id": "40050808",
   "url": "https://issues.chromium.org/issues/40050808",
   "title": "sqlite3_shadow_table_fuzzer: Heap-buffer-overflow in sqlite3Fts3GetVarint",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Storage",
   "os_platforms": [
     "Android",

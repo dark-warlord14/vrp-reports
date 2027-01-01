@@ -2,9 +2,9 @@
   "id": "429703123",
   "url": "https://issues.chromium.org/issues/429703123",
   "title": "V8 Sandbox Bypass: Arbitrary code execution via interpreter-to-baseline OSR Code type confusion",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>WebAssembly",
   "os_platforms": [
     "Android",

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062829](https://issues.chromium.org/issues/40062829) |
-| **Status** | Fixed |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S3-Low |
 | **Priority** | P3 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Linux, Mac, Windows, iOS, ChromeOS |

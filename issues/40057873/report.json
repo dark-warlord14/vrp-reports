@@ -2,8 +2,8 @@
   "id": "40057873",
   "url": "https://issues.chromium.org/issues/40057873",
   "title": "V8 debug check failed: new_target->IsConstructor()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Runtime",
   "os_platforms": [

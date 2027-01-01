@@ -3,8 +3,8 @@
   "url": "https://issues.chromium.org/issues/40057217",
   "title": "Security:  heap-use-after-free in the views::Widget::GetNativeTheme in the browser process ",
   "status": "Fixed",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "severity": "S1-High",
+  "priority": "P3",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Fuchsia",

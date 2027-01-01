@@ -2,9 +2,9 @@
   "id": "40062056",
   "url": "https://issues.chromium.org/issues/40062056",
   "title": "UAF in SharedImageManager of GPU",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>GPU",
   "os_platforms": [
     "Mac"

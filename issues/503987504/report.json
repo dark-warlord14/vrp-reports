@@ -2,9 +2,9 @@
   "id": "503987504",
   "url": "https://issues.chromium.org/issues/503987504",
   "title": "Double-free in BrowserLiveBackgroundController::VideoConsumer::OnFrameCaptured()",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "UI>Browser",
   "os_platforms": [
     "Android",

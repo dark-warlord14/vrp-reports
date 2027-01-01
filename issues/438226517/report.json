@@ -2,9 +2,9 @@
   "id": "438226517",
   "url": "https://issues.chromium.org/issues/438226517",
   "title": "Address Bar Spoofing on Android",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

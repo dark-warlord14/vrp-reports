@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [406034851](https://issues.chromium.org/issues/406034851) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Platform>DevTools>Extensions |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Chrome Version** | 134.0.0.0 |

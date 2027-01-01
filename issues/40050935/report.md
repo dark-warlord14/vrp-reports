@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050935](https://issues.chromium.org/issues/40050935) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Internals, Internals>Skia |
 | **Reporter** | at...@gmail.com |
 | **Assignee** | re...@google.com |

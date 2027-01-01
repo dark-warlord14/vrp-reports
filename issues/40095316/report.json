@@ -2,8 +2,8 @@
   "id": "40095316",
   "url": "https://issues.chromium.org/issues/40095316",
   "title": "UAF in chrome!content::Portal::Activate",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Portals",
   "os_platforms": [

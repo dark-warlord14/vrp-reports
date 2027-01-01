@@ -2,8 +2,8 @@
   "id": "361369296",
   "url": "https://issues.chromium.org/issues/361369296",
   "title": "OOB in JSC::StackVisitor::readFrame in webkit/chrome ios",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Mobile>iOSWeb",
   "os_platforms": [

@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062130](https://issues.chromium.org/issues/40062130) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Mojo |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

@@ -2,9 +2,9 @@
   "id": "40056776",
   "url": "https://issues.chromium.org/issues/40056776",
   "title": "Security: Extensions with debugger permission can list URLs and send commands to incognito tabs and other profile tabs",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions",
   "os_platforms": [
     "Linux",

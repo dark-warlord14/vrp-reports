@@ -2,9 +2,9 @@
   "id": "338233148",
   "url": "https://issues.chromium.org/issues/338233148",
   "title": "Security: FedCM prompt bubble renders outside of opening window, causing various issues",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Linux",

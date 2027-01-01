@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [467448811](https://issues.chromium.org/issues/467448811) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Mobile>Toolbar |
 | **Platforms** | Android |
 | **Chrome Version** | 145.0.0.0 |

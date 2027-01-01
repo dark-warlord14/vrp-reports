@@ -2,9 +2,9 @@
   "id": "40094869",
   "url": "https://issues.chromium.org/issues/40094869",
   "title": "Multiple file download protection bypass",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Loader, UI>Browser>Downloads, UI>Browser>Navigation",
   "os_platforms": [
     "Windows"

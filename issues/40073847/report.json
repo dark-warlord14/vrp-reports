@@ -2,9 +2,9 @@
   "id": "40073847",
   "url": "https://issues.chromium.org/issues/40073847",
   "title": "Chrome's Reading Mode UAF",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Accessibility",
   "os_platforms": [
     "Mac"

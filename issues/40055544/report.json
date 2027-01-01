@@ -2,8 +2,8 @@
   "id": "40055544",
   "url": "https://issues.chromium.org/issues/40055544",
   "title": "use after poison inMediaStreamAudioTrack::StopAndNotify",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>MediaStream",
   "os_platforms": [

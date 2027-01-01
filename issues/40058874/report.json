@@ -2,8 +2,8 @@
   "id": "40058874",
   "url": "https://issues.chromium.org/issues/40058874",
   "title": "Security: Private Network Access (PNA) Bypass Allows Access to localhost on macOS & Linux using 0.0.0.0",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>SecurityFeature>CORS>PrivateNetworkAccess",
   "os_platforms": [

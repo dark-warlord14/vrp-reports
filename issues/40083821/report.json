@@ -2,9 +2,9 @@
   "id": "40083821",
   "url": "https://issues.chromium.org/issues/40083821",
   "title": "Segfault in x86_64/memset.S below SkScalerContext::getImage on Linux",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink",
   "os_platforms": [
     "Linux"

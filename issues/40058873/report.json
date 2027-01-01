@@ -2,9 +2,9 @@
   "id": "40058873",
   "url": "https://issues.chromium.org/issues/40058873",
   "title": "Security: Extension popup can render over permission prompts and screen share dialog",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Fuchsia",

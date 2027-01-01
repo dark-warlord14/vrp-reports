@@ -2,9 +2,9 @@
   "id": "40818663",
   "url": "https://issues.chromium.org/issues/40818663",
   "title": "DCHECK failure in V8_EXTERNAL_CODE_SPACE_BOOL implies !IsCodeSpaceObject(object) in mark-compact.c",
-  "status": "Assigned",
+  "status": "Verified",
   "severity": "S4-Minimal",
-  "priority": "P4",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Linux"

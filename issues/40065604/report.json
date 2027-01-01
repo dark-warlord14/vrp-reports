@@ -2,9 +2,9 @@
   "id": "40065604",
   "url": "https://issues.chromium.org/issues/40065604",
   "title": "Security: Page can obtain autofill data with two consecutive taps using EyeDropper API (bypass of multiple prior fixes)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Autofill>AddressesAndMore, UI>Browser>Autofill>Payments",
   "os_platforms": [
     "Fuchsia",

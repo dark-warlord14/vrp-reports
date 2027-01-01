@@ -2,9 +2,9 @@
   "id": "486167751",
   "url": "https://issues.chromium.org/issues/486167751",
   "title": "WebNN LiteRT: heap-buffer-overflow write in XNNPACK subconv2d via convTranspose2d",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "status": "Fixed",
+  "severity": "S0-Critical",
+  "priority": "P4",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

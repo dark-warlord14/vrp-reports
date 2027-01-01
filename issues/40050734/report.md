@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40050734](https://issues.chromium.org/issues/40050734) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Unknown |
 | **Reporter** | mi...@gmail.com |
 | **Assignee** | mo...@google.com |

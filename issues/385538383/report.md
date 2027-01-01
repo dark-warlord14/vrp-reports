@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [385538383](https://issues.chromium.org/issues/385538383) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
 | **Priority** | P2 |
 | **Component** | UI>Browser>HaTS |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

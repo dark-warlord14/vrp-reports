@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40062875](https://issues.chromium.org/issues/40062875) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P1 |
+| **Status** | Verified |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | 5n...@gmail.com |

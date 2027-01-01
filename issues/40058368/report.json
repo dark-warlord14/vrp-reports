@@ -2,8 +2,8 @@
   "id": "40058368",
   "url": "https://issues.chromium.org/issues/40058368",
   "title": "Security: UAF in ChromeContentBrowserClient::CreateURLLoaderThrottles",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Loader>WebPackaging, Internals>Network",
   "os_platforms": [

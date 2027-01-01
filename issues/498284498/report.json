@@ -2,9 +2,9 @@
   "id": "498284498",
   "url": "https://issues.chromium.org/issues/498284498",
   "title": "OOB and UAF in pdfium lcms",
-  "status": "Accepted",
-  "severity": "S4-Minimal",
-  "priority": "P1",
+  "status": "Verified",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40059870",
   "url": "https://issues.chromium.org/issues/40059870",
   "title": "Use-after-poison in content::InspectorMediaEventHandler::SendQueuedMediaEvents",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media",
   "os_platforms": [

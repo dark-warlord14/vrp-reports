@@ -2,9 +2,9 @@
   "id": "431309019",
   "url": "https://issues.chromium.org/issues/431309019",
   "title": "Bypassing Mark of the Web with an HTML File and User Interaction",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Downloads",
   "os_platforms": [
     "Windows"

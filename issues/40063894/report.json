@@ -2,8 +2,8 @@
   "id": "40063894",
   "url": "https://issues.chromium.org/issues/40063894",
   "title": "Security: UAF in vrend_renderer_pipe_resource_set_type",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40087091",
   "url": "https://issues.chromium.org/issues/40087091",
   "title": "Heap-use-after-free in cr_png_set_longjmp_fn",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Images>Codecs",
   "os_platforms": [

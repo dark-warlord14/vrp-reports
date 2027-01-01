@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [503975738](https://issues.chromium.org/issues/503975738) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler>Turboshaft |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

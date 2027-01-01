@@ -2,9 +2,9 @@
   "id": "40087415",
   "url": "https://issues.chromium.org/issues/40087415",
   "title": "Security: Domain spoofing thanks to U+0F8C rendered as 'space' on Mac ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Omnibox, UI>GFX, UI>Internationalization",
   "os_platforms": [
     "Mac"

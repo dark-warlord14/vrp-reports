@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094762](https://issues.chromium.org/issues/40094762) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>HTML>Object, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, ChromeOS |

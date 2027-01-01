@@ -2,9 +2,9 @@
   "id": "458442542",
   "url": "https://issues.chromium.org/issues/458442542",
   "title": " Popup window tab doesn't show the origin correctly",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>TopChrome>TabStrip>HoverCards",
   "os_platforms": [
     "Android",

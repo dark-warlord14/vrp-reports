@@ -2,8 +2,8 @@
   "id": "500066234",
   "url": "https://issues.chromium.org/issues/500066234",
   "title": "VP9 alpha plane use-after-free via show_existing_frame reuse of FrameBufferPool storage",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Media>Codecs",
   "os_platforms": [

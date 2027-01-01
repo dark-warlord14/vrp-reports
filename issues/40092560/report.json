@@ -2,9 +2,9 @@
   "id": "40092560",
   "url": "https://issues.chromium.org/issues/40092560",
   "title": "Security: remote code execution attack chain",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>PlatformIntegration",
   "os_platforms": [
     "Windows"

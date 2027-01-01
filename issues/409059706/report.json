@@ -2,9 +2,9 @@
   "id": "409059706",
   "url": "https://issues.chromium.org/issues/409059706",
   "title": "Use After Free in CompressedPointer::Load inside WorkerThread::DidProcessTask",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Workers",
   "os_platforms": [
     "Android",

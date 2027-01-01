@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [485267831](https://issues.chromium.org/issues/485267831) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Parser |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

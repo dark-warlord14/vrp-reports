@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057826](https://issues.chromium.org/issues/40057826) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | UI>Browser>TopChrome>TabStrip>ThumbnailTabStrip |
 | **Platforms** | Linux, Mac, ChromeOS |

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060180](https://issues.chromium.org/issues/40060180) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P2 |
 | **Component** | UI>Browser>TopChrome>SidePanel |
 | **Platforms** | Linux |
 | **Reporter** | me...@gmail.com |

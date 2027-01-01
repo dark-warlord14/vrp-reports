@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40094187](https://issues.chromium.org/issues/40094187) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>Sandbox>SiteIsolation, Platform>Extensions, Webstore |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | Ju...@microsoft.com |

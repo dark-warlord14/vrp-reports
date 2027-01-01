@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [377028613](https://issues.chromium.org/issues/377028613) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P2 |
 | **Component** | Blink>DataTransfer, UI>Browser>Navigation |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | pu...@gmail.com |

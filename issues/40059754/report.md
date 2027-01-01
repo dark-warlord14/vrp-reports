@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40059754](https://issues.chromium.org/issues/40059754) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Internals>Headless |
 | **Reporter** | [Deleted User] |
 | **Assignee** | am...@chromium.org |

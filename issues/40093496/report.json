@@ -2,9 +2,9 @@
   "id": "40093496",
   "url": "https://issues.chromium.org/issues/40093496",
   "title": "V8 HeapObject pointing to JIT memory",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [
     "Android",

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40052315](https://issues.chromium.org/issues/40052315) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P0 |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Blink>Portals, Internals>Sandbox>SiteIsolation |
 | **Platforms** | Windows |
 | **Reporter** | ch...@gmail.com |

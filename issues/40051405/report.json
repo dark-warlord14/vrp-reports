@@ -2,8 +2,8 @@
   "id": "40051405",
   "url": "https://issues.chromium.org/issues/40051405",
   "title": "pdfium (XFA): oob read / use-of-uninitialized-value in CXFA_Node::SetSelectedItems",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [

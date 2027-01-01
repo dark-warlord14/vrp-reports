@@ -2,9 +2,9 @@
   "id": "40074299",
   "url": "https://issues.chromium.org/issues/40074299",
   "title": "Security: Bypassing Chrome's File URI Restrictions with View-Source in Extensions",
-  "status": "Accepted",
-  "severity": "Unknown",
-  "priority": "P3",
+  "status": "Duplicate",
+  "severity": "S3-Low",
+  "priority": "P2",
   "component": "Platform>Extensions",
   "os_platforms": [
     "Linux",

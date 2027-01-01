@@ -1,15 +1,15 @@
-# Sandbox escape from extensions due to insufficent checks in chrome.devtools.inspectedWindow.reload and chrome://policy
+# WebUI restart message applies local test policies when the policy test page should be disabled
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [482713603](https://issues.chromium.org/issues/482713603) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P1 |
-| **Component** | Platform>DevTools |
+| **Priority** | P3 |
+| **Component** | Enterprise |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
-| **Reporter** | ad...@gmail.com |
-| **Assignee** | yd...@google.com |
+| **Reporter** | po...@gmail.com |
+| **Assignee** | ra...@google.com |
 | **Created** | 2026-02-08 |
 | **Bounty** | $20,000.00 |
 

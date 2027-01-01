@@ -2,9 +2,9 @@
   "id": "40063900",
   "url": "https://issues.chromium.org/issues/40063900",
   "title": "Security: heap-buffer-overflow on WebSQL sqlite3VdbeSorterInit",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Storage",
   "os_platforms": [
     "Linux",

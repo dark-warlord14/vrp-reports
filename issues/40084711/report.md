@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40084711](https://issues.chromium.org/issues/40084711) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>GarbageCollection, Blink>Workers |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

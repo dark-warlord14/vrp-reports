@@ -2,9 +2,9 @@
   "id": "482433856",
   "url": "https://issues.chromium.org/issues/482433856",
   "title": "Spoof on virtual keyboard",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Browser>Omnibox",
   "os_platforms": [
     "Android"

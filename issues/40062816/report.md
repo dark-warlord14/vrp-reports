@@ -4,8 +4,8 @@
 |-------|-------|
 | **Issue ID** | [40062816](https://issues.chromium.org/issues/40062816) |
 | **Status** | Fixed |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Severity** | S1-High |
+| **Priority** | P3 |
 | **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Linux, Mac, Windows |
 | **Reporter** | p4...@gmail.com |

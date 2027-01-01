@@ -2,8 +2,8 @@
   "id": "40056186",
   "url": "https://issues.chromium.org/issues/40056186",
   "title": "Security: [ANGLE] Out-of-bounds write in Renderer11::blitRenderbufferRect",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "350407902",
   "url": "https://issues.chromium.org/issues/350407902",
   "title": "UAF in content::EmbeddedWorkerInstance::ReleaseProcess(Browser Process)",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>ServiceWorker",
   "os_platforms": [

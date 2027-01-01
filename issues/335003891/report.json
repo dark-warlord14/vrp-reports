@@ -2,8 +2,8 @@
   "id": "335003891",
   "url": "https://issues.chromium.org/issues/335003891",
   "title": "Use-after-poison in blink::LocalDOMWindow::Trace",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [

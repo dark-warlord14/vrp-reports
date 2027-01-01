@@ -2,9 +2,9 @@
   "id": "40094511",
   "url": "https://issues.chromium.org/issues/40094511",
   "title": "Use-after-free in CXFA_FFComboBox::OnProcessEvent                                                                                                ",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

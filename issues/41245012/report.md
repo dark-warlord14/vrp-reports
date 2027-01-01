@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [41245012](https://issues.chromium.org/issues/41245012) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Unknown |
 | **Platforms** | Mac |
 | **Reporter** | ya...@nightwatchcybersecurity.com |

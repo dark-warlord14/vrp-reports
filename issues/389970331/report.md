@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [389970331](https://issues.chromium.org/issues/389970331) |
-| **Status** | Verified |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P4 |
 | **Component** | Blink>JavaScript>Sandbox |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | v8...@gmail.com |

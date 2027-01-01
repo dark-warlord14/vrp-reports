@@ -2,8 +2,8 @@
   "id": "336012573",
   "url": "https://issues.chromium.org/issues/336012573",
   "title": "Use After Free in BackForwardCacheDisablingFeatureTracker::ReportFeaturesToDelegate()",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Scheduling",
   "os_platforms": [

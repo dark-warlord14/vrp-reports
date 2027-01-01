@@ -2,8 +2,8 @@
   "id": "40060162",
   "url": "https://issues.chromium.org/issues/40060162",
   "title": "Security: use after free in IPH DemoMode NeverAvailabilityModel",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>FeatureEngagement",
   "os_platforms": [

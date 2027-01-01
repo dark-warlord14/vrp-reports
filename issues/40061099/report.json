@@ -2,9 +2,9 @@
   "id": "40061099",
   "url": "https://issues.chromium.org/issues/40061099",
   "title": "uaf in v8_inspector::InjectedScript::addPromiseCallback",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Linux"

@@ -1,10 +1,10 @@
 {
   "id": "332410234",
   "url": "https://issues.chromium.org/issues/332410234",
-  "title": "Security: Private Network Access (PNA) Bypass Allows Access to localhost on macOS & Linux using 0.0.0.0",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "title": "Browsers Localhost Bypass using 0.0.0.0 Leads to RCE ",
+  "status": "Duplicate",
+  "severity": "S4-Minimal",
+  "priority": "P4",
   "component": "Blink>SecurityFeature>CORS>PrivateNetworkAccess",
   "os_platforms": [
     "Android",
@@ -17,7 +17,7 @@
   "cve_ids": [
     "CVE-2023-48022"
   ],
-  "reporter": "sa...@gmail.com",
+  "reporter": "av...@oligosecurity.io",
   "assignee": "es...@chromium.org",
   "created_date": "2024-04-02T14:35:52+00:00",
   "modified_date": "2025-03-21T00:15:56+00:00",

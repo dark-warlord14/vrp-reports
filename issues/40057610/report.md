@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40057610](https://issues.chromium.org/issues/40057610) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>Portals, Internals>Sandbox>SiteIsolation, Platform>Apps>BrowserTag |
+| **Component** | Blink>Portals, Internals>Sandbox>SiteIsolation, Platform>GuestView |
 | **Platforms** | Fuchsia, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | bt...@gmail.com |
 | **Assignee** | dc...@chromium.org |

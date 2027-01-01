@@ -2,8 +2,8 @@
   "id": "404000989",
   "url": "https://issues.chromium.org/issues/404000989",
   "title": "DevTools frontend leaks breakpoint history to any remote WebSocket server it connects to",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [

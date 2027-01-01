@@ -2,9 +2,9 @@
   "id": "40060475",
   "url": "https://issues.chromium.org/issues/40060475",
   "title": "Security: console.log still allows loading images via %c formatter",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature>ContentSecurityPolicy, Platform>DevTools",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "340893685",
   "url": "https://issues.chromium.org/issues/340893685",
   "title": "Security: FedCM prompts do not show origin if initiator origin is opaque",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Identity>FedCM",
   "os_platforms": [
     "Android",

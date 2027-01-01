@@ -2,9 +2,9 @@
   "id": "443948855",
   "url": "https://issues.chromium.org/issues/443948855",
   "title": "Allows Arbitrary Code Execution via \"Copy as cURL (cmd)\" in DevTools",
-  "status": "Assigned",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P1",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Windows"

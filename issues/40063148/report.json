@@ -2,8 +2,8 @@
   "id": "40063148",
   "url": "https://issues.chromium.org/issues/40063148",
   "title": "[Security] V8 Debug check failed: OFFSET_OF(Isolate, string_stream_current_security_token_) == strin",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

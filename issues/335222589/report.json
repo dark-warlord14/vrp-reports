@@ -2,9 +2,9 @@
   "id": "335222589",
   "url": "https://issues.chromium.org/issues/335222589",
   "title": "Test Security ITW",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Unknown",
   "os_platforms": [
     "Android",

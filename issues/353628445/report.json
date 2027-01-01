@@ -2,8 +2,8 @@
   "id": "353628445",
   "url": "https://issues.chromium.org/issues/353628445",
   "title": "Security: SEGV_ACCERR in V8",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
+  "status": "Verified",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>API, Blink>JavaScript>Compiler>Turbofan, Blink>JavaScript>Runtime",
   "os_platforms": [

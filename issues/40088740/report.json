@@ -2,8 +2,8 @@
   "id": "40088740",
   "url": "https://issues.chromium.org/issues/40088740",
   "title": "Security: Out-Of-Bounds Read Vulnerability in Skia",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Skia",
   "os_platforms": [

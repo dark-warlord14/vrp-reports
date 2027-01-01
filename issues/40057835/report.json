@@ -2,8 +2,8 @@
   "id": "40057835",
   "url": "https://issues.chromium.org/issues/40057835",
   "title": "Security: webgl heap-buffer-overflow getDrawSubresourceSerial",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [

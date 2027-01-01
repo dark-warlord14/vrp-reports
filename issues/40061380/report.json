@@ -2,9 +2,9 @@
   "id": "40061380",
   "url": "https://issues.chromium.org/issues/40061380",
   "title": "Security: Android APIs exposed to JavaScript",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Obsolete",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI, UI>Accessibility",
   "os_platforms": [
     "Android"

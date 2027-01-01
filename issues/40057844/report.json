@@ -2,9 +2,9 @@
   "id": "40057844",
   "url": "https://issues.chromium.org/issues/40057844",
   "title": "Security:  Web Serial - Out of bound read in SerialPortUnderlyingSink::WriteData().",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Serial",
   "os_platforms": [
     "Linux",

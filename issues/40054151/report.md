@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054151](https://issues.chromium.org/issues/40054151) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Blink>SecurityFeature>Referrer |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | te...@gmail.com |

@@ -2,9 +2,9 @@
   "id": "40092752",
   "url": "https://issues.chromium.org/issues/40092752",
   "title": "Security: IDN URL Spoofing with Georgian Letter Jil \"ძ\"",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "UI>Internationalization",
   "os_platforms": [
     "Android",

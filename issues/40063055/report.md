@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40063055](https://issues.chromium.org/issues/40063055) |
-| **Status** | New |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S0-Critical |
 | **Priority** | P0 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |

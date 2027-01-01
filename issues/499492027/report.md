@@ -1,14 +1,14 @@
-# Maglev's handling of target and new.target is incorrect
+# Maglev: target vs new.target mismatch in ArrayConstructor (regression of 467247247)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [499492027](https://issues.chromium.org/issues/499492027) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Not Reproducible |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>JavaScript>Runtime |
+| **Component** | Blink>JavaScript>Compiler>Maglev |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | hu...@gmail.com |
+| **Reporter** | wo...@gmail.com |
 | **Assignee** | jg...@chromium.org |
 | **Created** | 2026-04-04 |
 | **Bounty** | $50,000.00 |

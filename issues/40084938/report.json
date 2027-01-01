@@ -2,9 +2,9 @@
   "id": "40084938",
   "url": "https://issues.chromium.org/issues/40084938",
   "title": "upgrade-insecure-requests does not also upgrade navigational requests ",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Blink>SecurityFeature>ContentSecurityPolicy",
   "os_platforms": [
     "Mac"

@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [427367145](https://issues.chromium.org/issues/427367145) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Platform>DevTools>Network |
 | **Platforms** | Windows |
 | **Chrome Version** | Version 139.0.7257.0 (Official Build) canary (64-bit) |

@@ -2,9 +2,9 @@
   "id": "40052447",
   "url": "https://issues.chromium.org/issues/40052447",
   "title": "Security: drawImage timing depends on alpha-channel value, allowing to read cross-origin images",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Canvas, Internals>GPU, Internals>Skia",
   "os_platforms": [
     "Linux",

@@ -2,8 +2,8 @@
   "id": "40087901",
   "url": "https://issues.chromium.org/issues/40087901",
   "title": "Security: UAF/double free with XSLT XPath expressions containing function calls in predicates",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>XML",
   "os_platforms": [

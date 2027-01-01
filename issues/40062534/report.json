@@ -2,9 +2,9 @@
   "id": "40062534",
   "url": "https://issues.chromium.org/issues/40062534",
   "title": "Security: Directory Picker Dialog gives access to write .exe/.bat files",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Storage>FileSystem, UI>Browser>Downloads",
   "os_platforms": [
     "Android",

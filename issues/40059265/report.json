@@ -2,8 +2,8 @@
   "id": "40059265",
   "url": "https://issues.chromium.org/issues/40059265",
   "title": "Security: heap-use-after-free in content::WebContentsViewAura::StartDragging",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Blink>Portals",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40090285",
   "url": "https://issues.chromium.org/issues/40090285",
   "title": "Security: arbitrarily file write + bypass dangerous file check via DevTools API",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>DevTools, Platform>Extensions>API, UI>Browser>Downloads",
   "os_platforms": [
     "Linux",

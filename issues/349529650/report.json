@@ -2,9 +2,9 @@
   "id": "349529650",
   "url": "https://issues.chromium.org/issues/349529650",
   "title": "V8 Sandbox Bypass: AAR/W via function import signature check race",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>JavaScript>Sandbox",
   "os_platforms": [
     "Linux",

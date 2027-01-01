@@ -1,14 +1,13 @@
 {
   "id": "507920777",
   "url": "https://issues.chromium.org/issues/507920777",
-  "title": "SpdyStream Use-After-Free in QueueNextDataFrame via PrefacePing drain",
-  "status": "New",
-  "severity": "S3-Low",
-  "priority": "P0",
+  "title": "WebSocket-over-H2 Adapter Use-After-Free in SpdyReadQueue::Dequeue",
+  "status": "Duplicate",
+  "severity": "S2-Medium",
+  "priority": "P2",
   "component": "Internals>Network>HTTP2",
   "os_platforms": [
     "Android",
-    "Fuchsia",
     "Linux",
     "Mac",
     "Windows",

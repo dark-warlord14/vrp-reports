@@ -2,9 +2,9 @@
   "id": "40087942",
   "url": "https://issues.chromium.org/issues/40087942",
   "title": "Security: Unknown memory corruption in HTML rendering.",
-  "status": "Assigned",
-  "severity": "Unknown",
-  "priority": "P2",
+  "status": "Obsolete",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Accessibility",
   "os_platforms": [
     "Android",

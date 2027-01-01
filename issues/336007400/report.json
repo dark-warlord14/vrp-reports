@@ -2,8 +2,8 @@
   "id": "336007400",
   "url": "https://issues.chromium.org/issues/336007400",
   "title": "v8_wasm_fuzzer Debug check failed: begin.valid() in v8/src/compiler/turboshaft/graph.h, line 946",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly",
   "os_platforms": [

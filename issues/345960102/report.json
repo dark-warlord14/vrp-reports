@@ -2,9 +2,9 @@
   "id": "345960102",
   "url": "https://issues.chromium.org/issues/345960102",
   "title": "Turbofan incorrectly optimizes 64 bit bigint shifts.",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>JavaScript>Compiler>Turbofan",
   "os_platforms": [
     "Android",

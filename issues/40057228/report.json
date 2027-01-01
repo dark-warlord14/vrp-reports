@@ -2,9 +2,9 @@
   "id": "40057228",
   "url": "https://issues.chromium.org/issues/40057228",
   "title": "SEGV in vk::Image::clear()",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>SwiftShader",
   "os_platforms": [
     "Linux",

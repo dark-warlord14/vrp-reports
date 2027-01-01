@@ -2,8 +2,8 @@
   "id": "40072724",
   "url": "https://issues.chromium.org/issues/40072724",
   "title": "GPU failure in blink::AXObject::RepairMissingParent",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Accessibility",
   "os_platforms": [

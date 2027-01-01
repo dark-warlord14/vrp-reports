@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [495700484](https://issues.chromium.org/issues/495700484) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P0 |
 | **Component** | Internals>Skia |
 | **Platforms** | Android, Fuchsia, Linux, Windows, ChromeOS |
 | **Reporter** | se...@gmail.com |

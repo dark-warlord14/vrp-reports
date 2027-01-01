@@ -2,9 +2,9 @@
   "id": "40051315",
   "url": "https://issues.chromium.org/issues/40051315",
   "title": "Security: Possible to navigate to extension resources not listed in web_accessible_resources",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Platform>Extensions, UI>Browser>Navigation",
   "os_platforms": [
     "Linux",

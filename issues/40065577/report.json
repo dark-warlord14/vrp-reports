@@ -2,10 +2,10 @@
   "id": "40065577",
   "url": "https://issues.chromium.org/issues/40065577",
   "title": "Security: Stack-use-after-return in BrowserAttestationService::OnChallengeValidated",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
-  "component": "Enterprise>Connectors",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
+  "component": "Enterprise>Threat protection",
   "os_platforms": [
     "Mac"
   ],

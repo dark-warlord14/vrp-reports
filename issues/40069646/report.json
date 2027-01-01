@@ -2,9 +2,9 @@
   "id": "40069646",
   "url": "https://issues.chromium.org/issues/40069646",
   "title": "Security: UAP in IDBFactory::DidAllowIndexedDB",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Blink>Storage>IndexedDB",
   "os_platforms": [
     "Android",

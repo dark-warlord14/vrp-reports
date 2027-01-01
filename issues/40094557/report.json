@@ -2,9 +2,9 @@
   "id": "40094557",
   "url": "https://issues.chromium.org/issues/40094557",
   "title": "Security: Two autocomplete flaws STILL allow stealing credit card numbers",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Autofill",
   "os_platforms": [
     "Linux",

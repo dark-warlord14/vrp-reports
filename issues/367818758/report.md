@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [367818758](https://issues.chromium.org/issues/367818758) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Blink>JavaScript>Compiler, Blink>JavaScript>WebAssembly |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |

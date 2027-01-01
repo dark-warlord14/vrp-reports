@@ -2,9 +2,9 @@
   "id": "356064205",
   "url": "https://issues.chromium.org/issues/356064205",
   "title": "Chromium arbitrary file create/write vulnerability",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

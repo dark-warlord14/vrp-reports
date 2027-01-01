@@ -2,9 +2,9 @@
   "id": "40058575",
   "url": "https://issues.chromium.org/issues/40058575",
   "title": "Security: CDP Runtime.queryObjects leaks internal objects in JS heap, allowing CDP clients to compromise V8 process",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Unknown",
   "os_platforms": [
     "Fuchsia",

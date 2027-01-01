@@ -1,15 +1,15 @@
-# V8 Sandbox Bypass: BigInt CachedMod Native Heap OOB via Corrupted BigInt Length
+# V8 sandbox bypass fix (496618662) not cherry-picked to branch-heads/14.7 (M147 stable)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [502317122](https://issues.chromium.org/issues/502317122) |
-| **Status** | Accepted |
+| **Status** | Intended Behavior |
 | **Severity** | S4-Minimal |
-| **Priority** | P2 |
+| **Priority** | P1 |
 | **Component** | Blink>JavaScript |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | pi...@gmail.com |
-| **Assignee** | jk...@chromium.org |
+| **Reporter** | sh...@gmail.com |
+| **Assignee** | bi...@chromium.org |
 | **Created** | 2026-04-13 |
 | **Bounty** | $5,000.00 |
 

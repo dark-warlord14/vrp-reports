@@ -2,8 +2,8 @@
   "id": "40094038",
   "url": "https://issues.chromium.org/issues/40094038",
   "title": "Size calculation overflow can lead to heap buffer overflow",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript",
   "os_platforms": [

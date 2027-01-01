@@ -1,15 +1,15 @@
-# Incorrect Optimization of ArrayConstructor by Maglev Leads to Creation of Malformed JSArray Objects
+# FrameState: polymorphic Wasm accessor lazy deopt type confusion lead to in-sandbox corruption
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [497404188](https://issues.chromium.org/issues/497404188) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Verified |
+| **Severity** | S1-High |
 | **Priority** | P1 |
-| **Component** | Blink>JavaScript>Compiler>Maglev |
+| **Component** | Blink>JavaScript>Compiler>Turbofan |
 | **Platforms** | Android, Fuchsia, Linux, Mac, Windows, ChromeOS |
-| **Reporter** | hu...@gmail.com |
-| **Assignee** | jg...@chromium.org |
+| **Reporter** | pj...@gmail.com |
+| **Assignee** | pa...@microsoft.com |
 | **Created** | 2026-03-29 |
 | **Bounty** | $50,000.00 |
 

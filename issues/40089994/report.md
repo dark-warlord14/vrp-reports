@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40089994](https://issues.chromium.org/issues/40089994) |
-| **Status** | Accepted |
-| **Severity** | S4-Minimal |
-| **Priority** | P3 |
+| **Status** | Verified |
+| **Severity** | S3-Low |
+| **Priority** | P2 |
 | **Component** | UI>Browser>WebUI |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | ro...@robwu.nl |

@@ -2,8 +2,8 @@
   "id": "40054611",
   "url": "https://issues.chromium.org/issues/40054611",
   "title": "UaF in WebRTC P2PSocketManagerProxy::CreateSocket",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>PeerConnection",
   "os_platforms": [

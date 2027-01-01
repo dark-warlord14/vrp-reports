@@ -2,9 +2,9 @@
   "id": "40056018",
   "url": "https://issues.chromium.org/issues/40056018",
   "title": "Security: Full screen notification overlap on Windows",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>Fullscreen, UI>Browser>FullScreen",
   "os_platforms": [
     "Windows"

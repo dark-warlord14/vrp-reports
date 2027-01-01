@@ -2,12 +2,17 @@
   "id": "474266014",
   "url": "https://issues.chromium.org/issues/474266014",
   "title": "Chrome sandbox escape via libGLESv2_powervr.so",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>WebGL",
   "os_platforms": [
-    "Android"
+    "Android",
+    "Fuchsia",
+    "Linux",
+    "Mac",
+    "Windows",
+    "ChromeOS"
   ],
   "chrome_version": null,
   "cve_ids": [],

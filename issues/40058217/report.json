@@ -2,9 +2,9 @@
   "id": "40058217",
   "url": "https://issues.chromium.org/issues/40058217",
   "title": "Security: Page can cause autofill prompt to render near cursor in order to bypass intentional mouse movement input requirements for autofill (Bypass of issue 1240472 fix)",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Privacy",
   "os_platforms": [
     "Linux",

@@ -2,9 +2,9 @@
   "id": "40090883",
   "url": "https://issues.chromium.org/issues/40090883",
   "title": "Security: RTL+ space, formatting, invisible characters can lead to URL Spoofing",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network, UI>Browser>Omnibox",
   "os_platforms": [
     "Android",

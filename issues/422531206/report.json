@@ -2,9 +2,9 @@
   "id": "422531206",
   "url": "https://issues.chromium.org/issues/422531206",
   "title": "Intersection Observer v2 API fails to correctly determine target's visibility for dynamically changed z-indexes, enabling clickjacking against Google One Tap",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>Geometry",
   "os_platforms": [
     "Linux",

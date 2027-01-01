@@ -2,9 +2,9 @@
   "id": "504175501",
   "url": "https://issues.chromium.org/issues/504175501",
   "title": "Integer wrap in ANGLE IndexRange allows WebGL OOB vertex fetch",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>GPU>ANGLE",
   "os_platforms": [
     "Mac"

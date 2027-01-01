@@ -2,8 +2,8 @@
   "id": "40067111",
   "url": "https://issues.chromium.org/issues/40067111",
   "title": "memory corruption in perfetto",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Speed>Tracing",
   "os_platforms": [

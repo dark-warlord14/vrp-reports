@@ -2,8 +2,8 @@
   "id": "391284742",
   "url": "https://issues.chromium.org/issues/391284742",
   "title": "libGLES_mali UAF via WebGPU shaders at llvm::PatternMatch::undef_match::check",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Dawn>Tint",
   "os_platforms": [

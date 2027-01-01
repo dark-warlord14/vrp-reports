@@ -2,9 +2,9 @@
   "id": "40088049",
   "url": "https://issues.chromium.org/issues/40088049",
   "title": "Use-after-free in CFFL_InteractiveFormFiller::OnFormat",
-  "status": "Accepted",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P2",
   "component": "Internals>Plugins>PDF",
   "os_platforms": [
     "Linux",

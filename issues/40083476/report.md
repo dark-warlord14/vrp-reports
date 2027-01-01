@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40083476](https://issues.chromium.org/issues/40083476) |
-| **Status** | Assigned |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P1 |
 | **Component** | Blink>DOM, Platform>Extensions>API |
 | **Reporter** | an...@gmail.com |
 | **Assignee** | pa...@chromium.org |

@@ -2,8 +2,8 @@
   "id": "40094529",
   "url": "https://issues.chromium.org/issues/40094529",
   "title": "v8 crash on map-check",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Compiler",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "513631768",
   "url": "https://issues.chromium.org/issues/513631768",
   "title": "WebGPU T2B Compute-Blit No-Submit Stale Buffer Disclosure",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Dawn",
   "os_platforms": [

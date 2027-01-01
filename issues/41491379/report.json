@@ -2,9 +2,9 @@
   "id": "41491379",
   "url": "https://issues.chromium.org/issues/41491379",
   "title": "Security:  [Network Process] 8-byte use-after-free in `net::QuicChromiumClientSession`",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Network>QUIC",
   "os_platforms": [
     "Mac"

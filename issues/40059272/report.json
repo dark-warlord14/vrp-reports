@@ -2,9 +2,9 @@
   "id": "40059272",
   "url": "https://issues.chromium.org/issues/40059272",
   "title": "Security: heap-use-after-free on components/global_media_controls/public/views/media_item_ui_list_view.cc",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals>Media>UI",
   "os_platforms": [
     "ChromeOS"

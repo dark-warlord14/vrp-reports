@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40082883](https://issues.chromium.org/issues/40082883) |
-| **Status** | Assigned |
-| **Severity** | S4-Minimal |
-| **Priority** | P0 |
+| **Status** | Verified |
+| **Severity** | S0-Critical |
+| **Priority** | P1 |
 | **Component** | Internals |
 | **Platforms** | Mac |
 | **Reporter** | in...@chromium.org |

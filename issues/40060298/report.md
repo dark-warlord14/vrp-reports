@@ -3,10 +3,10 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40060298](https://issues.chromium.org/issues/40060298) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
-| **Component** | Blink>Serial, Platform>Apps>API>Serial |
+| **Priority** | P2 |
+| **Component** | Blink>Serial |
 | **Platforms** | Linux, Mac, Windows, ChromeOS |
 | **Reporter** | he...@gmail.com |
 | **Assignee** | ch...@chromium.org |

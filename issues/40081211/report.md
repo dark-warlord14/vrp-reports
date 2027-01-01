@@ -3,8 +3,8 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40081211](https://issues.chromium.org/issues/40081211) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
+| **Status** | Fixed |
+| **Severity** | S1-High |
 | **Priority** | P1 |
 | **Component** | Internals>Network>DNS, UI>Browser>Navigation, UI>Browser>Omnibox |
 | **Reporter** | [Deleted User] |

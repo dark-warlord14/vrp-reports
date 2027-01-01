@@ -2,8 +2,8 @@
   "id": "379652406",
   "url": "https://issues.chromium.org/issues/379652406",
   "title": "Security: Android address bar hidden after slow navigation finishes, if slow nav is initiated on page load",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "UI>Browser>Navigation",
   "os_platforms": [

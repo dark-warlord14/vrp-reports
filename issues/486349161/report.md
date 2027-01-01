@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [486349161](https://issues.chromium.org/issues/486349161) |
-| **Status** | New |
-| **Severity** | S3-Low |
-| **Priority** | P1 |
+| **Status** | Fixed |
+| **Severity** | S1-High |
+| **Priority** | P0 |
 | **Component** | Blink>WebRTC |
 | **Platforms** | Android, Linux, Mac, Windows, ChromeOS |
 | **Reporter** | je...@gmail.com |

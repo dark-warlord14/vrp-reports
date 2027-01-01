@@ -2,9 +2,9 @@
   "id": "40061921",
   "url": "https://issues.chromium.org/issues/40061921",
   "title": "Security: Download notification can hide \"Press and hold Esc to exit full screen\" ",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "UI>Browser>Bubbles>Download, UI>Browser>Downloads",
   "os_platforms": [
     "Fuchsia",

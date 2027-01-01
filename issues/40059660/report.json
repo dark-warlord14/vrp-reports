@@ -2,8 +2,8 @@
   "id": "40059660",
   "url": "https://issues.chromium.org/issues/40059660",
   "title": "AddressSanitizer: use-after-poison blink\\renderer\\bindings\\core\\v8\\script_promise_resolver.h:164 in ",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Bindings",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40082014",
   "url": "https://issues.chromium.org/issues/40082014",
   "title": "An integer overflow in libskia could be used to escalate from Chrome's sandbox in Android",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Internals>Skia",
   "os_platforms": [

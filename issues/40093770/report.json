@@ -2,8 +2,8 @@
   "id": "40093770",
   "url": "https://issues.chromium.org/issues/40093770",
   "title": "Chromium - Exposed GPU profiler allows to dump all URLs and headers from requested pages",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Mobile>WebView",
   "os_platforms": [

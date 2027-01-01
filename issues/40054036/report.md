@@ -3,12 +3,12 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40054036](https://issues.chromium.org/issues/40054036) |
-| **Status** | Assigned |
-| **Severity** | S3-Low |
-| **Priority** | P4 |
+| **Status** | Fixed |
+| **Severity** | S4-Minimal |
+| **Priority** | P1 |
 | **Component** | UI>Browser>Omnibox |
 | **Platforms** | Android |
-| **Reporter** | bu...@gmail.com |
+| **Reporter** | ak...@gmail.com |
 | **Assignee** | ga...@chromium.org |
 | **Created** | 2020-12-01 |
 | **Bounty** | $500.00 |

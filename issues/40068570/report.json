@@ -2,9 +2,9 @@
   "id": "40068570",
   "url": "https://issues.chromium.org/issues/40068570",
   "title": "Security: Bypass about:blank#blocked In Drag & Drop",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>DataTransfer, UI>Browser>Omnibox",
   "os_platforms": [
     "Linux",

@@ -1,16 +1,16 @@
-# Integer truncation in ANGLE D3D11 VertexDataManager leads to heap OOB read from compromised renderer on Windows
+# Integer Overflow to OOB Heap Read in GPU Process (VertexBuffer11, D3D11)
 
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [506212452](https://issues.chromium.org/issues/506212452) |
-| **Status** | Accepted |
-| **Severity** | S3-Low |
-| **Priority** | P2 |
+| **Status** | Fixed |
+| **Severity** | S2-Medium |
+| **Priority** | P1 |
 | **Component** | Internals>GPU>ANGLE |
 | **Platforms** | Windows |
 | **CVE IDs** | CVE-2026-5281 |
-| **Reporter** | je...@gmail.com |
-| **Assignee** | am...@google.com |
+| **Reporter** | tr...@gmail.com |
+| **Assignee** | zm...@google.com |
 | **Created** | 2026-04-24 |
 | **Bounty** | $3,000.00 |
 

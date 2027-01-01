@@ -2,8 +2,8 @@
   "id": "40058379",
   "url": "https://issues.chromium.org/issues/40058379",
   "title": "Security: UAF in ProtocolHandlerThrottle using PlzDedicatedWorker",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Blink>Loader, Blink>Workers",
   "os_platforms": [

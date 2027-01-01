@@ -2,9 +2,9 @@
   "id": "40055987",
   "url": "https://issues.chromium.org/issues/40055987",
   "title": "Security: expat vulnerable to CVE-2013-0340?",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>XML",
   "os_platforms": [
     "Android",

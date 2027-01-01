@@ -2,8 +2,8 @@
   "id": "40060580",
   "url": "https://issues.chromium.org/issues/40060580",
   "title": "Security: Use After Free of Device object in GPU process.",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Dawn",
   "os_platforms": [

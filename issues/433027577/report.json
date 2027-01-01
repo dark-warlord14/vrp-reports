@@ -2,8 +2,8 @@
   "id": "433027577",
   "url": "https://issues.chromium.org/issues/433027577",
   "title": "heap-use-after-free in wl_proxy_marshal_array_flags",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Internals>Ozone",
   "os_platforms": [

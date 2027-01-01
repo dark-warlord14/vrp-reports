@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [40091053](https://issues.chromium.org/issues/40091053) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | Blink>SecurityFeature, Internals>Network>Cookies |
 | **Platforms** | Windows |
 | **Reporter** | s....@gmail.com |

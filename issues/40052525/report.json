@@ -2,9 +2,9 @@
   "id": "40052525",
   "url": "https://issues.chromium.org/issues/40052525",
   "title": "Multiple-file download restrictions can be bypassed using Android intents",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Mobile>Intents, UI>Browser>Downloads",
   "os_platforms": [
     "Android"

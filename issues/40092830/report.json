@@ -2,8 +2,8 @@
   "id": "40092830",
   "url": "https://issues.chromium.org/issues/40092830",
   "title": "Tracking bug for ANGLE memory corruption on Windows",
-  "status": "New",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S0-Critical",
   "priority": "P0",
   "component": "Unknown",
   "os_platforms": [

@@ -2,8 +2,8 @@
   "id": "40060077",
   "url": "https://issues.chromium.org/issues/40060077",
   "title": "Security: v8: corrupt typed array from bad deserializer input",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>JavaScript, Blink>JavaScript>Runtime",
   "os_platforms": [

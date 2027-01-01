@@ -2,8 +2,8 @@
   "id": "40066754",
   "url": "https://issues.chromium.org/issues/40066754",
   "title": "Security: Heap-use-after-free in Browser::GetBrowserForOpeningWebUi",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>Media>PictureInPicture",
   "os_platforms": [

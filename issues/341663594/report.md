@@ -3,9 +3,9 @@
 | Field | Value |
 |-------|-------|
 | **Issue ID** | [341663594](https://issues.chromium.org/issues/341663594) |
-| **Status** | Accepted |
+| **Status** | Fixed |
 | **Severity** | S3-Low |
-| **Priority** | P3 |
+| **Priority** | P2 |
 | **Component** | UI>Browser>Permissions>Prompts |
 | **Reporter** | al...@alesandroortiz.com |
 | **Assignee** | an...@chromium.org |

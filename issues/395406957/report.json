@@ -2,9 +2,9 @@
   "id": "395406957",
   "url": "https://issues.chromium.org/issues/395406957",
   "title": "Security UI Bypass - Response Injection in Chrome Devtools AI Assistance - links are not sanitized",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools",
   "os_platforms": [
     "Fuchsia",

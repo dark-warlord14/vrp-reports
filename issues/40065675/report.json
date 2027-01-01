@@ -2,8 +2,8 @@
   "id": "40065675",
   "url": "https://issues.chromium.org/issues/40065675",
   "title": "UAF in  webrtc::DataChannelController::OnChannelStateChanged",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC>DataChannel",
   "os_platforms": [

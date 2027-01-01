@@ -2,8 +2,8 @@
   "id": "40058259",
   "url": "https://issues.chromium.org/issues/40058259",
   "title": "Security: Stack-Buffer-Overflow in WebRtcPcm16b_Decode",
-  "status": "Assigned",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S1-High",
   "priority": "P1",
   "component": "Blink>WebRTC, Blink>WebRTC>Audio",
   "os_platforms": [

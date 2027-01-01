@@ -2,9 +2,9 @@
   "id": "40069458",
   "url": "https://issues.chromium.org/issues/40069458",
   "title": " Inadequate Registry management within the Chrome uninstaller resulting in privilege escalation",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Internals>Installer",
   "os_platforms": [
     "Windows"

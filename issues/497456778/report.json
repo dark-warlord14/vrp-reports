@@ -2,9 +2,9 @@
   "id": "497456778",
   "url": "https://issues.chromium.org/issues/497456778",
   "title": "WebML Double-Free Via XNNPACK LUT-Fusion",
-  "status": "Verified",
-  "severity": "S3-Low",
-  "priority": "P1",
+  "status": "Fixed",
+  "severity": "S1-High",
+  "priority": "P4",
   "component": "Blink>WebML",
   "os_platforms": [
     "Android",

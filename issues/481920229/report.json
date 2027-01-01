@@ -2,8 +2,8 @@
   "id": "481920229",
   "url": "https://issues.chromium.org/issues/481920229",
   "title": "UAF in JsCommunication, leading to RCE",
-  "status": "Accepted",
-  "severity": "S3-Low",
+  "status": "Fixed",
+  "severity": "S2-Medium",
   "priority": "P2",
   "component": "Mobile>WebView",
   "os_platforms": [

@@ -2,9 +2,9 @@
   "id": "40073052",
   "url": "https://issues.chromium.org/issues/40073052",
   "title": "Touch events allow cross-origin access",
-  "status": "Assigned",
-  "severity": "S4-Minimal",
-  "priority": "P2",
+  "status": "Verified",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Internals, Internals>Input>Touch>Screen",
   "os_platforms": [
     "Android",

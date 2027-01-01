@@ -2,9 +2,9 @@
   "id": "40085972",
   "url": "https://issues.chromium.org/issues/40085972",
   "title": "Change on the credentials mode on redirect specified by the CORS algorithm should be propagated to net/",
-  "status": "Assigned",
-  "severity": "S3-Low",
-  "priority": "P2",
+  "status": "Fixed",
+  "severity": "S2-Medium",
+  "priority": "P1",
   "component": "Blink>HTML>Modules, Blink>Loader, Blink>SecurityFeature>CORS",
   "os_platforms": [
     "Android",

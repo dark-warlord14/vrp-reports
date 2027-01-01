@@ -2,9 +2,9 @@
   "id": "40052556",
   "url": "https://issues.chromium.org/issues/40052556",
   "title": "Security: Chrome's insecure construction of curl commands allows untrusted websites to retrieve local files from the user's system",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Platform>DevTools>Network",
   "os_platforms": [
     "Linux",

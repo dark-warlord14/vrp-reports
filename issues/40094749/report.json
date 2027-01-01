@@ -2,9 +2,9 @@
   "id": "40094749",
   "url": "https://issues.chromium.org/issues/40094749",
   "title": "Mixed content can be bypassed by sandboxed pages",
-  "status": "Accepted",
+  "status": "Fixed",
   "severity": "S3-Low",
-  "priority": "P3",
+  "priority": "P2",
   "component": "Blink>SecurityFeature, Blink>SecurityFeature>IFrameSandbox",
   "os_platforms": [
     "Android",
