@@ -7,12 +7,14 @@ const Components = {
     },
 
     severityBadge(severity) {
-        const cls = this.severityClass(severity);
-        return `<span class="severity-badge ${cls}">${severity || 'Unknown'}</span>`;
+        // Tones come from the shared design (.sd-badge). S4 and unknown stay grey.
+        const tones = { 's0-critical': 'critical', 's1-high': 'high', 's2-medium': 'medium', 's3-low': 'low' };
+        const tone = tones[this.severityClass(severity)] || 'none';
+        return `<span class="sd-badge" data-tone="${tone}">${severity || 'Unknown'}</span>`;
     },
 
     statusBadge(status) {
-        return `<span class="status-badge">${status || 'Unknown'}</span>`;
+        return `<span class="sd-badge" data-tone="plain">${status || 'Unknown'}</span>`;
     },
 
     bountyBadge(amount) {
@@ -43,9 +45,9 @@ const Components = {
 
     statCard(label, value) {
         return `
-            <div class="stat-card">
-                <div class="stat-value">${value}</div>
-                <div class="stat-label">${label}</div>
+            <div class="stat-card sd-stat">
+                <div class="stat-value sd-stat-value">${value}</div>
+                <div class="stat-label sd-stat-label">${label}</div>
             </div>`;
     },
 
@@ -133,16 +135,21 @@ const Components = {
         return '#';
     },
 
+    // Same boxes and heights as the loaded list, so nothing moves when the data arrives.
     listSkeleton() {
-        const skCard = () => `<div class="stat-card"><div class="skeleton-line" style="width:60%;height:1.8rem;margin:0 auto 0.5rem"></div><div class="skeleton-line" style="width:40%;height:0.8rem;margin:0 auto"></div></div>`;
-        const skRow = () => `<tr>${['100px','1fr','100px','90px','90px','100px'].map(w => `<td><div class="skeleton-line" style="width:80%;height:0.85rem"></div></td>`).join('')}</tr>`;
+        const skCard = () => `<div class="stat-card sd-stat"><div class="skeleton-line" style="width:55%;height:29px"></div><div class="skeleton-line" style="width:40%;height:18px"></div></div>`;
+        const skRow = () => `<tr>${[1,2,3,4,5,6].map(() => `<td><div class="skeleton-line" style="width:80%;height:21px"></div></td>`).join('')}</tr>`;
         return `
-            <div class="stats-bar">${[1,2,3,4].map(skCard).join('')}</div>
-            <div class="skeleton-line" style="width:100%;height:2.5rem;margin-bottom:1rem"></div>
-            <div class="skeleton-line" style="width:120px;height:0.85rem;margin-bottom:0.5rem"></div>
-            <table class="report-table" style="opacity:0.5">
-                <tbody>${[1,2,3,4,5,6,7,8].map(skRow).join('')}</tbody>
-            </table>`;
+            <h1>Reports</h1>
+            <div class="stats-bar sd-stats">${[1,2,3,4].map(skCard).join('')}</div>
+            <div class="filters"><div class="skeleton-line" style="width:100%;height:38px"></div></div>
+            <div class="result-count">Loading reports…</div>
+            <div class="table-wrapper sd-table-wrap">
+                <table class="report-table sd-table" style="opacity:0.5">
+                    <thead><tr><th>&nbsp;</th></tr></thead>
+                    <tbody>${Array.from({ length: 14 }, skRow).join('')}</tbody>
+                </table>
+            </div>`;
     },
 
     pagination(currentPage, totalPages, onPageChange) {
@@ -150,7 +157,7 @@ const Components = {
         container.className = 'pagination';
 
         const prevBtn = document.createElement('button');
-        prevBtn.className = 'outline small';
+        prevBtn.className = 'outline small sd-btn-quiet';
         prevBtn.textContent = 'Prev';
         prevBtn.disabled = currentPage <= 1;
         prevBtn.onclick = () => onPageChange(currentPage - 1);
@@ -160,7 +167,7 @@ const Components = {
         info.textContent = `Page ${currentPage} of ${totalPages}`;
 
         const nextBtn = document.createElement('button');
-        nextBtn.className = 'outline small';
+        nextBtn.className = 'outline small sd-btn-quiet';
         nextBtn.textContent = 'Next';
         nextBtn.disabled = currentPage >= totalPages;
         nextBtn.onclick = () => onPageChange(currentPage + 1);

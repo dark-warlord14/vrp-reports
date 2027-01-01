@@ -37,9 +37,11 @@
 
   --sd-radius: 14px; --sd-radius-sm: 8px; --sd-radius-pill: 999px;
   --sd-maxw: 1160px; --sd-measure: 66ch;
+  /* Side padding of the page column. The header uses the same value, so both start at the same point. */
+  --sd-gutter: clamp(20px, 4vw, 28px);
 
   /* Severity, for the data sites. Always pair with a shape and a word. */
-  --sd-sev-critical: #FF5C6C; --sd-sev-high: #FFB020; --sd-sev-medium: #5AA9FF; --sd-sev-low: var(--sd-border-strong);
+  --sd-sev-critical: #FF5C6C; --sd-sev-high: #FFB020; --sd-sev-medium: #5AA9FF; --sd-sev-low: #4CC38A; --sd-sev-minimal: var(--sd-muted);
 }
 
 [data-mode="light"] {
@@ -47,7 +49,7 @@
   --sd-bg: #FAFAF7; --sd-surface: #FFFFFF; --sd-border: #E3E3DD; --sd-border-strong: #B4B4AC;
   --sd-text: #121316; --sd-muted: #55585F;
   --sd-accent: var(--sdx-l-accent); --sd-on-accent: var(--sdx-l-on); --sd-accent-text: var(--sdx-l-atext);
-  --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4;
+  --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4; --sd-sev-low: #18794E;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-mode]) {
@@ -55,6 +57,6 @@
     --sd-bg: #FAFAF7; --sd-surface: #FFFFFF; --sd-border: #E3E3DD; --sd-border-strong: #B4B4AC;
     --sd-text: #121316; --sd-muted: #55585F;
     --sd-accent: var(--sdx-l-accent); --sd-on-accent: var(--sdx-l-on); --sd-accent-text: var(--sdx-l-atext);
-    --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4;
+    --sd-sev-critical: #C81E3A; --sd-sev-high: #A85F00; --sd-sev-medium: #1D63C4; --sd-sev-low: #18794E;
   }
 }
