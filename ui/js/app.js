@@ -176,7 +176,8 @@ const App = {
             : 'No reports match your filters.';
 
         app.innerHTML = `
-            <div class="stats-bar">
+            <h1>Reports</h1>
+            <div class="stats-bar sd-stats">
                 ${Components.statCard('Total Reports', filtered.length)}
                 ${Components.statCard('Total Bounty', '$' + Math.round(totalBounty).toLocaleString())}
                 ${Components.statCard('Avg Bounty',
@@ -190,31 +191,31 @@ const App = {
             </div>
 
             <div class="filters">
-                <input type="search" class="search-box"
+                <input type="search" class="search-box sd-field"
                     placeholder="Search ID, title, component, CVE, reporter…"
                     aria-label="Search reports"
                     value="${this.escapeAttr(this.filters.search)}"
                     oninput="App.onFilterDebounced('search', this.value)">
-                <select aria-label="Filter by year" onchange="App.onFilter('year', this.value)">
+                <select class="sd-field" aria-label="Filter by year" onchange="App.onFilter('year', this.value)">
                     <option value="">All Years (${this.data.length})</option>
                     ${years.map(y => `<option value="${y}" ${this.filters.year == y ? 'selected' : ''}>${y} (${yearCounts.get(String(y)) || 0})</option>`).join('')}
                 </select>
-                <select aria-label="Filter by severity" onchange="App.onFilter('severity', this.value)">
+                <select class="sd-field" aria-label="Filter by severity" onchange="App.onFilter('severity', this.value)">
                     <option value="">All Severities</option>
                     ${severities.map(s => `<option value="${s}" ${this.filters.severity === s ? 'selected' : ''}>${Components.escapeHtml(s)} (${sevCounts.get(s) || 0})</option>`).join('')}
                 </select>
-                <select aria-label="Filter by status" onchange="App.onFilter('status', this.value)">
+                <select class="sd-field" aria-label="Filter by status" onchange="App.onFilter('status', this.value)">
                     <option value="">All Statuses</option>
                     ${statuses.map(s => `<option value="${s}" ${this.filters.status === s ? 'selected' : ''}>${Components.escapeHtml(s)} (${statusCounts.get(s) || 0})</option>`).join('')}
                 </select>
-                ${hasActiveFilters ? `<button class="outline small clear-btn" onclick="App.clearFilters()">Clear filters</button>` : ''}
-                <button class="outline small" onclick="App.exportCSV()" title="Export filtered results as CSV">Export CSV</button>
+                ${hasActiveFilters ? `<button class="outline small clear-btn sd-btn-quiet" onclick="App.clearFilters()">Clear filters</button>` : ''}
+                <button class="outline small sd-btn-quiet" onclick="App.exportCSV()" title="Export filtered results as CSV">Export CSV</button>
             </div>
 
             <div class="result-count">${resultCount}</div>
 
-            <div class="table-wrapper">
-                <table class="report-table" role="grid">
+            <div class="table-wrapper sd-table-wrap">
+                <table class="report-table sd-table" role="grid">
                     <thead>
                         <tr>
                             ${this.thSortable('id', 'ID', 'col-id')}
@@ -234,12 +235,12 @@ const App = {
                                 tabindex="0"
                                 onkeydown="if(event.key==='Enter')location.hash='#/report/${r.id}'"
                                 aria-label="Report ${r.id}: ${Components.escapeHtml(r.title || 'Untitled')}">
-                                <td class="col-id"><code>${this.highlight(r.id || '', terms)}</code></td>
+                                <td class="col-id sd-num"><code>${this.highlight(r.id || '', terms)}</code></td>
                                 <td class="col-title">${this.highlight(r.title || 'Untitled', terms)}</td>
                                 <td class="col-severity">${Components.severityBadge(r.severity)}</td>
                                 <td class="col-bounty">${Components.bountyBadge(r.bounty_amount)}</td>
                                 <td class="col-status">${Components.statusBadge(r.status)}</td>
-                                <td class="col-date">${Components.formatDate(r.created_date)}</td>
+                                <td class="col-date sd-num">${Components.formatDate(r.created_date)}</td>
                             </tr>
                         `).join('')}
                     </tbody>
@@ -619,7 +620,7 @@ const App = {
 
         app.innerHTML = `
             <h1>Statistics</h1>
-            <div class="stats-bar">
+            <div class="stats-bar sd-stats">
                 ${Components.statCard('Total Reports', s.total_reports)}
                 ${Components.statCard('Total Bounty', '$' + Math.round(s.total_bounty || 0).toLocaleString())}
                 ${Components.statCard('Avg Bounty', '$' + Math.round(s.avg_bounty || 0).toLocaleString())}
