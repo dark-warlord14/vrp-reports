@@ -35,17 +35,23 @@
       el.setAttribute('aria-label', 'Switch to ' + (mode === 'dark' ? 'light' : 'dark') + ' mode');
     });
   }
+  // Tell the page the colors changed, so charts can redraw.
+  function announce() {
+    try { document.dispatchEvent(new CustomEvent('sd:themechange')); } catch (e) {}
+  }
   function setTheme(theme) {
     if (THEMES.indexOf(theme) === -1) return;
     root.setAttribute('data-theme', theme);
     write('sd-theme', theme);
     sync();
+    announce();
   }
   function setMode(mode) {
     if (mode !== 'dark' && mode !== 'light') return;
     root.setAttribute('data-mode', mode);
     write('sd-mode', mode);
     sync();
+    announce();
   }
 
   var savedTheme = read('sd-theme');
@@ -62,5 +68,10 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
   else sync();
 
-  window.SiteDesign = { setTheme: setTheme, setMode: setMode, themes: THEMES };
+  // The current value of a token, for things CSS cannot reach (charts). color('accent') reads --sd-accent.
+  function color(name) {
+    return getComputedStyle(root).getPropertyValue('--sd-' + name).trim();
+  }
+
+  window.SiteDesign = { setTheme: setTheme, setMode: setMode, themes: THEMES, color: color };
 })();

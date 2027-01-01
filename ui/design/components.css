@@ -10,11 +10,13 @@
   border: 1px solid var(--sd-accent); background: var(--sd-accent); color: var(--sd-on-accent);
   font: 600 15px var(--sd-font-sans); text-decoration: none; cursor: pointer; }
 .sd-btn:hover { filter: brightness(1.08); }
+.sd-btn:active { filter: brightness(0.94); }
 .sd-pill { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: var(--sd-radius-pill);
   border: 1px solid var(--sd-border-strong); background: transparent; color: var(--sd-text);
   font: 500 14px var(--sd-font-sans); text-decoration: none; cursor: pointer; }
 .sd-pill:hover, .sd-pill[aria-pressed="true"] { border-color: var(--sd-accent); }
 .sd-link { color: var(--sd-accent-text); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--sd-accent-text); }
+.sd-link:hover { color: var(--sd-text); border-bottom-color: var(--sd-text); }
 .sd-btn:focus-visible, .sd-pill:focus-visible, .sd-link:focus-visible, .sd-row:focus-visible, .sd-nav a:focus-visible {
   outline: 2px solid var(--sd-accent); outline-offset: 3px; }
 
@@ -46,15 +48,45 @@
   .sd-themes { position: absolute; top: 10px; right: var(--sd-gutter); }
 }
 
+/* Wrap the header in .sd-header and it stays at the top while the page scrolls. The optional second bar goes inside it too. */
+.sd-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--sd-bg) 86%, transparent);
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+:root { scroll-padding-top: 132px; }
+
+/* Second bar: the name of this site on the left, its own pages on the right. Mark the current page with aria-current="page". */
+.sd-subnav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px;
+  padding: 0 max(var(--sd-gutter), calc((100% - var(--sd-maxw)) / 2 + var(--sd-gutter)));
+  border-bottom: 1px solid var(--sd-border); font: 400 14px var(--sd-font-sans); }
+.sd-subnav-title { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; color: var(--sd-text); font-weight: 600;
+  text-decoration: none; white-space: nowrap; }
+.sd-subnav-title img, .sd-subnav-title svg { width: 18px; height: 18px; flex: none; }
+.sd-tag { padding: 2px 7px; border: 1px solid var(--sd-border-strong); border-radius: var(--sd-radius-pill);
+  font: 500 10.5px var(--sd-font-mono); letter-spacing: 0.04em; color: var(--sd-muted); }
+.sd-tabs { display: flex; align-items: center; gap: 2px; margin-right: -12px; overflow-x: auto; scrollbar-width: none; }
+.sd-tabs::-webkit-scrollbar { display: none; }
+.sd-tabs a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: var(--sd-radius-sm);
+  color: var(--sd-muted); font-weight: 500; font-size: 13.5px; text-decoration: none; white-space: nowrap; }
+.sd-tabs a:hover { color: var(--sd-text); background: var(--sd-hover); }
+.sd-tabs a:active { background: var(--sd-press); }
+.sd-tabs a[aria-current="page"] { color: var(--sd-text); background: var(--sd-hover); box-shadow: inset 0 -2px 0 var(--sd-accent); }
+@media (max-width: 640px) {
+  .sd-header { position: static; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  :root { scroll-padding-top: 16px; }
+  .sd-subnav { min-height: 48px; gap: 10px; }
+  .sd-subnav .sd-tag { display: none; }
+}
+
 /* Theme picker: three dots and a dark/light switch. theme.js wires them up. */
 .sd-themes { display: inline-flex; align-items: center; gap: 4px; }
 .sd-dot { width: 28px; height: 28px; padding: 0; border-radius: 50%; border: 1px solid transparent; background: transparent; cursor: pointer;
   display: inline-flex; align-items: center; justify-content: center; }
 .sd-dot::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--sd-dot); }
+.sd-dot:hover { background: var(--sd-hover); }
 .sd-dot[aria-pressed="true"] { border-color: var(--sd-border-strong); }
 .sd-dot:focus-visible { outline: 2px solid var(--sd-accent); outline-offset: 2px; }
 .sd-mode { min-height: 28px; padding: 0 10px; border-radius: var(--sd-radius-pill); border: 1px solid var(--sd-border-strong);
   background: transparent; color: var(--sd-muted); font: 500 12px var(--sd-font-mono); cursor: pointer; }
+.sd-mode:hover { color: var(--sd-text); border-color: var(--sd-text); }
 
 /* One-line rows for lists of work. */
 .sd-row { display: grid; grid-template-columns: minmax(160px, 1.1fr) minmax(0, 2.2fr) auto 20px; gap: 18px; align-items: baseline;
@@ -96,6 +128,11 @@
   background: var(--sd-surface); color: var(--sd-text); font: 400 14px var(--sd-font-sans); }
 .sd-field::placeholder { color: var(--sd-muted); }
 .sd-field:hover, .sd-btn-quiet:hover { border-color: var(--sd-border-strong); }
+.sd-btn-quiet:hover { background: color-mix(in srgb, var(--sd-text) 6%, var(--sd-surface)); }
+.sd-btn-quiet:active { background: color-mix(in srgb, var(--sd-text) 11%, var(--sd-surface)); }
+.sd-btn-quiet:disabled, .sd-btn-quiet[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
+.sd-btn-quiet[aria-current="page"] { border-color: var(--sd-text); color: var(--sd-text); }
+select.sd-field { cursor: pointer; }
 .sd-field:focus-visible, .sd-btn-quiet:focus-visible { outline: 2px solid var(--sd-accent); outline-offset: 1px; }
 .sd-btn-quiet { display: inline-flex; align-items: center; font-weight: 500; cursor: pointer; text-decoration: none; white-space: nowrap; }
 
@@ -109,6 +146,39 @@
 .sd-table tbody tr:first-child td { border-top: 0; }
 .sd-table tbody tr:hover { background: color-mix(in srgb, var(--sd-text) 5%, var(--sd-bg)); }
 .sd-table .sd-num { font-family: var(--sd-font-mono); font-size: 13px; white-space: nowrap; }
+.sd-table th[data-sort], .sd-table th.sortable { cursor: pointer; user-select: none; }
+.sd-table th[data-sort]:hover, .sd-table th.sortable:hover { color: var(--sd-text); }
+.sd-table tbody tr[data-href] { cursor: pointer; }
+/* The title in each row is a real link, so it can be opened in a new tab. */
+.sd-table a.sd-rowlink { color: inherit; text-decoration: none; font-weight: 500; }
+.sd-table tr:hover a.sd-rowlink { color: var(--sd-accent-text); }
+
+/* Page buttons under a table. */
+.sd-pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; margin-top: 20px; }
+.sd-pager .sd-btn-quiet { height: 34px; min-width: 34px; justify-content: center; font-size: 13px; }
+.sd-pager-info { padding: 0 8px; color: var(--sd-muted); font: 400 12.5px var(--sd-font-mono); }
+
+/* Page heading on a data page, and the link back to the list. */
+.sd-h1 { margin: 0; font: 600 28px/1.25 var(--sd-font-display); letter-spacing: -0.02em; color: var(--sd-text); }
+.sd-back { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: var(--sd-muted); font-size: 13.5px; text-decoration: none; }
+.sd-back::before { content: "\2190"; }
+.sd-back:hover { color: var(--sd-text); }
+/* One record (a report, an advisory): a reading column that starts at the page edge. */
+.sd-detail { max-width: 860px; }
+.sd-meta { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); margin: 0; overflow: hidden;
+  border: 1px solid var(--sd-border); border-radius: var(--sd-radius-sm); background: color-mix(in srgb, var(--sd-surface) 50%, var(--sd-bg)); }
+.sd-meta > div { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 12px 14px; margin: 0 -1px -1px 0;
+  border-right: 1px solid var(--sd-border); border-bottom: 1px solid var(--sd-border); }
+.sd-meta dt { font-size: 11.5px; color: var(--sd-muted); }
+.sd-meta dd { margin: 0; font-size: 14px; color: var(--sd-text); overflow-wrap: anywhere; }
+
+/* Charts: a titled card each, two across. */
+.sd-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sd-chart { min-width: 0; padding: 18px 20px; border: 1px solid var(--sd-border); border-radius: var(--sd-radius-sm);
+  background: color-mix(in srgb, var(--sd-surface) 50%, var(--sd-bg)); }
+.sd-chart-title { margin: 0 0 14px; font: 600 13.5px var(--sd-font-sans); color: var(--sd-text); }
+.sd-chart-body { position: relative; height: 260px; }
+@media (max-width: 800px) { .sd-charts { grid-template-columns: 1fr; } }
 
 /* Badge: a dot and a word. Set the tone with data-tone. */
 .sd-badge { --sd-tone: var(--sd-muted); display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px 3px 8px;
@@ -130,5 +200,30 @@
   font: 400 0.9em var(--sd-font-mono); }
 .sd-prose img { max-width: 100%; height: auto; border: 1px solid var(--sd-border); border-radius: var(--sd-radius-sm); }
 .sd-prose blockquote { margin: 1.5em 0; padding: 2px 0 2px 18px; border-left: 2px solid var(--sd-accent); color: var(--sd-muted); }
+
+.sd-prose a { color: var(--sd-accent-text); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--sd-accent-text) 45%, transparent); }
+.sd-prose a:hover { color: var(--sd-text); border-bottom-color: var(--sd-text); }
+
+/* ---- Footer, the same on every site. Data sites add .sd-footer-cols above the last line. ---- */
+.sd-footer { margin-top: 88px; border-top: 1px solid var(--sd-border); font: 400 14px var(--sd-font-sans); color: var(--sd-muted); }
+.sd-footer a { color: var(--sd-muted); text-decoration: none; }
+.sd-footer a:hover { color: var(--sd-text); }
+.sd-footer-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+.sd-footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.sd-footer-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px; padding-block: 32px 8px; }
+.sd-footer-cols h2 { margin: 0 0 10px; font: 500 11px var(--sd-font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sd-muted); }
+.sd-footer-cols ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 13.5px; }
+.sd-footer-cols a { color: var(--sd-text); }
+.sd-footer-cols a:hover { color: var(--sd-accent-text); }
+
+/* ---- States, the same for every control ---- */
+/* One speed for every hover and press. */
+.sd-btn, .sd-pill, .sd-link, .sd-nav a, .sd-tabs a, .sd-subnav-title, .sd-row-name, .sd-row-arrow, .sd-dot, .sd-mode, .sd-field, .sd-btn-quiet,
+.sd-table tbody tr, .sd-table th, .sd-table a.sd-rowlink, .sd-back, .sd-footer a, .sd-prose a {
+  transition: color var(--sd-fast) var(--sd-ease), background-color var(--sd-fast) var(--sd-ease),
+    border-color var(--sd-fast) var(--sd-ease), filter var(--sd-fast) var(--sd-ease), box-shadow var(--sd-fast) var(--sd-ease); }
+/* One focus ring, for anything reached with the keyboard. */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline: 2px solid var(--sd-accent); outline-offset: 2px; border-radius: 4px; }
+::selection { background: color-mix(in srgb, var(--sd-accent) 35%, transparent); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

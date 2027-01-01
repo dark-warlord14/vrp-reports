@@ -40,6 +40,12 @@
   /* Side padding of the page column. The header uses the same value, so both start at the same point. */
   --sd-gutter: clamp(20px, 4vw, 28px);
 
+  /* Motion: one speed and one curve for every hover and press. */
+  --sd-fast: 140ms; --sd-ease: cubic-bezier(0.2, 0.6, 0.3, 1);
+  /* A faint wash for hovered rows, tabs and quiet buttons. */
+  --sd-hover: color-mix(in srgb, var(--sd-text) 6%, transparent);
+  --sd-press: color-mix(in srgb, var(--sd-text) 11%, transparent);
+
   /* Severity, for the data sites. Always pair with a shape and a word. */
   --sd-sev-critical: #FF5C6C; --sd-sev-high: #FFB020; --sd-sev-medium: #5AA9FF; --sd-sev-low: #4CC38A; --sd-sev-minimal: var(--sd-muted);
 }

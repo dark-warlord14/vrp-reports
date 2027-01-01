@@ -52,11 +52,7 @@ const Components = {
     },
 
     metadataItem(label, value) {
-        return `
-            <div class="metadata-item">
-                <div class="meta-label">${label}</div>
-                <div class="meta-value">${value}</div>
-            </div>`;
+        return `<div><dt>${label}</dt><dd>${value}</dd></div>`;
     },
 
     attachmentCard(att, issueId) {
@@ -154,20 +150,20 @@ const Components = {
 
     pagination(currentPage, totalPages, onPageChange) {
         const container = document.createElement('div');
-        container.className = 'pagination';
+        container.className = 'sd-pager';
 
         const prevBtn = document.createElement('button');
-        prevBtn.className = 'outline small sd-btn-quiet';
+        prevBtn.className = 'sd-btn-quiet';
         prevBtn.textContent = 'Prev';
         prevBtn.disabled = currentPage <= 1;
         prevBtn.onclick = () => onPageChange(currentPage - 1);
 
         const info = document.createElement('span');
-        info.className = 'page-info';
+        info.className = 'sd-pager-info';
         info.textContent = `Page ${currentPage} of ${totalPages}`;
 
         const nextBtn = document.createElement('button');
-        nextBtn.className = 'outline small sd-btn-quiet';
+        nextBtn.className = 'sd-btn-quiet';
         nextBtn.textContent = 'Next';
         nextBtn.disabled = currentPage >= totalPages;
         nextBtn.onclick = () => onPageChange(currentPage + 1);
